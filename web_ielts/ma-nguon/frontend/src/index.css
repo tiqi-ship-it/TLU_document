@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cal Sans", "Alexandria", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Alexandria", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Alexandria", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+}
+
+:root {
+  --page: #f4f7f6;
+  --home-backdrop: #e6f0ef;
+  --deep: #092f35;
+  --deep-footer: #082e34;
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --surface-elevated: #f7fbfa;
+  --art-frame: #e5f1f0;
+  --soft: #ebf3f2;
+  --border-hairline: #d4e3e1;
+  --border-teal: #b6d3d0;
+  --ink-primary: #0f2524;
+  --ink-secondary: #3e5755;
+  --ink-muted: #65807e;
+  --mint: #169e92;
+  --mint-bright: #22b7a9;
+  --mint-ink: #ffffff;
+  --amber: #d98a0b;
+  --coral: #dc5b5b;
+  --reading-scale: 1;
+}
+
+.dark {
+  --page: #151e1d;
+  --home-backdrop: #102b2d;
+  --deep: #092f35;
+  --deep-footer: #082e34;
+  --paper: #173b3d;
+  --surface: #1c2827;
+  --surface-elevated: #212d2b;
+  --art-frame: #1f3a3b;
+  --soft: #263331;
+  --border-hairline: #2e423f;
+  --border-teal: #2f5f5e;
+  --ink-primary: #f3eee6;
+  --ink-secondary: #bac9c8;
+  --ink-muted: #93a2a3;
+  --mint: #2ac8bb;
+  --mint-bright: #4cc8bb;
+  --mint-ink: #082524;
+  --amber: #f6ad29;
+  --coral: #ef8585;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  background-color: var(--page);
+  color: var(--ink-primary);
+}
+
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Cal Sans ships one weight; never let the browser fake a bolder one */
+h1, h2, h3, .font-display {
+  font-synthesis: none;
+}
+
+html[data-font-size="small"] {
+  --reading-scale: 0.92;
+}
+
+html[data-font-size="medium"] {
+  --reading-scale: 1;
+}
+
+html[data-font-size="large"] {
+  --reading-scale: 1.12;
+}
+
+.reading-scaled {
+  font-size: calc(1rem * var(--reading-scale));
+}
+
+.reading-scaled-sm {
+  font-size: calc(0.925rem * var(--reading-scale));
+}
+
+.reading-scaled-lg {
+  font-size: calc(1.0625rem * var(--reading-scale));
+}
+
+/* Signature mint progress gradient */
+.mint-progress-bar {
+  background: linear-gradient(90deg, #22b7a9 0%, #55ded0 100%);
+}
+
+/* 3D Flashcard Flip utilities */
+.perspective-1000 {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Speaking waveform micro-animation */
+@keyframes soundWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave-1 {
+  animation: soundWave 0.7s ease-in-out infinite;
+}
+
+.animate-wave-2 {
+  animation: soundWave 0.7s ease-in-out 0.16s infinite;
+}
+
+.animate-wave-3 {
+  animation: soundWave 0.7s ease-in-out 0.32s infinite;
+}
+
+/* Subtle fade-in for in-place SPA transitions (transform: none at end preserves sticky & stacking contexts) */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-fade-slide {
+  animation: fadeSlideUp 0.2s ease-out;
+}
+
+/* Gentle botanical sway & ambient sun glow */
+@keyframes gentleSway {
+  0%, 100% {
+    transform: rotate(-1.2deg);
+  }
+  50% {
+    transform: rotate(1.2deg);
+  }
+}
+
+@keyframes orbPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.06);
+  }
+}
+
+.animate-botanical-sway {
+  transform-origin: 210px 265px;
+  animation: gentleSway 5.5s ease-in-out infinite;
+}
+
+.animate-orb-pulse {
+  transform-origin: center;
+  animation: orbPulse 4.6s ease-in-out infinite;
+}
+
+/* Custom thin dark-teal scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(76, 200, 187, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(76, 200, 187, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-wave-1,
+  .animate-wave-2,
+  .animate-wave-3,
+  .animate-fade-slide,
+  .animate-botanical-sway,
+  .animate-orb-pulse {
+    animation: none !important;
+  }
+}

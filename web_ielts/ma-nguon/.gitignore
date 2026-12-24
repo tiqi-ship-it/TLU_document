@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+.tools/
+__pycache__/
+.pytest_cache/
+.env
+data/
+frontend/dist/
+frontend/dist-web/
+frontend/web-data/
