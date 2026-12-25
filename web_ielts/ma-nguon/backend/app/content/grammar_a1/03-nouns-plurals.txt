@@ -1,0 +1,83 @@
+[easy]
+C|Chọn dạng số nhiều của "book".|I have two ___.|Tôi có hai quyển sách.|books;book;bookes;book's|Đa số danh từ chỉ cần thêm s: books.
+C|Chọn dạng số nhiều của "box".|There are three ___.|Có ba cái hộp.|boxes;boxs;box;boxies|Từ tận cùng là x thì thêm es: boxes.
+C|Chọn dạng số nhiều của "baby".|The ___ are asleep.|Các em bé đang ngủ.|babies;babys;babyes;baby|Phụ âm + y thì đổi y thành i rồi thêm es: babies.
+C|Chọn dạng số nhiều của "child".|The ___ are happy.|Bọn trẻ vui vẻ.|children;childs;childes;childrens|Child là danh từ bất quy tắc: children.
+C|Chọn dạng số nhiều của "man".|Two ___ are at the door.|Hai người đàn ông ở cửa.|men;mans;mens;man|Man là danh từ bất quy tắc: men.
+C|Chọn dạng số nhiều của "bus".|The ___ are late today.|Hôm nay các xe buýt đến muộn.|buses;buss;busies;bus|Từ tận cùng là s thì thêm es: buses.
+C|Chọn dạng số nhiều của "watch".|He has two ___.|Anh ấy có hai cái đồng hồ.|watches;watchs;watchies;watch|Từ tận cùng là ch thì thêm es: watches.
+C|Chọn dạng số nhiều của "boy".|The ___ play football.|Các cậu bé chơi bóng đá.|boys;boies;boyes;boy|Nguyên âm + y thì chỉ thêm s: boys.
+C|Chọn dạng số nhiều của "tooth".|Brush your ___.|Hãy đánh răng đi.|teeth;tooths;toothes;teeths|Tooth đổi oo thành ee: teeth.
+C|Chọn dạng số nhiều của "foot".|My ___ are cold.|Hai bàn chân tôi lạnh.|feet;foots;feets;foot|Foot đổi oo thành ee: feet.
+C||She has one ___.|Cô ấy có một người anh trai.|brother;brothers;brotheres;brother's|Sau one dùng danh từ số ít.
+C||There are five ___ in the room.|Có năm cái ghế trong phòng.|chairs;chair;chaires;chair's|Five là số nhiều nên danh từ phải thêm s.
+C||This is a ___.|Đây là một bông hoa.|flower;flowers;floweres;flower's|Sau a dùng danh từ số ít.
+C|Từ nào là danh từ?||Danh từ gọi tên người, vật, nơi chốn.|table;eat;happy;quickly|Table (cái bàn) gọi tên một vật nên là danh từ.
+C|Từ nào đang ở dạng số nhiều?|||women;woman;girl;lady|Women là số nhiều của woman.
+C|Chọn câu đúng.||Tôi có ba con chó.|I have three dogs.;I have three dog.;I have three doges.;I have three dog's.|Three là số nhiều nên dogs có s. Dấu nháy không dùng để tạo số nhiều.
+F|Viết dạng số nhiều của từ trong ngoặc.|I need four ___. (cup)|Tôi cần bốn cái cốc.|cups|Cup thêm s thành cups.
+F|Viết dạng số nhiều của từ trong ngoặc.|Two ___ are on the bus. (woman)|Hai người phụ nữ ở trên xe buýt.|women|Woman là danh từ bất quy tắc: women.
+F|Viết dạng số nhiều của từ trong ngoặc.|I like these ___. (dress)|Tôi thích những chiếc váy này.|dresses|Từ tận cùng là ss thì thêm es: dresses.
+F|Viết dạng số nhiều của từ trong ngoặc.|Hanoi and Hue are ___. (city)|Hà Nội và Huế là các thành phố.|cities|Phụ âm t + y thì đổi thành ies: cities.
+[medium]
+C|Chọn dạng số nhiều của "knife".|The ___ are in the drawer.|Dao ở trong ngăn kéo.|knives;knifes;knifves;knive|Knife đổi fe thành ves: knives.
+C|Chọn dạng số nhiều của "leaf".|The ___ are yellow in autumn.|Lá cây vàng vào mùa thu.|leaves;leafs;leafes;leave|Leaf đổi f thành ves: leaves.
+C|Chọn dạng số nhiều của "tomato".|We need six ___ for the soup.|Chúng ta cần sáu quả cà chua để nấu súp.|tomatoes;tomatos;tomatoies;tomato|Tomato tận cùng là phụ âm + o, thêm es: tomatoes.
+C|Chọn dạng số nhiều của "photo".|I have many ___ on my phone.|Tôi có nhiều ảnh trong điện thoại.|photos;photoes;photoies;photo|Photo là từ viết gọn của photograph nên chỉ thêm s: photos.
+C|Chọn dạng số nhiều của "sheep".|There are ten ___ on the farm.|Có mười con cừu ở nông trại.|sheep;sheeps;sheepes;ship|Sheep có dạng số ít và số nhiều giống nhau.
+C|Chọn dạng số nhiều của "mouse" (con chuột).|The cat catches ___.|Con mèo bắt chuột.|mice;mouses;mices;mouse|Mouse là danh từ bất quy tắc: mice.
+C|Chọn dạng số nhiều của "person".|Many ___ live here.|Nhiều người sống ở đây.|people;peoples;person;personses|Dạng số nhiều thông dụng của person là people.
+C||The ___ is on the wall.|Cái đồng hồ ở trên tường.|clock;clocks;clockes;clock's|Động từ is cho biết danh từ là số ít.
+C||The ___ are in the kitchen.|Những cái đĩa ở trong bếp.|dishes;dish;dishs;dish's|Động từ are cho biết danh từ là số nhiều. Dish tận cùng là sh nên thêm es.
+C||My glasses ___ broken.|Kính của tôi bị vỡ.|are;is;am;be|Glasses (kính đeo mắt) luôn là số nhiều nên dùng are.
+C|Nhóm nào viết đúng cả hai từ số nhiều?|||keys, toys;keies, toies;keys, toies;keyes, toyes|Trước y là nguyên âm (e, o) nên chỉ thêm s.
+C|Nhóm nào viết đúng cả hai từ số nhiều?|||parties, countries;partys, countrys;parties, countrys;partyes, countryes|Trước y là phụ âm (t, r) nên đổi y thành ies.
+C|Chọn câu đúng.||Những người phụ nữ đó là y tá.|Those women are nurses.;Those womans are nurses.;Those women is nurses.;Those women are nurse.|Women là số nhiều nên đi với are, và nurses cũng ở số nhiều.
+C|Chọn câu đúng.||Răng của em bé nhỏ xíu.|The baby's teeth are small.;The baby's tooths are small.;The baby's teeth is small.;The baby's teeths are small.|Teeth đã là số nhiều nên không thêm s, và đi với are.
+F|Viết dạng số nhiều của từ trong ngoặc.|She washes the ___ after dinner. (glass)|Cô ấy rửa ly sau bữa tối.|glasses|Từ tận cùng là ss thì thêm es: glasses.
+F|Viết dạng số nhiều của từ trong ngoặc.|He buys two ___ of bread. (loaf)|Anh ấy mua hai ổ bánh mì.|loaves|Loaf đổi f thành ves: loaves.
+F|Viết dạng số nhiều của từ trong ngoặc.|These ___ are sweet. (strawberry)|Mấy quả dâu tây này ngọt.|strawberries|Phụ âm r + y thì đổi thành ies: strawberries.
+F|Viết dạng số nhiều của từ trong ngoặc.|I can see three ___ in the park. (bench)|Tôi thấy ba cái ghế dài trong công viên.|benches|Từ tận cùng là ch thì thêm es: benches.
+F|Viết dạng số nhiều của từ trong ngoặc.|The ___ are open on Sunday. (library)|Các thư viện mở cửa vào Chủ nhật.|libraries|Phụ âm r + y thì đổi thành ies: libraries.
+F|Viết dạng số nhiều của từ trong ngoặc.|We peel five ___. (potato)|Chúng tôi gọt năm củ khoai tây.|potatoes|Potato thêm es giống tomato: potatoes.
+F|Viết dạng số nhiều của từ trong ngoặc.|There are seven ___ in a week. (day)|Một tuần có bảy ngày.|days|Trước y là nguyên âm a nên chỉ thêm s: days.
+F|Viết dạng số nhiều của từ trong ngoặc.|Their ___ are teachers. (wife)|Vợ của họ là giáo viên.|wives|Wife đổi fe thành ves: wives.
+F|Viết dạng số nhiều của từ trong ngoặc.|I hear two ___. (piano)|Tôi nghe thấy tiếng hai cây đàn piano.|pianos|Piano là từ mượn về âm nhạc nên chỉ thêm s: pianos.
+F|Viết dạng số nhiều của từ trong ngoặc.|He keeps ___ in a tank. (goldfish)|Anh ấy nuôi cá vàng trong bể.|goldfish;goldfishes|Fish và goldfish thường giữ nguyên dạng khi là số nhiều.
+F|Viết dạng số ít của từ trong ngoặc.|There is a ___ in the kitchen. (mice)|Có một con chuột trong bếp.|mouse|Sau a cần danh từ số ít. Mice có số ít là mouse.
+F|Viết dạng số ít của từ trong ngoặc.|She is a tall ___. (women)|Cô ấy là một phụ nữ cao.|woman|Sau a cần số ít: woman.
+F|Viết dạng số ít của từ trong ngoặc.|I need a ___ to cut this. (knives)|Tôi cần một con dao để cắt cái này.|knife|Knives có số ít là knife.
+F|Điền is hoặc are.|The children ___ in bed.|Bọn trẻ đang ở trên giường.|are|Children là số nhiều dù không có s nên dùng are.
+F|Điền is hoặc are.|These people ___ friendly.|Những người này thân thiện.|are|People là số nhiều của person nên dùng are.
+F|Điền is hoặc are.|My left foot ___ sore.|Bàn chân trái của tôi bị đau.|is|Foot là số ít nên dùng is.
+[hard]
+F|Viết dạng đúng của từ trong ngoặc.|There are twenty ___ in my class. (child)|Lớp tôi có hai mươi đứa trẻ.|children|Child có số nhiều bất quy tắc là children, không thêm s.
+F|Viết dạng đúng của từ trong ngoặc.|Put the books back on the ___; all three are empty. (shelf)|Đặt sách lại lên các kệ, cả ba kệ đều trống.|shelves|Có ba kệ nên dùng số nhiều. Shelf đổi f thành ves.
+F|Viết dạng đúng của từ trong ngoặc.|The ___ of these houses are red. (roof)|Mái của những ngôi nhà này màu đỏ.|roofs|Roof là ngoại lệ, chỉ thêm s: roofs.
+F|Viết dạng đúng của từ trong ngoặc.|Every ___ has a desk. (student)|Mỗi học sinh có một cái bàn.|student|Sau every dùng danh từ số ít.
+F|Viết dạng đúng của từ trong ngoặc.|Two ___ are fixing the road. (workman)|Hai người thợ đang sửa đường.|workmen|Từ ghép với man đổi thành men: workmen.
+F|Viết dạng đúng của từ trong ngoặc.|I can see many ___ in the field. (sheep)|Tôi thấy nhiều cừu trên cánh đồng.|sheep|Sheep không đổi dạng ở số nhiều.
+F|Viết dạng đúng của từ trong ngoặc.|She takes two ___ every day. (bus)|Mỗi ngày cô ấy đi hai chuyến xe buýt.|buses;busses|Từ tận cùng là s thì thêm es: buses.
+F|Viết dạng đúng của từ trong ngoặc.|Those ___ sing beautifully. (lady)|Những quý bà đó hát hay.|ladies|Phụ âm d + y thì đổi thành ies: ladies.
+F|Viết dạng đúng của từ trong ngoặc.|The city has two ___. (zoo)|Thành phố có hai sở thú.|zoos|Trước o là nguyên âm nên chỉ thêm s: zoos.
+F|Viết dạng đúng của từ trong ngoặc.|He wants a new ___ of shoes. (pair)|Anh ấy muốn một đôi giày mới.|pair|Có a new nên pair ở số ít, dù shoes là số nhiều.
+F|Viết dạng đúng của từ trong ngoặc.|One of my ___ lives in Paris. (friend)|Một trong những người bạn của tôi sống ở Paris.|friends|Sau one of my dùng danh từ số nhiều, dù động từ chia số ít.
+F|Viết dạng đúng của từ trong ngoặc.|Firefighters save many ___. (life)|Lính cứu hỏa cứu nhiều mạng sống.|lives|Life đổi fe thành ves: lives.
+F|Viết dạng đúng của từ trong ngoặc.|The two ___ are brothers. (policeman)|Hai viên cảnh sát là anh em.|policemen|Từ ghép với man đổi thành men: policemen.
+F|Điền is hoặc are.|My jeans ___ too small.|Quần jean của tôi chật quá.|are|Jeans luôn là số nhiều nên dùng are.
+F|Điền is hoặc are.|The teeth of a shark ___ sharp.|Răng cá mập sắc nhọn.|are|Chủ ngữ chính là The teeth, số nhiều.
+F|Điền is hoặc are.|This pair of trousers ___ cheap.|Chiếc quần này rẻ.|is|Chủ ngữ chính là pair, số ít, nên dùng is.
+F|Điền is hoặc are.|Where ___ the scissors?|Cái kéo đâu rồi?|are|Scissors luôn là số nhiều nên dùng are.
+F|Điền is hoặc are.|Maths ___ my favourite subject.|Toán là môn tôi thích nhất.|is|Maths là tên một môn học, có s nhưng tính là số ít.
+F|Viết lại câu ở số nhiều.|This man is a farmer.  →  These ___ are farmers.|Những người đàn ông này là nông dân.|men|Man có số nhiều là men.
+F|Viết lại câu ở số nhiều.|The baby has a toy.  →  The ___ have toys.|Các em bé có đồ chơi.|babies|Phụ âm b + y thì đổi thành ies: babies.
+F|Viết lại câu ở số ít.|The geese are white.  →  The ___ is white.|Con ngỗng màu trắng.|goose|Geese là số nhiều của goose, đổi oo thành ee giống tooth và foot.
+F|Viết lại câu ở số ít.|Those thieves are fast.  →  That ___ is fast.|Tên trộm đó chạy nhanh.|thief|Thieves là số nhiều của thief, đổi f thành ves.
+C|Nhóm nào viết đúng cả ba từ?|||men, feet, mice;mans, feet, mouses;men, foots, mice;mens, feets, mices|Cả ba đều là danh từ bất quy tắc và không thêm s.
+C|Nhóm nào viết đúng cả ba từ?|||potatoes, photos, radios;potatos, photos, radios;potatoes, photoes, radios;potatoes, photos, radioes|Potato thêm es. Photo và radio chỉ thêm s.
+C|Nhóm nào viết đúng cả ba từ?|||churches, brushes, foxes;churchs, brushes, foxes;churches, brushs, foxes;churches, brushes, foxs|Từ tận cùng là ch, sh, x đều thêm es.
+C|Tìm câu SAI.|||Three persons's names are here.;Three people are here.;The people here are nice.;Many people like tea.|Viết persons's là sai. Phải là Three people's names are here.
+C|Tìm câu SAI.|||My hairs are long and black.;My hair is long and black.;Her hair is short.;His hair is grey.|Nói về cả mái tóc thì hair không đếm được: My hair is long and black.
+C|Tìm câu SAI.|||She has two childrens.;She has two children.;She has a child.;Her children are at school.|Children đã là số nhiều, không thêm s nữa.
+C|Chọn câu đúng.||Mỗi căn phòng có hai cửa sổ.|Each room has two windows.;Each rooms has two windows.;Each room has two window.;Each rooms have two windows.|Sau each dùng số ít room, sau two dùng số nhiều windows.
+C|Chọn câu đúng.||Lá cây ở dưới chân tôi.|The leaves are under my feet.;The leafs are under my feet.;The leaves are under my foots.;The leaves is under my feet.|Leaf có số nhiều là leaves, foot có số nhiều là feet, động từ là are.

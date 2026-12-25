@@ -21,6 +21,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from app.content.grammar_a1_lessons import A1_CORE_LESSONS
 from app.db.connections import app_db, dict_db
 from app.providers.base import canonical_pos, normalize_headword
 from app.services.dictionary_service import _generate_english_lemmas
@@ -112,7 +113,7 @@ def _short_text(raw: str | None, max_len: int = 180) -> str | None:
 
 
 # ===========================================================================
-# 1. ORIGINAL CEFR GRAMMAR ROADMAP (6 LEVELS x 6 LESSONS = 36 LESSONS)
+# 1. ORIGINAL CEFR GRAMMAR ROADMAP (A1: 12 LESSONS, A2-C2: 6 LESSONS EACH = 42)
 # ===========================================================================
 
 GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
@@ -159,21 +160,20 @@ GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
             },
         ],
         "lessons": [
+            *A1_CORE_LESSONS,
             {
                 "id": "a1-01-present-simple",
-                "order": 1,
+                "order": 9,
                 "level": "A1",
                 "category": "Thì động từ",
-                "title": "Động từ 'To Be' & Hiện tại đơn (Present Simple)",
+                "title": "Thì Hiện tại đơn (Present Simple)",
                 "summary": "Diễn tả sự thật hiển nhiên, nghề nghiệp, lịch trình cố định và thói quen hằng ngày.",
                 "explanation_vi": (
                     "Thì Hiện tại đơn là nền tảng quan trọng nhất trong tiếng Anh. "
-                    "Với động từ 'to be', chia theo chủ ngữ: I am, You/We/They are, He/She/It is. "
                     "Với động từ thường, giữ nguyên mẫu cho I/You/We/They và thêm -s/-es cho He/She/It. "
                     "Khi chuyển sang phủ định hoặc câu hỏi với động từ thường, mượn trợ động từ do/does và đưa động từ chính về nguyên mẫu."
                 ),
                 "formulas": [
-                    "To be: S + am / is / are + N / Adj",
                     "Động từ thường (+): S + V(s/es) + O",
                     "Động từ thường (-): S + do / does + not + V-inf",
                     "Câu hỏi (?): Do / Does + S + V-inf?",
@@ -217,125 +217,8 @@ GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
                 ],
             },
             {
-                "id": "a1-02-nouns-articles",
-                "order": 2,
-                "level": "A1",
-                "category": "Danh từ & Mạo từ",
-                "title": "Danh từ đếm được, không đếm được & Mạo từ (a / an / the)",
-                "summary": "Phân biệt danh từ số ít/số nhiều, danh từ không đếm được và cách chọn a, an, the chuẩn xác.",
-                "explanation_vi": (
-                    "Danh từ đếm được có dạng số ít và số nhiều (a book -> two books, a child -> children). "
-                    "Danh từ không đếm được (water, information, advice, music) không đi với a/an và không thêm -s. "
-                    "Dùng 'a' trước âm phụ âm (a university /juː/), dùng 'an' trước âm nguyên âm (an hour /aʊ/), "
-                    "và dùng 'the' khi cả người nói lẫn người nghe đều biết rõ đối tượng cụ thể."
-                ),
-                "formulas": [
-                    "a + danh từ đếm được số ít bắt đầu bằng ÂM phụ âm",
-                    "an + danh từ đếm được số ít bắt đầu bằng ÂM nguyên âm (a, e, i, o, u)",
-                    "the + danh từ đã xác định / duy nhất (the sun, the book I bought)",
-                ],
-                "examples": [
-                    {"en": "She waited for an hour at the station.", "vi": "Cô ấy đã đợi một tiếng đồng hồ tại nhà ga."},
-                    {"en": "Can you give me some advice about this job?", "vi": "Bạn có thể cho tôi vài lời khuyên về công việc này không?"},
-                    {"en": "He is studying at a university in Ho Chi Minh City.", "vi": "Anh ấy đang học tại một trường đại học ở TP.HCM."},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "I need an information about the schedule.",
-                        "right": "I need some information about the schedule.",
-                        "note_vi": "'information' là danh từ không đếm được, không dùng 'a/an' hay 'informations'.",
-                    },
-                    {
-                        "wrong": "It is an useful tool.",
-                        "right": "It is a useful tool.",
-                        "note_vi": "'useful' đọc là /ˈjuːsfəl/ (bắt đầu bằng bán nguyên âm /j/), nên phải dùng 'a'.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "He is ___ honest person whom everyone trusts.",
-                        "options": ["a", "an", "the", "no article"],
-                        "answer_index": 1,
-                        "explanation_vi": "Chữ 'h' trong 'honest' là âm câm (/ˈɒnɪst/), bắt đầu bằng âm nguyên âm nên dùng 'an'.",
-                    },
-                    {
-                        "question": "Please close ___ door behind you.",
-                        "options": ["a", "an", "the", "any"],
-                        "answer_index": 2,
-                        "explanation_vi": "Cánh cửa ở ngay phía sau người nghe đã xác định rõ -> dùng 'the'.",
-                    },
-                    {
-                        "question": "Which sentence is grammatically correct?",
-                        "options": [
-                            "She gave me two advices.",
-                            "She gave me an advice.",
-                            "She gave me some useful advice.",
-                            "She gave me many advice.",
-                        ],
-                        "answer_index": 2,
-                        "explanation_vi": "'advice' không đếm được nên đi với 'some', không thêm -s và không đi với 'an/many'.",
-                    },
-                ],
-            },
-            {
-                "id": "a1-03-pronouns-possessives",
-                "order": 3,
-                "level": "A1",
-                "category": "Đại từ & Sở hữu",
-                "title": "Đại từ nhân xưng, Tính từ sở hữu & Sở hữu cách ('s)",
-                "summary": "Tránh nhầm lẫn giữa chủ ngữ (I/he/they), tân ngữ (me/him/them), tính từ sở hữu (my/his) và đại từ sở hữu (mine/his).",
-                "explanation_vi": (
-                    "Đại từ chủ ngữ đứng trước động từ (I, you, we, they, he, she, it). "
-                    "Đại từ tân ngữ đứng sau động từ hoặc giới từ (me, you, us, them, him, her, it). "
-                    "Tính từ sở hữu luôn đi kèm danh từ phía sau (my book, their house), còn đại từ sở hữu đứng độc lập (mine, theirs). "
-                    "Với sở hữu cách, thêm 's sau danh từ số ít (Lan's laptop) và thêm dấu nháy ' sau danh từ số nhiều tận cùng bằng -s (the students' books)."
-                ),
-                "formulas": [
-                    "Chủ ngữ + V + Tân ngữ (She calls him every evening.)",
-                    "Tính từ sở hữu + Danh từ (my / your / his / her / its / our / their + N)",
-                    "Danh từ số ít + 's + N | Danh từ số nhiều (-s) + ' + N",
-                ],
-                "examples": [
-                    {"en": "This notebook is mine, and that one is hers.", "vi": "Cuốn sổ này là của tôi, còn cuốn kia là của cô ấy."},
-                    {"en": "Could you send us the meeting notes?", "vi": "Bạn có thể gửi cho chúng tôi ghi chú cuộc họp không?"},
-                    {"en": "The teachers' lounge is on the second floor.", "vi": "Phòng nghỉ của các giáo viên nằm ở tầng hai."},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "This is me friend from Hanoi.",
-                        "right": "This is my friend from Hanoi.",
-                        "note_vi": "Trước danh từ 'friend' cần tính từ sở hữu 'my', không dùng tân ngữ 'me'.",
-                    },
-                    {
-                        "wrong": "The cat licked it's paw.",
-                        "right": "The cat licked its paw.",
-                        "note_vi": "'its' (không có dấu nháy) là tính từ sở hữu; 'it's' là viết tắt của 'it is' hoặc 'it has'.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "My brother and ___ are studying English together.",
-                        "options": ["me", "I", "my", "mine"],
-                        "answer_index": 1,
-                        "explanation_vi": "Đóng vai trò chủ ngữ của câu -> dùng đại từ chủ ngữ 'I'.",
-                    },
-                    {
-                        "question": "That blue backpack isn't yours; it's ___.",
-                        "options": ["my", "me", "mine", "I"],
-                        "answer_index": 2,
-                        "explanation_vi": "Đứng độc lập không có danh từ theo sau -> dùng đại từ sở hữu 'mine'.",
-                    },
-                    {
-                        "question": "We visited my ___ house during the Lunar New Year.",
-                        "options": ["grandparents", "grandparent's", "grandparents'", "grandparents's"],
-                        "answer_index": 2,
-                        "explanation_vi": "Ông bà (grandparents) là danh từ số nhiều tận cùng bằng -s -> thêm dấu nháy đơn ở cuối: grandparents'.",
-                    },
-                ],
-            },
-            {
                 "id": "a1-04-present-continuous",
-                "order": 4,
+                "order": 10,
                 "level": "A1",
                 "category": "Thì động từ",
                 "title": "Thì Hiện tại tiếp diễn (Present Continuous)",
@@ -391,7 +274,7 @@ GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
             },
             {
                 "id": "a1-05-prepositions-time-place",
-                "order": 5,
+                "order": 11,
                 "level": "A1",
                 "category": "Giới từ",
                 "title": "Giới từ chỉ thời gian & nơi chốn (in / on / at)",
@@ -447,7 +330,7 @@ GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
             },
             {
                 "id": "a1-06-can-there-is-questions",
-                "order": 6,
+                "order": 12,
                 "level": "A1",
                 "category": "Cấu trúc câu cơ bản",
                 "title": "Động từ 'Can', 'There is/are' & Câu hỏi Wh-",
@@ -3627,7 +3510,7 @@ STUDY_RESOURCES: list[dict[str, Any]] = [
                     "headers": ["Phân hệ LexiLibre", "Chức năng chính", "Cần đăng nhập?"],
                     "rows": [
                         ["Trang chủ & Từ điển", "Tra 235.601 mục từ, IPA UK/US, CEFR, đồng/trái nghĩa, collocations", "Không — Không giới hạn"],
-                        ["Lộ trình (A1–C2)", "36 bài Ngữ pháp + 790+ bài Từ vựng CEFR + 12 Chủ đề học thuật", "Không — Mở khóa 100%"],
+                        ["Lộ trình (A1–C2)", "42 bài Ngữ pháp + 790+ bài Từ vựng CEFR + 12 Chủ đề học thuật", "Không — Mở khóa 100%"],
                         ["Ôn tập (SRS)", "Flashcard lật 3D, SM-2 tự tính lịch ôn, dán hàng loạt tối đa 100 từ", "Không (Guest) / Tùy chọn đồng bộ"],
                         ["Học liệu & Công cụ", "8 cẩm nang chuyên sâu + Bảng tương tác 44 âm IPA + Đọc mẫu UK/US", "Không — Truy cập tự do"],
                     ],
@@ -4096,7 +3979,7 @@ class LearningService:
         }
 
     # ------------------------------------------------------------------
-    # 2. Grammar Roadmap (A1–C2, 36 Original Lessons, 100% Unlocked)
+    # 2. Grammar Roadmap (A1–C2, 42 Original Lessons)
     # ------------------------------------------------------------------
 
     def get_grammar_roadmap(self, level: str | None = None) -> dict[str, Any]:

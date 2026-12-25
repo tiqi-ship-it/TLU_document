@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -14,12 +14,15 @@ import {
   Headphones,
   Layers,
   Loader2,
+  Lock,
   Search,
   Sparkles,
+  Star,
   Trophy,
 } from 'lucide-react';
 import { AudioButton } from './AudioButton';
 import { GrammarLessonModal } from './GrammarLessonModal';
+import { GrammarPractice } from './GrammarPractice';
 import { VocabPracticeModals, type VocabPracticeMode } from './VocabPracticeModals';
 import {
   fetchCefrVocabApi,
@@ -27,6 +30,12 @@ import {
   fetchTopicDetailApi,
   fetchTopicsListApi,
 } from '../lib/api';
+import {
+  earnedStars,
+  isLessonDone,
+  isLessonLocked,
+  loadPracticeRecords,
+} from '../lib/grammarPractice';
 import { CEFR_BADGE_CLASSES, getPosMeta, ROADMAP_CEFR_SQUARES } from '../lib/constants';
 import type { Accent, CefrItem } from '../types/dictionary';
 import type {
@@ -71,7 +80,7 @@ const TRACK_HEADER_META: Record<
     eyebrow: 'LỘ TRÌNH NGỮ PHÁP',
     title: 'Ngữ pháp theo bậc CEFR',
     subtitle:
-      '36 bài học trọng tâm từ A1 đến C2 — mở khóa toàn bộ, kèm công thức cô đọng, lỗi thường gặp và bài tập thực hành chấm điểm ngay.',
+      '42 bài học từ A1 đến C2, có lý thuyết, lỗi thường gặp và bài tập chấm điểm ngay. Tám bài A1 đầu tiên có ba mức Dễ, Vừa, Khó.',
   },
   topics: {
     eyebrow: 'LỘ TRÌNH TỪ VỰNG CHỦ ĐỀ',
@@ -107,6 +116,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
   const [grammarLoading, setGrammarLoading] = useState(false);
   const [activeGrammarLevel, setActiveGrammarLevel] = useState<CefrLevel>(initialLevel || 'A1');
   const [openGrammarLesson, setOpenGrammarLesson] = useState<GrammarLessonItem | null>(null);
+  const [practiceRecords, setPracticeRecords] = useState(loadPracticeRecords);
   const [openPlacementLevel, setOpenPlacementLevel] = useState<GrammarLevelGroup | null>(null);
 
   // Topics state
@@ -195,6 +205,15 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
     () => grammarData?.levels.find((g) => g.level === activeGrammarLevel) || null,
     [grammarData, activeGrammarLevel]
   );
+
+  // Bài kiểu mới (có bảng lý thuyết và ba mức bài tập) dùng màn hình riêng.
+  const practiceLesson = openGrammarLesson?.tables ? openGrammarLesson : null;
+  const closeGrammarLesson = useCallback(() => setOpenGrammarLesson(null), []);
+  const nextLesson = useMemo(() => {
+    const lessons = grammarData?.levels.find((g) => g.level === practiceLesson?.level)?.lessons;
+    const at = lessons?.findIndex((l) => l.id === practiceLesson?.id) ?? -1;
+    return at >= 0 ? (lessons?.[at + 1] ?? null) : null;
+  }, [grammarData, practiceLesson]);
 
   const meta = TRACK_HEADER_META[track];
 
@@ -354,7 +373,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
           <div className="border-b border-[#244c4d] bg-[#0f3a3a] px-5 py-4 text-[#f3eee6]">
             <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#4cc8bb]">
               {track === 'grammar'
-                ? '6 Bậc CEFR · 100% Mở khóa'
+                ? 'Sáu bậc từ A1 đến C2'
                 : track === 'topics'
                   ? '12 Chủ đề học thuật'
                   : '6 Bậc từ vựng chuẩn'}
@@ -369,7 +388,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                 const sq = ROADMAP_CEFR_SQUARES[lvl];
                 const group = grammarData?.levels.find((g) => g.level === lvl);
                 const doneCount = group
-                  ? group.lessons.filter((l) => completedSet.has(l.id)).length
+                  ? group.lessons.filter((l) => isLessonDone(l, completedSet)).length
                   : 0;
                 const totalCount = group?.lesson_count ?? 6;
                 const pct = Math.round((doneCount / Math.max(1, totalCount)) * 100);
@@ -522,7 +541,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                           Chặng {activeGrammarGroup.level}
                         </span>
                         <span className="rounded-full bg-[#e0f5f3] px-2.5 py-0.5 text-[11px] font-bold text-[#0d7c71] dark:bg-[#173b3d] dark:text-[#4cc8bb]">
-                          Mở toàn bộ {activeGrammarGroup.lesson_count} bài
+                          {activeGrammarGroup.lesson_count} bài
                         </span>
                       </div>
                       <h2 className="mt-2 font-display text-2xl font-extrabold text-[#0f2524] dark:text-[#f3eee6]">
@@ -559,118 +578,21 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                     </button>
                   </div>
 
-                  {/* Vertical Zig-Zag Timeline */}
-                  <div className="relative pt-2">
-                    {/* Center vertical dashed line on md+ */}
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute bottom-8 left-6 top-8 w-px border-l-2 border-dashed border-[#b6d3d0] dark:border-[#2f5f5e] md:left-1/2 md:-translate-x-1/2"
-                    />
-
-                    <div className="space-y-6">
-                      {activeGrammarGroup.lessons.map((lesson, idx) => {
-                        const isLeft = idx % 2 === 0;
-                        const done = completedSet.has(lesson.id);
-
-                        return (
-                          <div
-                            key={lesson.id}
-                            className="relative grid grid-cols-[48px_1fr] md:grid-cols-[1fr_76px_1fr] items-center gap-3 md:gap-0"
-                          >
-                            {/* Mobile / Desktop Left Card slot */}
-                            <div
-                              className={`hidden md:block ${
-                                isLeft ? 'pr-4' : 'pointer-events-none opacity-0'
-                              }`}
-                            >
-                              {isLeft && (
-                                <button
-                                  type="button"
-                                  onClick={() => setOpenGrammarLesson(lesson)}
-                                  className="group w-full rounded-[22px] border border-[#d4e3e1] bg-[#f7fbfa] p-5 text-left transition-all hover:-translate-y-0.5 hover:border-[#169e92] hover:bg-white dark:border-[#2e423f] dark:bg-[#212d2b] dark:hover:border-[#4cc8bb] cursor-pointer"
-                                >
-                                  <div className="flex items-center justify-between gap-2">
-                                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#0d7c71] dark:text-[#4cc8bb]">
-                                      {lesson.category}
-                                    </span>
-                                    {done && (
-                                      <span className="inline-flex items-center gap-1 rounded-full bg-[#dff5f2] px-2 py-0.5 text-[10.5px] font-bold text-[#0d7c71] dark:bg-[#173b3d] dark:text-[#55ded0]">
-                                        <CheckCircle2 className="h-3 w-3" />
-                                        Hoàn thành
-                                      </span>
-                                    )}
-                                  </div>
-                                  <h3 className="mt-1.5 font-display text-base font-extrabold text-[#0f2524] group-hover:text-[#0d7c71] dark:text-[#f3eee6] dark:group-hover:text-[#4cc8bb]">
-                                    {lesson.title}
-                                  </h3>
-                                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#557472] dark:text-[#bac9c8]">
-                                    {lesson.summary}
-                                  </p>
-                                  <div className="mt-3.5 flex items-center justify-between text-xs font-bold text-[#0d7c71] dark:text-[#4cc8bb]">
-                                    <span>+{lesson.xp_reward} XP</span>
-                                    <span className="inline-flex items-center gap-1">
-                                      Học bài ngay
-                                      <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                                    </span>
-                                  </div>
-                                </button>
-                              )}
-                            </div>
-
-                            {/* Center Circular Numbered Ring */}
-                            <div className="relative z-10 flex justify-center">
-                              <button
-                                type="button"
-                                onClick={() => setOpenGrammarLesson(lesson)}
-                                aria-label={`Mở bài 0${lesson.order}: ${lesson.title}`}
-                                className={`flex h-12 w-12 items-center justify-center rounded-full border-2 font-mono text-sm font-extrabold shadow-md transition-transform hover:scale-105 cursor-pointer ${
-                                  done
-                                    ? 'border-[#2ac8bb] bg-[#2ac8bb] text-[#082524]'
-                                    : 'border-[#2ac8bb] bg-white text-[#0d7c71] dark:bg-[#092f35] dark:text-[#4cc8bb]'
-                                }`}
-                              >
-                                {done ? <CheckCircle2 className="h-5 w-5" /> : `0${lesson.order}`}
-                              </button>
-                            </div>
-
-                            {/* Mobile Always-Shown OR Desktop Right Card slot */}
-                            <div className={`${isLeft ? 'md:hidden' : 'md:pl-4'}`}>
-                              <button
-                                type="button"
-                                onClick={() => setOpenGrammarLesson(lesson)}
-                                className="group w-full rounded-[22px] border border-[#d4e3e1] bg-[#f7fbfa] p-5 text-left transition-all hover:-translate-y-0.5 hover:border-[#169e92] hover:bg-white dark:border-[#2e423f] dark:bg-[#212d2b] dark:hover:border-[#4cc8bb] cursor-pointer"
-                              >
-                                <div className="flex items-center justify-between gap-2">
-                                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#0d7c71] dark:text-[#4cc8bb]">
-                                    {lesson.category}
-                                  </span>
-                                  {done && (
-                                    <span className="inline-flex items-center gap-1 rounded-full bg-[#dff5f2] px-2 py-0.5 text-[10.5px] font-bold text-[#0d7c71] dark:bg-[#173b3d] dark:text-[#55ded0]">
-                                      <CheckCircle2 className="h-3 w-3" />
-                                      Hoàn thành
-                                    </span>
-                                  )}
-                                </div>
-                                <h3 className="mt-1.5 font-display text-base font-extrabold text-[#0f2524] group-hover:text-[#0d7c71] dark:text-[#f3eee6] dark:group-hover:text-[#4cc8bb]">
-                                  {lesson.title}
-                                </h3>
-                                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-[#557472] dark:text-[#bac9c8]">
-                                  {lesson.summary}
-                                </p>
-                                <div className="mt-3.5 flex items-center justify-between text-xs font-bold text-[#0d7c71] dark:text-[#4cc8bb]">
-                                  <span>+{lesson.xp_reward} XP</span>
-                                  <span className="inline-flex items-center gap-1">
-                                    Học bài ngay
-                                    <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                                  </span>
-                                </div>
-                              </button>
-                            </div>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  </div>
+                  {/* Đường học uốn lượn: vòng tròn đổi bên sau mỗi bài */}
+                  <ol className="pt-2">
+                    {activeGrammarGroup.lessons.map((lesson, idx) => (
+                      <GrammarNode
+                        key={lesson.id}
+                        lesson={lesson}
+                        reversed={idx % 2 === 1}
+                        last={idx === activeGrammarGroup.lessons.length - 1}
+                        done={isLessonDone(lesson, completedSet)}
+                        locked={isLessonLocked(activeGrammarGroup.lessons, idx, completedSet)}
+                        stars={earnedStars(practiceRecords, lesson.id)}
+                        onOpen={() => setOpenGrammarLesson(lesson)}
+                      />
+                    ))}
+                  </ol>
                 </>
               )}
             </>
@@ -1051,8 +973,22 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
       </div>
 
       {/* Interactive Grammar Lesson & Placement Quiz Modal */}
+      {practiceLesson && (
+        <GrammarPractice
+          key={practiceLesson.id}
+          lesson={practiceLesson}
+          nextLesson={nextLesson}
+          records={practiceRecords}
+          defaultAccent={defaultAccent}
+          onRecordsChange={setPracticeRecords}
+          onOpenLesson={setOpenGrammarLesson}
+          onClose={closeGrammarLesson}
+          onCompleteLesson={onRecordLessonComplete}
+          onToast={onToast}
+        />
+      )}
       <GrammarLessonModal
-        lesson={openGrammarLesson}
+        lesson={practiceLesson ? null : openGrammarLesson}
         placementLevel={openPlacementLevel}
         isCompleted={openGrammarLesson ? completedSet.has(openGrammarLesson.id) : false}
         defaultAccent={defaultAccent}
@@ -1081,3 +1017,81 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
     </div>
   );
 };
+
+const GrammarNode: React.FC<{
+  lesson: GrammarLessonItem;
+  reversed: boolean;
+  last: boolean;
+  done: boolean;
+  locked: boolean;
+  stars: number;
+  onOpen: () => void;
+}> = ({ lesson, reversed, last, done, locked, stars, onOpen }) => (
+  <li className="relative pb-10 last:pb-0">
+    {!last && (
+      <span
+        aria-hidden="true"
+        className={`pointer-events-none absolute top-12 h-full w-4 border-y-2 border-dashed border-[#b6d3d0] dark:border-[#2f5f5e] sm:w-8 ${
+          reversed ? 'left-0 rounded-l-[28px] border-l-2' : 'right-0 rounded-r-[28px] border-r-2'
+        }`}
+      />
+    )}
+    <button
+      type="button"
+      disabled={locked}
+      onClick={onOpen}
+      className={`group mx-4 flex w-[calc(100%-2rem)] items-center text-left sm:mx-8 sm:w-[calc(100%-4rem)] ${
+        reversed ? 'flex-row-reverse' : ''
+      } ${locked ? 'cursor-not-allowed' : 'cursor-pointer'}`}
+    >
+      <span
+        className={`relative flex h-16 w-16 shrink-0 flex-col items-center justify-center rounded-full border-2 font-display text-lg sm:h-20 sm:w-20 sm:text-xl ${
+          locked
+            ? 'border-[#d4e3e1] border-b-4 bg-[#f4f7f6] text-[#65807e] dark:border-[#3b524f] dark:bg-[#1c2827] dark:text-[#93a2a3]'
+            : done
+              ? 'border-[#2ac8bb] bg-[#2ac8bb] text-[#082524]'
+              : 'border-[#2ac8bb] bg-white text-[#0d7c71] dark:bg-[#092f35] dark:text-[#4cc8bb]'
+        }`}
+      >
+        {stars > 0 && (
+          <span
+            className="absolute -top-3 inline-flex gap-0.5 rounded-full border border-[#d4e3e1] bg-white px-1.5 py-1 text-[#d98a0b] dark:border-[#2f5f5e] dark:bg-[#151e1d] dark:text-[#f6ad29]"
+            aria-label={`${stars} trên 3 sao`}
+          >
+            {[1, 2, 3].map((n) => (
+              <Star key={n} className="h-2.5 w-2.5" fill={n <= stars ? 'currentColor' : 'none'} />
+            ))}
+          </span>
+        )}
+        {done ? <CheckCircle2 className="h-6 w-6" /> : String(lesson.order).padStart(2, '0')}
+        {locked && <Lock className="mt-0.5 h-3 w-3" aria-label="Đang khóa" />}
+      </span>
+      <span
+        aria-hidden="true"
+        className="w-4 shrink-0 border-t-2 border-dashed border-[#b6d3d0] dark:border-[#2f5f5e] sm:w-10"
+      />
+      <span
+        className={`min-h-24 min-w-0 flex-1 rounded-[20px] border border-[#d4e3e1] bg-[#f7fbfa] p-4 sm:p-5 dark:border-[#2e423f] dark:bg-[#212d2b] ${
+          locked ? 'opacity-60' : 'group-hover:border-[#169e92] dark:group-hover:border-[#4cc8bb]'
+        }`}
+      >
+        <span className="block text-[11px] font-bold uppercase tracking-wider text-[#c24b4b] dark:text-[#ef8585]">
+          {lesson.category}
+        </span>
+        <span className="mt-1 block font-display text-lg leading-snug text-[#0f2524] sm:text-xl dark:text-[#f3eee6]">
+          {lesson.title}
+        </span>
+        <span className="mt-1.5 flex items-center gap-1 text-xs font-semibold text-[#557472] dark:text-[#bac9c8]">
+          {locked ? (
+            'Qua mức Dễ của bài trước để mở'
+          ) : (
+            <>
+              {done ? 'Xem kết quả · Học lại' : 'Học bài này'}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </>
+          )}
+        </span>
+      </span>
+    </button>
+  </li>
+);

@@ -1,0 +1,83 @@
+[easy]
+C||I love ___.|Tôi yêu cô ấy.|her;she;hers;he|Sau động từ love cần tân ngữ. She đổi thành her.
+C||Can you help ___?|Bạn giúp tôi được không?|me;I;my;mine|Sau động từ help cần tân ngữ. I đổi thành me.
+C||I know ___.|Tôi biết anh ấy.|him;he;his;she|Sau động từ know cần tân ngữ. He đổi thành him.
+C||She likes ___.|Cô ấy thích chúng tôi.|us;we;our;ours|Sau động từ likes cần tân ngữ. We đổi thành us.
+C||We see ___ every day.|Chúng tôi gặp họ mỗi ngày.|them;they;their;theirs|Sau động từ see cần tân ngữ. They đổi thành them.
+C||I like this song. I like ___ a lot.|Tôi thích bài hát này. Tôi rất thích nó.|it;its;them;he|This song là một vật số ít nên thay bằng it.
+C||This gift is for ___.|Món quà này dành cho bạn.|you;your;yours;he|Sau giới từ for cần tân ngữ. You giữ nguyên dạng.
+C||Listen to ___!|Hãy nghe tôi nói!|me;I;my;mine|Sau giới từ to cần tân ngữ me.
+C|Chọn đại từ thay cho phần trong ngoặc.|I call (my mother) ___ every Sunday.|Tôi gọi cho mẹ mỗi Chủ nhật.|her;she;him;them|My mother là nữ, đứng sau động từ call, nên thay bằng her.
+C|Chọn đại từ thay cho phần trong ngoặc.|She is with (her brother) ___.|Cô ấy đang ở cùng anh trai.|him;he;her;it|Her brother là nam, đứng sau giới từ with, nên thay bằng him.
+C|Chọn đại từ thay cho phần trong ngoặc.|I eat (apples) ___ every day.|Tôi ăn táo mỗi ngày.|them;it;they;us|Apples là số nhiều nên thay bằng them.
+C|Chọn đại từ thay cho phần trong ngoặc.|Open (the door) ___, please.|Làm ơn mở cửa ra.|it;them;him;its|The door là một vật nên thay bằng it.
+C|Chọn đại từ thay cho phần trong ngoặc.|He teaches (Hoa and me) ___.|Thầy dạy Hoa và tôi.|us;we;them;me|Hoa and me có người nói nên thay bằng us.
+C|Chọn dạng tân ngữ của "they".||họ → họ (đứng sau động từ)|them;their;theirs;there|They là chủ ngữ, them là tân ngữ.
+C|Chọn câu đúng.||Cô ấy yêu anh ấy.|She loves him.;She loves he.;Her loves him.;Her loves he.|She đứng trước động từ làm chủ ngữ, him đứng sau làm tân ngữ.
+C|Chọn câu đúng.||Họ biết tôi.|They know me.;Them know me.;They know I.;Them know I.|They là chủ ngữ, me là tân ngữ.
+F|Điền dạng tân ngữ của từ trong ngoặc.|Please call ___ tonight. (I)|Tối nay hãy gọi cho tôi nhé.|me|I đứng sau động từ thì đổi thành me.
+F|Điền dạng tân ngữ của từ trong ngoặc.|Do you remember ___? (he)|Bạn có nhớ anh ấy không?|him|He đứng sau động từ thì đổi thành him.
+F|Điền dạng tân ngữ của từ trong ngoặc.|Come with ___! (we)|Đi cùng chúng tôi nào!|us|We đứng sau giới từ with thì đổi thành us.
+F|Điền dạng tân ngữ của từ trong ngoặc.|I often visit ___. (they)|Tôi thường đến thăm họ.|them|They đứng sau động từ thì đổi thành them.
+[medium]
+C||My parents love my sister and ___.|Bố mẹ yêu chị tôi và tôi.|me;I;my;mine|Cả cụm my sister and me là tân ngữ của love nên dùng me.
+C||___ and I are best friends.|Cô ấy và tôi là bạn thân.|She;Her;Hers;Him|Chỗ trống nằm trong chủ ngữ của câu nên dùng She.
+C||Between you and ___, I don't like this film.|Nói riêng giữa bạn và tôi, tôi không thích phim này.|me;I;my;mine|Between là giới từ, sau nó dùng tân ngữ me.
+C||Where are my socks? I can't find ___.|Tất của tôi đâu? Tôi không tìm thấy chúng.|them;it;they;their|Socks là số nhiều nên thay bằng them.
+C||This is Mr Lee. Do you know ___?|Đây là ông Lee. Bạn có biết ông ấy không?|him;he;his;her|Mr Lee là nam, đứng sau động từ know, nên dùng him.
+C||The milk is old. Don't drink ___.|Sữa cũ rồi. Đừng uống nó.|it;them;its;him|Milk không đếm được nên thay bằng it.
+C||My grandparents live near ___, so we see them often.|Ông bà sống gần chúng tôi nên chúng tôi gặp họ thường xuyên.|us;we;our;them|Sau giới từ near dùng tân ngữ. Vế sau là we nên chỗ này là us.
+C||Anna is nice. ___ always helps me.|Anna rất tốt. Cô ấy luôn giúp tôi.|She;Her;He;Him|Chỗ trống đứng trước động từ helps nên là chủ ngữ She.
+C|Chọn câu đúng.||Thầy giáo đang nhìn chúng tôi.|The teacher is looking at us.;The teacher is looking at we.;The teacher is looking us at.;The teacher is looking at our.|Sau giới từ at dùng tân ngữ us.
+C|Chọn câu đúng.||Hãy đưa nó cho tôi.|Give it to me.;Give it to I.;Give to me it.;Give it to my.|Vật it đứng trước, rồi tới to + người nhận ở dạng tân ngữ me.
+C|Chọn câu đúng.||Tôi thích họ nhưng họ không thích tôi.|I like them, but they don't like me.;I like they, but them don't like me.;I like them, but they don't like I.;Me like them, but they don't like me.|Trước động từ là I và they, sau động từ là them và me.
+C|Chọn đại từ thay cho phần trong ngoặc.|I'm waiting for (Tom and Jane) ___.|Tôi đang đợi Tom và Jane.|them;they;us;him|Hai người khác, đứng sau for, nên dùng them.
+C|Chọn đại từ thay cho phần trong ngoặc.|I want to talk to (you and Mai) ___.|Tôi muốn nói chuyện với bạn và Mai.|you;them;us;her|Nhóm có người nghe thì thay bằng you.
+C|Chọn từ đúng cho cả hai chỗ trống.|___ loves ___.|Anh ấy yêu cô ấy.|He / her;Him / her;He / she;His / hers|He là chủ ngữ, her là tân ngữ.
+C|Chọn từ đúng cho cả hai chỗ trống.|___ don't understand ___.|Chúng tôi không hiểu họ.|We / them;Us / them;We / they;Our / their|We là chủ ngữ, them là tân ngữ.
+F|Điền đại từ tân ngữ.|Lan is over there. Can you see ___?|Lan ở đằng kia. Bạn có thấy cô ấy không?|her|Lan ở đây được dịch là cô ấy, đứng sau động từ see, nên dùng her.
+F|Điền đại từ tân ngữ.|These books are heavy. Please carry ___ for me.|Mấy quyển sách này nặng. Làm ơn mang chúng giúp tôi.|them|These books là số nhiều nên dùng them.
+F|Điền đại từ tân ngữ.|My uncle is sick. I'm worried about ___.|Chú tôi bị ốm. Tôi lo cho chú ấy.|him|Uncle là nam, đứng sau giới từ about, nên dùng him.
+F|Điền đại từ tân ngữ.|I have a new bike. I ride ___ to school.|Tôi có xe đạp mới. Tôi đi nó đến trường.|it|A new bike là một vật nên dùng it.
+F|Điền đại từ tân ngữ.|We are lost. Can you help ___?|Chúng tôi bị lạc. Bạn giúp chúng tôi được không?|us|Người cần giúp là we, đứng sau help nên đổi thành us.
+F|Điền đại từ tân ngữ.|I don't understand. Please explain it to ___.|Tôi không hiểu. Làm ơn giải thích nó cho tôi.|me|Sau giới từ to dùng tân ngữ me.
+F|Điền đại từ tân ngữ.|You are my friend and I trust ___.|Bạn là bạn tôi và tôi tin bạn.|you|You giữ nguyên dạng khi làm tân ngữ.
+F|Điền đại từ tân ngữ.|My cats are hungry. I need to feed ___.|Mấy con mèo của tôi đói. Tôi cần cho chúng ăn.|them|My cats là số nhiều nên dùng them.
+F|Điền đại từ đúng.|Hung is my cousin. ___ lives in Hue.|Hùng là anh họ tôi. Anh ấy sống ở Huế.|He|Chỗ trống đứng trước động từ lives nên dùng chủ ngữ He.
+F|Điền đại từ đúng.|Hung lives far away, but I write to ___ every week.|Hùng sống ở xa, nhưng tuần nào tôi cũng viết thư cho anh ấy.|him|Sau giới từ to dùng tân ngữ him.
+F|Điền đại từ đúng.|My sister is five. ___ goes to kindergarten.|Em gái tôi năm tuổi. Em ấy học mẫu giáo.|She|Chỗ trống là chủ ngữ của goes nên dùng She.
+F|Điền đại từ đúng.|My sister is five. I play with ___ after school.|Em gái tôi năm tuổi. Tôi chơi với em ấy sau giờ học.|her|Sau giới từ with dùng tân ngữ her.
+F|Thay phần trong ngoặc bằng một đại từ.|The boys are kicking (the ball).  →  The boys are kicking ___.|Mấy cậu bé đang đá quả bóng.|it|The ball là một vật số ít nên thay bằng it.
+F|Thay phần trong ngoặc bằng một đại từ.|(My parents) are at home.  →  ___ are at home.|Bố mẹ tôi ở nhà.|They|My parents là chủ ngữ, số nhiều, nên thay bằng They.
+F|Thay phần trong ngoặc bằng một đại từ.|I meet (my parents) at the station.  →  I meet ___ at the station.|Tôi gặp bố mẹ ở nhà ga.|them|My parents ở đây là tân ngữ của meet nên thay bằng them.
+[hard]
+F|Điền đại từ đúng.|My husband and ___ have two children.|Chồng tôi và tôi có hai con.|I|Cụm này là chủ ngữ của have nên dùng I, không dùng me.
+F|Điền đại từ đúng.|Our teacher gave Phong and ___ a prize.|Cô giáo trao giải cho Phong và tôi.|me|Bỏ Phong and đi, câu còn gave me a prize, nên dùng me.
+F|Điền đại từ đúng.|The scissors are on the desk. Pass ___ to me, please.|Cái kéo ở trên bàn. Đưa nó cho tôi với.|them|Scissors luôn là số nhiều trong tiếng Anh nên thay bằng them.
+F|Điền đại từ đúng.|This advice is useful. I will follow ___.|Lời khuyên này hữu ích. Tôi sẽ làm theo nó.|it|Advice không đếm được nên thay bằng it.
+F|Điền đại từ đúng.|Mr and Mrs Hill are here. Do you want to meet ___?|Ông bà Hill đến rồi. Bạn có muốn gặp họ không?|them|Hai người, đứng sau động từ meet, nên dùng them.
+F|Điền đại từ đúng.|Mrs Hill is a writer. Everybody likes ___.|Bà Hill là nhà văn. Ai cũng thích bà ấy.|her|Mrs dùng cho phụ nữ, đứng sau likes, nên dùng her.
+F|Điền đại từ đúng.|Dad, Mum and I are in the photo. Can you see ___?|Bố, mẹ và con ở trong ảnh. Bạn có thấy chúng tôi không?|us|Nhóm có người nói, đứng sau see, nên dùng us.
+F|Điền đại từ đúng.|You and Nga did well. The teacher is proud of ___.|Bạn và Nga làm tốt lắm. Cô giáo tự hào về các bạn.|you|Đang nói với you and Nga nên dùng you.
+F|Điền đại từ đúng.|Does Peter like football? – No, ___ hates it.|Peter có thích bóng đá không? – Không, cậu ấy ghét nó.|he|Trước động từ hates cần chủ ngữ he.
+F|Điền đại từ đúng.|I bought two tickets. One of ___ is for you.|Tôi mua hai vé. Một trong số chúng là cho bạn.|them|Sau giới từ of dùng tân ngữ. Two tickets là số nhiều nên dùng them.
+F|Điền đại từ đúng.|Some of ___ are tired, so we need a break.|Một số người trong chúng tôi mệt nên chúng tôi cần nghỉ.|us|Vế sau dùng we, còn sau giới từ of thì đổi thành us.
+F|Điền đại từ đúng.|My son is afraid of dogs, but dogs like ___.|Con trai tôi sợ chó, nhưng chó lại thích thằng bé.|him|Son là nam, làm tân ngữ của like, nên dùng him.
+F|Thay phần trong ngoặc bằng một đại từ.|I gave (Nam's sister) the keys.  →  I gave ___ the keys.|Tôi đưa chìa khóa cho em gái của Nam.|her|Người nhận là sister, nữ, không phải Nam, nên dùng her.
+F|Thay phần trong ngoặc bằng một đại từ.|I gave my sister (the keys).  →  I gave ___ to my sister.|Tôi đưa chìa khóa cho em gái tôi.|them|Phần được thay là the keys, số nhiều, nên dùng them.
+F|Thay phần trong ngoặc bằng một đại từ.|She sits next to (Mai's brother).  →  She sits next to ___.|Cô ấy ngồi cạnh anh trai của Mai.|him|Từ chính là brother, nam, đứng sau next to, nên dùng him.
+F|Thay phần trong ngoặc bằng một đại từ.|(Mai's brothers) play chess.  →  ___ play chess.|Các anh trai của Mai chơi cờ.|They|Brothers là số nhiều và là chủ ngữ của play nên dùng They.
+F|Thay phần trong ngoặc bằng một đại từ.|Tell (your friend and me) the truth.  →  Tell ___ the truth.|Hãy nói sự thật cho bạn của bạn và tôi.|us|Your friend and me có người nói nên thay bằng us.
+F|Điền hai đại từ, cách nhau bằng dấu cách.|Lan has a problem. Please help ___ with ___.|Lan có một rắc rối. Hãy giúp cô ấy giải quyết nó.|her it|Người cần giúp là cô ấy: her. A problem là vật số ít: it.
+F|Điền hai đại từ, cách nhau bằng dấu cách.|I love my kids and ___ love ___, too.|Tôi yêu các con và chúng cũng yêu tôi.|they me|Chỗ đầu là chủ ngữ của love: they. Chỗ sau là tân ngữ: me.
+F|Điền hai đại từ, cách nhau bằng dấu cách.|Ask Mr Tan. ___ knows the answer, so listen to ___.|Hãy hỏi ông Tân. Ông ấy biết câu trả lời, nên hãy nghe ông ấy.|He him|Trước knows là chủ ngữ He, sau giới từ to là tân ngữ him.
+C|Tìm câu SAI.|||Him and I work together.;He and I work together.;She works with him and me.;They work with us.|Him không làm chủ ngữ được. Phải là He and I work together.
+C|Tìm câu SAI.|||This letter is from she.;This letter is from her.;This letter is for him.;This letter is about them.|Sau giới từ from phải dùng tân ngữ her.
+C|Tìm câu SAI.|||Turn off it.;Turn it off.;Turn off the light.;Turn the light off.|Đại từ it phải đứng giữa turn và off: Turn it off.
+C|Chọn câu đúng.||Cô ấy nói chuyện với tôi về anh ấy.|She talks to me about him.;She talks to I about he.;Her talks to me about him.;She talks to me about he.|She là chủ ngữ. Sau to và about dùng tân ngữ me, him.
+C|Chọn câu đúng.||Bạn có thể đợi anh trai tôi và tôi không?|Can you wait for my brother and me?;Can you wait for my brother and I?;Can you wait for me brother and I?;Can you wait my brother and me?|Sau wait for dùng tân ngữ, nên cả cụm là my brother and me.
+C|Chọn bản dịch đúng.||Chúng tôi mua hoa và tặng chúng cho cô ấy.|We buy flowers and give them to her.;We buy flowers and give it to her.;We buy flowers and give they to she.;Us buy flowers and give them to her.|Flowers là số nhiều nên dùng them, người nhận đứng sau to là her.
+C|Chọn từ đúng cho cả hai chỗ trống.|Look at ___! ___ is flying!|Nhìn nó kìa! Nó đang bay!|it / It;its / It;it / Its;it / He's|Sau at dùng tân ngữ it. It cũng là chủ ngữ, hai dạng giống nhau.
+C|Chọn từ đúng cho cả hai chỗ trống.|___ invited Kate and ___ to dinner.|Họ mời Kate và tôi ăn tối.|They / me;They / I;Them / me;Them / I|They là chủ ngữ của invited. Kate and me là tân ngữ.
+C|"them" thay cho cụm nào?|Buy the eggs and put them in the fridge.|Mua trứng rồi cất chúng vào tủ lạnh.|the eggs;the fridge;you;the shop|Them là số nhiều. Trong câu chỉ có the eggs là số nhiều và được cất đi.
+C|"her" thay cho ai?|Hoa's brother is calling her.|Anh trai của Hoa đang gọi cô ấy.|Hoa;Hoa's brother;the caller;I|Her chỉ người nữ nhận cuộc gọi, tức là Hoa. Anh trai là người gọi.

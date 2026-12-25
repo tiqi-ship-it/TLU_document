@@ -1,0 +1,84 @@
+# loại|yêu cầu|câu|dịch|lựa chọn (đáp án đúng đứng đầu) hoặc các đáp án chấp nhận|giải thích
+[easy]
+C||I ___ a student.|Tôi là học sinh.|am;is;are;be|Chủ ngữ I luôn đi với am.
+C||She ___ my teacher.|Cô ấy là giáo viên của tôi.|is;am;are;be|She là ngôi thứ ba số ít nên dùng is.
+C||They ___ at home.|Họ đang ở nhà.|are;is;am;be|They là số nhiều nên dùng are.
+C||We ___ from Vietnam.|Chúng tôi đến từ Việt Nam.|are;is;am;be|We là số nhiều nên dùng are.
+C||It ___ a cat.|Nó là một con mèo.|is;are;am;be|It là số ít nên dùng is.
+C||You ___ very kind.|Bạn rất tốt bụng.|are;is;am;be|You luôn đi với are, dù là một người hay nhiều người.
+C|Chọn đại từ thay cho phần trong ngoặc.|(Lan) ___ is my sister.|Lan là chị gái tôi.|She;He;It;They|Lan là chị gái, một người nữ, nên thay bằng She.
+C|Chọn đại từ thay cho phần trong ngoặc.|(My father) ___ is a doctor.|Bố tôi là bác sĩ.|He;She;It;We|My father là một người nam nên thay bằng He.
+C|Chọn đại từ thay cho phần trong ngoặc.|(The book) ___ is on the table.|Quyển sách ở trên bàn.|It;He;She;They|The book là một đồ vật nên thay bằng It.
+C|Chọn đại từ thay cho phần trong ngoặc.|(Nam and Hoa) ___ are friends.|Nam và Hoa là bạn bè.|They;We;He;You|Hai người khác, không có tôi, nên thay bằng They.
+C||He ___ not tired.|Anh ấy không mệt.|is;are;am;be|He đi với is. Câu phủ định thêm not ngay sau is.
+C||___ you hungry?|Bạn có đói không?|Are;Is;Am;Be|Câu hỏi đưa to be lên trước chủ ngữ. You đi với are.
+C||___ she a nurse?|Cô ấy có phải là y tá không?|Is;Are;Am;Do|She đi với is, và is đứng đầu câu hỏi.
+C|Chọn dạng viết tắt đúng của "I am".|___ happy today.|Hôm nay tôi vui.|I'm;Im;I'am;I's|I am viết tắt thành I'm, dấu nháy thay cho chữ a.
+C|Chọn dạng viết tắt đúng của "They are".|___ in the garden.|Họ ở trong vườn.|They're;Their;There;They's|They are viết tắt thành They're. Their và There là hai từ khác nghĩa.
+C|Chọn câu trả lời ngắn đúng.|Are you a student? – Yes, ___.|Bạn là học sinh à? – Vâng.|I am;I'm;I are;you are|Trả lời ngắn với Yes phải viết đầy đủ I am, không viết tắt I'm.
+F|Điền am, is hoặc are.|My name ___ Minh.|Tên tôi là Minh.|is|My name là một cái tên, số ít, nên dùng is.
+F|Điền am, is hoặc are.|The dogs ___ big.|Những con chó thì to.|are|The dogs là số nhiều nên dùng are.
+F|Điền am, is hoặc are.|I ___ ten years old.|Tôi mười tuổi.|am|Nói tuổi trong tiếng Anh dùng to be. I đi với am.
+F|Điền đại từ chủ ngữ.|Tom is my friend. ___ is from London.|Tom là bạn tôi. Cậu ấy đến từ London.|He|Tom là nam và là chủ ngữ của câu sau nên dùng He.
+[medium]
+C||My brother and I ___ in the same class.|Anh trai tôi và tôi học cùng lớp.|are;am;is;be|My brother and I bằng We nên dùng are. Đừng chỉ nhìn chữ I đứng cạnh chỗ trống.
+C||Her eyes ___ brown.|Mắt cô ấy màu nâu.|are;is;am;be|Chủ ngữ là eyes, số nhiều, nên dùng are.
+C||The weather ___ nice today.|Hôm nay thời tiết đẹp.|is;are;am;be|Weather không đếm được nên đi với is.
+C|Chọn đại từ thay cho phần trong ngoặc.|(You and Mai) ___ are late.|Bạn và Mai đến muộn.|You;They;We;She|Nhóm có người đang nghe thì gọi chung là You (các bạn).
+C|Chọn đại từ thay cho phần trong ngoặc.|(Linh and I) ___ are neighbours.|Linh và tôi là hàng xóm.|We;They;You;I|Nhóm có người nói thì gọi chung là We.
+C|Chọn đại từ thay cho phần trong ngoặc.|(The keys) ___ are in my bag.|Chùm chìa khóa ở trong túi tôi.|They;It;We;He|Đồ vật số nhiều cũng thay bằng They, không chỉ người.
+C|Chọn câu phủ định đúng.||Họ không phải là bác sĩ.|They aren't doctors.;They don't be doctors.;They not are doctors.;They isn't doctors.|To be tự tạo phủ định: are + not. Không mượn do.
+C|Chọn câu hỏi đúng.||Anh ấy có phải là anh trai bạn không?|Is he your brother?;Does he your brother?;He is your brother is?;Are he your brother?|Câu hỏi với to be chỉ cần đảo is lên trước he.
+C|Chọn câu trả lời ngắn đúng.|Is your mother at work? – No, ___.|Mẹ bạn có đang ở chỗ làm không? – Không.|she isn't;she is;it isn't;she not|My mother thay bằng she, trả lời No thì dùng isn't.
+C|Chọn câu trả lời ngắn đúng.|Are Lan and Huy ready? – Yes, ___.|Lan và Huy sẵn sàng chưa? – Rồi.|they are;they're;we are;she is|Hai người thay bằng they. Trả lời ngắn với Yes không viết tắt.
+C|Chọn câu đúng.||Tôi 15 tuổi.|I am fifteen years old.;I have fifteen years old.;I am fifteen year.;I have fifteen years.|Tiếng Anh nói tuổi bằng to be, không dùng have.
+C|Chọn câu đúng.||Trời lạnh.|It is cold.;Is cold.;The weather cold.;He is cold.|Câu tiếng Anh cần chủ ngữ. Nói về thời tiết thì dùng It.
+C||Where ___ your parents?|Bố mẹ bạn ở đâu?|are;is;am;do|Chủ ngữ là your parents, số nhiều, nên dùng are.
+C||What ___ your phone number?|Số điện thoại của bạn là gì?|is;are;am;does|Phone number là số ít nên dùng is.
+F|Điền am, is hoặc are.|My friends ___ very funny.|Các bạn tôi rất hài hước.|are|My friends là số nhiều nên dùng are.
+F|Điền am, is hoặc are.|This music ___ too loud.|Nhạc này to quá.|is|Music không đếm được nên đi với is.
+F|Điền am, is hoặc are.|You and I ___ a good team.|Bạn và tôi là một đội ăn ý.|are|You and I bằng We nên dùng are.
+F|Điền am, is hoặc are.|___ I late?|Tôi có đến muộn không?|Am|Chủ ngữ I đi với am, đảo lên đầu câu hỏi.
+F|Điền am, is hoặc are.|Mr Brown and his wife ___ on holiday.|Ông Brown và vợ đang đi nghỉ.|are|Hai người là số nhiều nên dùng are.
+F|Điền am, is hoặc are.|The soup ___ hot.|Món súp nóng.|is|The soup không đếm được nên đi với is.
+F|Điền đại từ chủ ngữ.|My aunt is a singer. ___ is famous.|Cô tôi là ca sĩ. Cô ấy nổi tiếng.|She|Aunt là nữ nên dùng She.
+F|Điền đại từ chủ ngữ.|The windows are old. ___ are dirty, too.|Các cửa sổ đã cũ. Chúng còn bẩn nữa.|They|The windows là vật số nhiều nên dùng They.
+F|Điền đại từ chủ ngữ.|Peter and I are cousins. ___ are the same age.|Peter và tôi là anh em họ. Chúng tôi bằng tuổi.|We|Peter and I có người nói nên dùng We.
+F|Điền đại từ chủ ngữ.|Look at the sky! ___ is so blue.|Nhìn bầu trời kìa! Nó xanh quá.|It|The sky là một vật số ít nên dùng It.
+F|Viết dạng phủ định của to be.|I'm from Hue. I ___ from Hanoi.|Tôi đến từ Huế. Tôi không đến từ Hà Nội.|am not;'m not|Phủ định của am là am not, có thể viết I'm not. Không có dạng amn't.
+F|Viết dạng phủ định của to be.|It's Monday today. It ___ Sunday.|Hôm nay là thứ Hai. Không phải Chủ nhật.|is not;isn't;'s not|It đi với is. Phủ định là is not hoặc isn't.
+F|Viết dạng phủ định của to be.|The shops ___ open. They're closed.|Các cửa hàng không mở. Chúng đóng cửa rồi.|are not;aren't|The shops là số nhiều nên dùng are not hoặc aren't.
+F|Hoàn thành câu trả lời ngắn.|Is it your bag? – Yes, it ___.|Đây là túi của bạn à? – Vâng.|is|Trả lời ngắn lặp lại to be của câu hỏi: Yes, it is.
+F|Hoàn thành câu trả lời ngắn.|Are you a teacher? – No, I ___.|Bạn là giáo viên à? – Không.|am not;'m not|Hỏi you thì trả lời I. Phủ định là I am not hoặc I'm not.
+F|Điền am, is hoặc are.|Our classroom ___ on the second floor.|Lớp học của chúng tôi ở tầng hai.|is|Our classroom là một phòng, số ít, nên dùng is. Our không làm danh từ thành số nhiều.
+[hard]
+F|Điền am, is hoặc are.|The boxes on the chair ___ empty.|Những cái hộp trên ghế trống rỗng.|are|Chủ ngữ chính là The boxes, số nhiều. The chair chỉ cho biết vị trí.
+F|Điền am, is hoặc are.|The colour of these shoes ___ strange.|Màu của đôi giày này lạ.|is|Chủ ngữ chính là The colour, số ít. These shoes nằm trong cụm of.
+F|Điền am, is hoặc are.|One of my cousins ___ a pilot.|Một trong các anh em họ của tôi là phi công.|is|Chủ ngữ là One, chỉ một người, nên dùng is.
+F|Điền am, is hoặc are.|The children in this photo ___ my students.|Những đứa trẻ trong bức ảnh này là học trò của tôi.|are|Children là số nhiều của child nên dùng are.
+F|Điền am, is hoặc are.|Everyone in my family ___ tall.|Mọi người trong nhà tôi đều cao.|is|Everyone nghĩa là mọi người nhưng ngữ pháp tính là số ít nên dùng is.
+F|Điền am, is hoặc are.|The milk in the glasses ___ warm.|Sữa trong mấy cái ly còn ấm.|is|Chủ ngữ chính là The milk, không đếm được, nên dùng is.
+F|Điền am, is hoặc are.|My trousers ___ wet.|Quần của tôi bị ướt.|are|Trousers luôn ở dạng số nhiều trong tiếng Anh nên dùng are.
+F|Điền am, is hoặc are.|The news ___ good.|Tin tức tốt lành.|is|News có chữ s nhưng là danh từ không đếm được nên dùng is.
+F|Điền am, is hoặc are.|How old ___ your grandmother?|Bà của bạn bao nhiêu tuổi?|is|Chủ ngữ your grandmother là số ít nên dùng is.
+F|Điền am, is hoặc are.|Why ___ the doors open?|Sao các cánh cửa lại mở?|are|Chủ ngữ the doors là số nhiều nên dùng are.
+F|Điền am, is hoặc are.|Mum says I ___ too thin.|Mẹ bảo tôi gầy quá.|am|Chủ ngữ ngay trước chỗ trống là I, không phải Mum, nên dùng am.
+F|Điền đại từ chủ ngữ.|My sister and her husband live in Da Nang. ___ are both chefs.|Chị tôi và chồng sống ở Đà Nẵng. Cả hai đều là đầu bếp.|They|Hai người khác, không có người nói, nên dùng They.
+F|Điền đại từ chủ ngữ.|You and your sister are early. ___ are the first guests!|Bạn và em gái đến sớm. Các bạn là những vị khách đầu tiên!|You|Đang nói trực tiếp với you and your sister nên gọi chung là You.
+F|Điền đại từ chủ ngữ.|My teacher is Mrs Green. ___ is very patient.|Giáo viên của tôi là cô Green. Cô ấy rất kiên nhẫn.|She|Mrs dùng cho phụ nữ nên đại từ là She.
+F|Điền đại từ chủ ngữ.|What time is it? – ___ is half past six.|Mấy giờ rồi? – Sáu giờ rưỡi.|It|Nói giờ giấc luôn dùng chủ ngữ It.
+F|Điền đại từ chủ ngữ.|These are my glasses. ___ are new.|Đây là kính của tôi. Nó mới.|They|Glasses (kính đeo mắt) luôn là số nhiều nên thay bằng They.
+F|Điền đại từ và to be (2 từ).|My uncle isn't here. ___ in hospital.|Chú tôi không ở đây. Chú ấy đang nằm viện.|He is;He's|Uncle là nam nên dùng He, đi với is.
+F|Điền đại từ và to be (2 từ).|Don't touch those plates. ___ hot.|Đừng chạm vào mấy cái đĩa đó. Chúng nóng đấy.|They are;They're|Those plates là số nhiều nên dùng They are.
+F|Điền đại từ và to be (2 từ).|Mum, Dad and I are at the beach. ___ very happy.|Mẹ, bố và tôi đang ở bãi biển. Chúng tôi rất vui.|We are;We're|Nhóm có người nói nên dùng We are.
+F|Điền to be và đại từ để tạo câu hỏi (2 từ).|Where is my hat? ___ on the bed?|Mũ của tôi đâu? Nó ở trên giường à?|Is it|My hat thay bằng it. Câu hỏi đảo is lên trước.
+F|Điền to be và đại từ để tạo câu hỏi (2 từ).|I can't see the boys. ___ outside?|Tôi không thấy mấy cậu bé. Chúng ở ngoài à?|Are they|The boys thay bằng they. Câu hỏi đảo are lên trước.
+C|Chọn câu đúng.|||Are you and Nam brothers?;Is you and Nam brothers?;Do you and Nam brothers?;You and Nam are brothers are?|You and Nam là số nhiều nên dùng Are, và Are đứng đầu câu hỏi.
+C|Tìm câu SAI.|||She not is at school.;She isn't at school.;She's not at school.;She is not at school.|Not phải đứng sau is. Ba câu còn lại là ba cách viết đúng của cùng một ý.
+C|Tìm câu SAI.|||Is raining today.;It's sunny today.;It isn't windy today.;Is it cold today?|Câu nói về thời tiết phải có chủ ngữ It: It is raining today.
+C|Tìm câu SAI.|||Yes, he's.;Yes, he is.;No, he isn't.;No, he's not.|Câu trả lời ngắn bắt đầu bằng Yes không được viết tắt: Yes, he is.
+C|Chọn bản dịch đúng.||Tôi đói và em gái tôi khát.|I am hungry and my sister is thirsty.;I have hungry and my sister has thirsty.;I am hungry and my sister are thirsty.;I hungry and my sister thirsty.|Đói, khát là tính từ nên cần to be. I đi với am, my sister đi với is.
+C|Chọn bản dịch đúng.||Bạn bao nhiêu tuổi?|How old are you?;How many years are you?;How old do you have?;How old you are?|Hỏi tuổi dùng How old + are + you.
+C|Chọn câu hỏi phù hợp với câu trả lời.|___ – No, they aren't. They're students.|Không, họ không phải. Họ là sinh viên.|Are they teachers?;Is he a teacher?;Are you teachers?;Who are they?|Trả lời No, they aren't thì câu hỏi phải là Are they...?
+C|Chọn từ đúng cho cả hai chỗ trống.|___ parents are here. ___ at the door.|Bố mẹ của họ ở đây. Họ đang ở cửa.|Their / They're;They're / Their;There / Their;Their / There|Trước danh từ parents cần Their (của họ). Chỗ sau là They're, viết tắt của They are.
+C|Chọn từ đúng cho cả hai chỗ trống.|Anna and Ben ___ married, but Ben ___ in Japan now.|Anna và Ben đã kết hôn, nhưng giờ Ben ở Nhật.|are / is;is / is;are / are;is / are|Anna and Ben là hai người nên dùng are. Ben là một người nên dùng is.

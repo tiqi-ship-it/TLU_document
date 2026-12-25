@@ -1,7 +1,7 @@
 # LexiLibre — Nền tảng Học Tiếng Anh 5 Phân hệ & Từ điển Mở Không Giới Hạn Vĩnh Viễn
 
 > **5-Module Dark-Teal English Learning & Permanent Unlimited Open Vocabulary Lookup Platform**  
-> **Local-first SQLite3 (WAL + FTS5) · 235,601+ Verified Open-Source Entries · 36 Grammar Lessons (A1–C2) · 796 CEFR Vocab Lessons · 44 IPA Phonemes · SM-2 SRS · Zero Quotas · Zero Paywalls · Zero Login Gates**
+> **Local-first SQLite3 (WAL + FTS5) · 235,601+ Verified Open-Source Entries · 42 Grammar Lessons (A1–C2) · 796 CEFR Vocab Lessons · 44 IPA Phonemes · SM-2 SRS · Zero Quotas · Zero Paywalls · Zero Login Gates**
 
 ---
 
@@ -66,8 +66,8 @@ Bên cạnh lõi tra cứu từ điển `<15ms`, **LexiLibre** cung cấp hệ s
 
 | # | Phân hệ *(Module)* | Đường dẫn SPA *(Routes)* | Chức năng chính *(Verified Capabilities)* |
 |---|---|---|---|
-| **1** | **Trang chủ** *(Home Dashboard)* | `/` | Banner tổng quan số liệu thực (`235,601` mục từ, `36` bài ngữ pháp, `796` bài CEFR, `44` âm IPA), **Cây tăng trưởng XP 6 giai đoạn** (*Hạt giống → Kết trái*), chuỗi ngày học (**Streak**) & biểu đồ hoạt động `T2–CN`. |
-| **2** | **Lộ trình** *(Learning Roadmap)* | `/roadmap` | 3 lộ trình song song mở khóa hoàn toàn: **Ngữ pháp A1–C2** (`36` bài + bài kiểm tra xếp lớp & quiz từng bài), **Từ vựng theo 12 chủ đề học thuật/IELTS** (`432` từ nạp trực tiếp từ DB), và **Từ vựng CEFR A1–C2** (`796` bài / `9,513` từ xác thực) với 4 chế độ luyện tập: *Học thẻ 3D*, *Bài tập trắc nghiệm*, *Nghe viết (Dictation)* và *Tra cứu chi tiết*. |
+| **1** | **Trang chủ** *(Home Dashboard)* | `/` | Banner tổng quan số liệu thực (`235,601` mục từ, `42` bài ngữ pháp, `796` bài CEFR, `44` âm IPA), **Cây tăng trưởng XP 6 giai đoạn** (*Hạt giống → Kết trái*), chuỗi ngày học (**Streak**) & biểu đồ hoạt động `T2–CN`. |
+| **2** | **Lộ trình** *(Learning Roadmap)* | `/roadmap` | 3 lộ trình song song mở khóa hoàn toàn: **Ngữ pháp A1–C2** (`42` bài + bài kiểm tra xếp lớp & quiz từng bài), **Từ vựng theo 12 chủ đề học thuật/IELTS** (`432` từ nạp trực tiếp từ DB), và **Từ vựng CEFR A1–C2** (`796` bài / `9,513` từ xác thực) với 4 chế độ luyện tập: *Học thẻ 3D*, *Bài tập trắc nghiệm*, *Nghe viết (Dictation)* và *Tra cứu chi tiết*. |
 | **3** | **Ôn tập SRS** *(Spaced Repetition)* | `/review` | Hai kiểu ôn: **Lật thẻ** và **Điền từ** (gõ nghĩa tiếng Việt vào chỗ trống, sai thì điền lại). Thuật toán lặp lại ngắt quãng **SM-2** (`Quên` / `Khó` / `Tốt` / `Dễ`), tạo bộ thẻ tùy chỉnh bằng **dán hàng loạt tự điền IPA + nghĩa + ví dụ** (`POST /api/v1/learning/decks/enrich`, không cần đăng nhập), bộ thẻ tự động *"Từ đã lưu"*, quản lý Từ yêu thích, Lịch sử tra cứu và xuất Excel CSV (UTF-8 BOM) / JSON. |
 | **4** | **Học liệu** *(Study Resources)* | `/hoc-lieu`, `/hoc-lieu/:slug` | `8` bộ cẩm nang & bảng tra cứu nhanh biên soạn song ngữ (*12 thì tiếng Anh*, *44 âm IPA*, *Phrasal Verbs*, *UK vs US*, *SRS*, *Collocations*, *Câu phức & Đảo ngữ*, *Cẩm nang LexiLibre*) có tìm kiếm, lọc theo Nhóm/Trình độ/Định dạng và thẻ từ vựng bấm tra cứu 1 chạm. |
 | **5** | **Công cụ & Bảng 44 âm IPA** *(Tools Hub)* | `/cong-cu`, `/cong-cu/tra-cuu-tu-vung`, `/cong-cu/bang-ipa` | Trung tâm công cụ không giới hạn gồm **Tra cứu từ điển EN–VI / EN–EN / VI–EN `<15ms`** (IPA UK/US, âm thanh 3 tầng, collocations, trợ lý AI tùy chọn) và **Bảng 44 âm IPA tiếng Anh tương tác** (`12` nguyên âm đơn, `8` nguyên âm đôi, `24` phụ âm kèm hướng dẫn đặt lưỡi/môi/luồng hơi & `176` từ ví dụ nạp trực tiếp từ DB). |
@@ -299,8 +299,8 @@ Dành cho nhu cầu làm giàu ngoại tuyến quy mô lớn từ các gói **Ka
 
 | Method & Path | Yêu cầu đăng nhập? | Mô tả *(Summary)* |
 |---|---|---|
-| `GET /api/v1/learning/overview` | Không | Thống kê tổng quan thực từ DB (`36` bài ngữ pháp, `796` bài CEFR, `12` chủ đề, `235,601` mục từ, `44` IPA, `8` học liệu) |
-| `GET /api/v1/learning/grammar[/{lesson_id}]` | Không | Lộ trình ngữ pháp A1–C2 (`36` bài mở khóa 100%, quiz xếp lớp & quiz từng bài; hỗ trợ `?level=`) |
+| `GET /api/v1/learning/overview` | Không | Thống kê tổng quan thực từ DB (`42` bài ngữ pháp, `796` bài CEFR, `12` chủ đề, `235,601` mục từ, `44` IPA, `8` học liệu) |
+| `GET /api/v1/learning/grammar[/{lesson_id}]` | Không | Lộ trình ngữ pháp A1–C2 (`42` bài mở khóa 100%, quiz xếp lớp & quiz từng bài; hỗ trợ `?level=`) |
 | `GET /api/v1/learning/cefr-vocab` | Không | Bài học từ vựng CEFR A1–C2 nạp trực tiếp từ `dictionary.db` (`?level=A1&lesson=1&lesson_size=12&q=`) |
 | `GET /api/v1/learning/topics[/{slug}]` | Không | `12` chủ đề học thuật/IELTS (`432` từ, `3` bài/chủ đề nạp trực tiếp từ DB) |
 | `GET /api/v1/learning/ipa-chart` | Không | Bảng **44 âm IPA tiếng Anh** (`12` nguyên âm đơn, `8` nguyên âm đôi, `24` phụ âm + `176` ví dụ nạp từ DB; `?group=`) |

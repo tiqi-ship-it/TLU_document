@@ -9,7 +9,7 @@ Mở là dùng được ngay trên máy tính và điện thoại, không cần 
 ## Web có gì
 
 - **Từ điển** Anh–Việt, Anh–Anh, Việt–Anh với 235.601 mục từ, phiên âm Anh và Mỹ, gợi ý khi gõ sai.
-- **Lộ trình** 36 bài ngữ pháp từ A1 đến C2, từ vựng theo trình độ và 12 chủ đề học thuật.
+- **Lộ trình** 42 bài ngữ pháp từ A1 đến C2 (các bài A1 đầu có ba mức Dễ, Vừa, Khó), từ vựng theo trình độ và 12 chủ đề học thuật.
 - **Ôn tập** bằng bộ thẻ tự tạo, lật thẻ hoặc **Điền từ**: gõ nghĩa tiếng Việt, sai thì điền lại.
 - **Bảng 44 âm IPA** và 8 bộ tài liệu tra nhanh.
 

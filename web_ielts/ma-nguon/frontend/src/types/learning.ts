@@ -29,6 +29,25 @@ export interface GrammarQuizQuestion {
   explanation_vi: string;
 }
 
+export type GrammarDifficulty = 'easy' | 'medium' | 'hard';
+
+/** Lựa chọn đúng luôn đứng đầu `options`; giao diện xáo trộn khi hiện. */
+export interface GrammarExercise {
+  type: 'choice' | 'fill';
+  prompt: string;
+  sentence: string;
+  vi: string;
+  options?: string[];
+  answers?: string[];
+  explanation_vi: string;
+}
+
+export interface GrammarTable {
+  title: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface GrammarLessonItem {
   id: string;
   order: number;
@@ -42,6 +61,11 @@ export interface GrammarLessonItem {
   examples: Array<{ en: string; vi: string }>;
   common_mistakes: Array<{ wrong: string; right: string; note_vi: string }>;
   quiz: GrammarQuizQuestion[];
+  /** Chỉ có ở bài kiểu mới: bảng lý thuyết và bài tập ba mức. */
+  tables?: GrammarTable[];
+  exercises?: Record<GrammarDifficulty, GrammarExercise[]>;
+  /** Bài cũ được bài này thay thế; ai học xong bài cũ thì coi như đã qua bài này. */
+  replaces?: string;
   unlocked: boolean;
   xp_reward: number;
 }
