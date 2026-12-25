@@ -17,7 +17,7 @@ export const DIFFICULTIES: DifficultyRule[] = [
     label: 'Dễ',
     stars: 1,
     pass: 15,
-    description: '20 câu cơ bản. Đúng từ 15 câu là qua, nhận 1★ và mở bài tiếp theo.',
+    description: '20 câu cơ bản. Đúng từ 15 câu là qua, nhận 1★ và tính là xong bài.',
   },
   {
     id: 'medium',
@@ -140,27 +140,9 @@ export function earnedStars(records: PracticeRecords, lessonId: string): number 
 }
 
 // ---------------------------------------------------------------------------
-// Hoàn thành và mở khóa
+// Hoàn thành bài
 // ---------------------------------------------------------------------------
 
 export function isLessonDone(lesson: GrammarLessonItem, completed: Set<string>): boolean {
   return completed.has(lesson.id) || (!!lesson.replaces && completed.has(lesson.replaces));
-}
-
-/**
- * Bài kiểu mới chỉ mở khi đã qua bài kiểu mới gần nhất phía trước (bỏ qua bài chưa có
- * bài tập, vì không có gì để qua). Các bài khác luôn mở.
- */
-export function isLessonLocked(
-  lessons: GrammarLessonItem[],
-  index: number,
-  completed: Set<string>
-): boolean {
-  const lesson = lessons[index];
-  if (!lesson.tables || isLessonDone(lesson, completed)) return false;
-  const previous = lessons
-    .slice(0, index)
-    .filter((l) => l.exercises)
-    .pop();
-  return !!previous && !isLessonDone(previous, completed);
 }
