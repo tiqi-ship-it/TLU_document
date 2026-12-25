@@ -55,7 +55,7 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
   const dictCountLabel = overview?.dictionary_entries_count
     ? `${Math.floor(overview.dictionary_entries_count / 1000)}k+`
     : '235k+';
-  const grammarCountLabel = overview?.grammar_lessons_count ?? 42;
+  const grammarCountLabel = overview?.grammar_lessons_count ?? 49;
 
   return (
     <div className="mx-auto max-w-[1340px] space-y-8 sm:space-y-10 animate-fade-slide">
@@ -294,8 +294,8 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
             {
               img: asset('art/card-grammar.jpg'),
               title: 'Ngữ pháp theo bậc CEFR',
-              desc: '42 bài học trọng tâm trải đều 6 bậc A1 đến C2. Lý thuyết cô đọng kèm công thức, lỗi thường gặp và bài tập tương tác.',
-              badge: `${overview?.grammar_lessons_count ?? 42} bài học`,
+              desc: '49 bài học trọng tâm trải đều 6 bậc A1 đến C2. Lý thuyết cô đọng kèm công thức, lỗi thường gặp và bài tập tương tác.',
+              badge: `${overview?.grammar_lessons_count ?? 49} bài học`,
               route: { page: 'roadmap', track: 'grammar' } as AppRoute,
             },
             {
@@ -462,7 +462,7 @@ export const HomeDashboardView: React.FC<HomeDashboardViewProps> = ({
               Bắt đầu hành trình tiếng Anh không giới hạn cùng LexiLibre
             </h2>
             <p className="max-w-xl text-sm text-[#bac9c8]">
-              Mở khóa trọn vẹn từ điển 235.601 mục từ, 42 bài ngữ pháp CEFR, 12 chủ đề học thuật, bảng 44 âm IPA và thẻ ôn tập SRS — hoàn toàn miễn phí.
+              Mở khóa trọn vẹn từ điển 235.601 mục từ, 49 bài ngữ pháp CEFR, 12 chủ đề học thuật, bảng 44 âm IPA và thẻ ôn tập SRS — hoàn toàn miễn phí.
             </p>
             <div>
               <button

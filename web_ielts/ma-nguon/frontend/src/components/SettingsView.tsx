@@ -187,7 +187,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 : 'Không giới hạn vĩnh viễn'}
             </strong>
             . {IS_STATIC ? 'Toàn bộ từ điển' : 'Toàn bộ từ điển cục bộ SQLite FTS5'}
-            {health ? ` (${health.dictionary_entries.toLocaleString('vi-VN')} mục từ)` : ''}, 42 bài Grammar CEFR, 12 chủ đề từ vựng, 44 âm IPA và thẻ SRS đều hoạt động không giới hạn.
+            {health ? ` (${health.dictionary_entries.toLocaleString('vi-VN')} mục từ)` : ''}, 49 bài Grammar CEFR, 12 chủ đề từ vựng, 44 âm IPA và thẻ SRS đều hoạt động không giới hạn.
           </p>
         </div>
 

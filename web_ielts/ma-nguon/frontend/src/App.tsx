@@ -1190,7 +1190,7 @@ export function App() {
             track={route.track}
             initialLevel={route.level}
             initialTopic={route.topic}
-            completedLessonIds={progress.completed_lesson_ids || []}
+            completedLessons={progress.completed_lessons || []}
             savedWordSet={favoriteWordSet}
             defaultAccent={settings.defaultAccent}
             onChangeTrack={(track, level, topic) =>

@@ -75,7 +75,7 @@ def test_learning_overview_counts_and_unlimited_policy(client: TestClient) -> No
     assert resp.status_code == 200
     data = resp.json()
 
-    assert data["grammar_lessons_count"] == 42
+    assert data["grammar_lessons_count"] == 49
     assert data["grammar_levels_count"] == 6
     assert data["cefr_vocab_lessons_count"] == 796
     assert data["cefr_vocab_words_count"] == 9513
@@ -94,12 +94,12 @@ def test_learning_overview_counts_and_unlimited_policy(client: TestClient) -> No
 
 
 # ---------------------------------------------------------------------------
-# 2. Grammar Roadmap (6 Levels A1–C2, 42 Lessons, Quizzes + Placement)
+# 2. Grammar Roadmap (6 Levels A1–C2, 49 Lessons, Quizzes + Placement)
 # ---------------------------------------------------------------------------
 
 
 def test_grammar_roadmap_all_levels_unlocked_quizzes_and_detail(client: TestClient) -> None:
-    """Verify GET /api/v1/learning/grammar returns 6 A1–C2 levels, 42 lessons,
+    """Verify GET /api/v1/learning/grammar returns 6 A1–C2 levels, 49 lessons,
     placement quizzes, lesson quizzes, level filtering, and single-lesson detail.
     """
     resp = client.get("/api/v1/learning/grammar")
@@ -107,15 +107,15 @@ def test_grammar_roadmap_all_levels_unlocked_quizzes_and_detail(client: TestClie
     data = resp.json()
 
     assert data["total_levels"] == 6
-    assert data["total_lessons"] == 42
+    assert data["total_lessons"] == 49
     assert data["all_unlocked"] is True
     assert len(data["levels"]) == 6
-    assert len(data["lessons"]) == 42
+    assert len(data["lessons"]) == 49
     assert [lvl["level"] for lvl in data["levels"]] == ["A1", "A2", "B1", "B2", "C1", "C2"]
 
     seen_ids: set[str] = set()
     for lvl in data["levels"]:
-        expected = 12 if lvl["level"] == "A1" else 6
+        expected = 19 if lvl["level"] == "A1" else 6
         assert lvl["lesson_count"] == expected
         assert [ls["order"] for ls in lvl["lessons"]] == list(range(1, expected + 1))
 

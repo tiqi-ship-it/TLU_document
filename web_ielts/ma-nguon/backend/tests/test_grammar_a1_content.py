@@ -1,13 +1,13 @@
-"""Kiểm tra câu hỏi của 8 bài A1: đủ số câu, đúng định dạng, không lặp."""
+"""Kiểm tra câu hỏi của 19 bài A1: đủ số câu, đúng định dạng, không lặp."""
 
 from __future__ import annotations
 
 import pytest
 
-from app.content.grammar_a1_lessons import A1_CORE_LESSONS, LEVEL_SIZES, parse_questions
+from app.content.grammar_a1_lessons import A1_LESSONS, LEVEL_SIZES, parse_questions
 
 
-@pytest.mark.parametrize("lesson", A1_CORE_LESSONS, ids=lambda ls: ls["id"])
+@pytest.mark.parametrize("lesson", A1_LESSONS, ids=lambda ls: ls["id"])
 def test_a1_lesson_questions(lesson: dict) -> None:
     assert lesson["tables"] and lesson["formulas"] and lesson["examples"] and lesson["common_mistakes"]
     if "exercises" not in lesson:

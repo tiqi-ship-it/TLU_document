@@ -21,7 +21,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from app.content.grammar_a1_lessons import A1_CORE_LESSONS
+from app.content.grammar_a1_lessons import A1_LESSONS
 from app.db.connections import app_db, dict_db
 from app.providers.base import canonical_pos, normalize_headword
 from app.services.dictionary_service import _generate_english_lemmas
@@ -113,7 +113,7 @@ def _short_text(raw: str | None, max_len: int = 180) -> str | None:
 
 
 # ===========================================================================
-# 1. ORIGINAL CEFR GRAMMAR ROADMAP (A1: 12 LESSONS, A2-C2: 6 LESSONS EACH = 42)
+# 1. ORIGINAL CEFR GRAMMAR ROADMAP (A1: 19 LESSONS, A2-C2: 6 LESSONS EACH = 49)
 # ===========================================================================
 
 GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
@@ -159,231 +159,7 @@ GRAMMAR_LEVELS_DATA: list[dict[str, Any]] = [
                 "explanation_vi": "Dùng 'at' trước giờ cụ thể (at 8:30 AM) và 'on' trước thứ trong tuần (on Monday).",
             },
         ],
-        "lessons": [
-            *A1_CORE_LESSONS,
-            {
-                "id": "a1-01-present-simple",
-                "order": 9,
-                "level": "A1",
-                "category": "Thì động từ",
-                "title": "Thì Hiện tại đơn (Present Simple)",
-                "summary": "Diễn tả sự thật hiển nhiên, nghề nghiệp, lịch trình cố định và thói quen hằng ngày.",
-                "explanation_vi": (
-                    "Thì Hiện tại đơn là nền tảng quan trọng nhất trong tiếng Anh. "
-                    "Với động từ thường, giữ nguyên mẫu cho I/You/We/They và thêm -s/-es cho He/She/It. "
-                    "Khi chuyển sang phủ định hoặc câu hỏi với động từ thường, mượn trợ động từ do/does và đưa động từ chính về nguyên mẫu."
-                ),
-                "formulas": [
-                    "Động từ thường (+): S + V(s/es) + O",
-                    "Động từ thường (-): S + do / does + not + V-inf",
-                    "Câu hỏi (?): Do / Does + S + V-inf?",
-                ],
-                "examples": [
-                    {"en": "Water boils at 100 degrees Celsius.", "vi": "Nước sôi ở 100 độ C."},
-                    {"en": "He teaches English at a local school.", "vi": "Anh ấy dạy tiếng Anh tại một trường địa phương."},
-                    {"en": "They do not work on Sundays.", "vi": "Họ không làm việc vào các ngày Chủ nhật."},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "She don't like spicy food.",
-                        "right": "She doesn't like spicy food.",
-                        "note_vi": "Ngôi thứ ba số ít (She/He/It) phải dùng trợ động từ 'does/doesn't', không dùng 'don't'.",
-                    },
-                    {
-                        "wrong": "Does he lives in Da Nang?",
-                        "right": "Does he live in Da Nang?",
-                        "note_vi": "Sau 'Does', động từ chính luôn quay về dạng nguyên mẫu không thêm -s.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "My father ___ to the office by motorbike every day.",
-                        "options": ["go", "goes", "going", "is go"],
-                        "answer_index": 1,
-                        "explanation_vi": "'My father' là ngôi thứ 3 số ít; động từ kết thúc bằng '-o' thêm '-es' -> 'goes'.",
-                    },
-                    {
-                        "question": "___ your friends enjoy learning languages?",
-                        "options": ["Does", "Are", "Do", "Is"],
-                        "answer_index": 2,
-                        "explanation_vi": "Chủ ngữ số nhiều 'your friends' + động từ thường 'enjoy' -> dùng trợ động từ 'Do'.",
-                    },
-                    {
-                        "question": "This dictionary ___ very useful for beginners.",
-                        "options": ["are", "am", "be", "is"],
-                        "answer_index": 3,
-                        "explanation_vi": "Trước tính từ 'useful' dùng động từ 'to be'; chủ ngữ số ít 'This dictionary' -> 'is'.",
-                    },
-                ],
-            },
-            {
-                "id": "a1-04-present-continuous",
-                "order": 10,
-                "level": "A1",
-                "category": "Thì động từ",
-                "title": "Thì Hiện tại tiếp diễn (Present Continuous)",
-                "summary": "Miêu tả hành động đang diễn ra tại thời điểm nói, sự việc tạm thời và kế hoạch đã sắp xếp gần.",
-                "explanation_vi": (
-                    "Thì Hiện tại tiếp diễn có cấu trúc am/is/are + V-ing. "
-                    "Dùng cho hành động đang xảy ra ngay lúc nói (now, at the moment), xu hướng tạm thời quanh hiện tại (this week, these days), "
-                    "hoặc lịch hẹn cá nhân đã ấn định trong tương lai gần. "
-                    "Lưu ý: các động từ chỉ trạng thái (stative verbs) như know, believe, want, like, understand thường không chia tiếp diễn."
-                ),
-                "formulas": [
-                    "(+) S + am / is / are + V-ing",
-                    "(-) S + am / is / are + not + V-ing",
-                    "(?) Am / Is / Are + S + V-ing?",
-                ],
-                "examples": [
-                    {"en": "I am reviewing new flashcards right now.", "vi": "Ngay lúc này tôi đang ôn tập các thẻ từ vựng mới."},
-                    {"en": "She is staying with her aunt this month.", "vi": "Tháng này cô ấy đang ở tạm nhà dì của mình."},
-                    {"en": "We are meeting our tutor tomorrow afternoon.", "vi": "Chiều mai chúng tôi sẽ gặp gia sư (đã hẹn trước)."},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "I am knowing the answer to this question.",
-                        "right": "I know the answer to this question.",
-                        "note_vi": "'know' là động từ trạng thái (stative verb), dùng Hiện tại đơn thay vì Hiện tại tiếp diễn.",
-                    },
-                    {
-                        "wrong": "He working on his report now.",
-                        "right": "He is working on his report now.",
-                        "note_vi": "Không được bỏ quên trợ động từ 'am/is/are' trước V-ing.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "Please be quiet. The baby ___.",
-                        "options": ["sleeps", "is sleeping", "sleeping", "are sleeping"],
-                        "answer_index": 1,
-                        "explanation_vi": "Hành động đang diễn ra ngay lúc nói với chủ ngữ số ít 'The baby' -> 'is sleeping'.",
-                    },
-                    {
-                        "question": "Which verb is normally NOT used in the Present Continuous?",
-                        "options": ["study", "write", "understand", "travel"],
-                        "answer_index": 2,
-                        "explanation_vi": "'understand' là động từ chỉ trạng thái nhận thức (stative verb), thường dùng thì đơn.",
-                    },
-                    {
-                        "question": "What ___ you ___ this weekend?",
-                        "options": ["do / doing", "are / doing", "is / doing", "are / do"],
-                        "answer_index": 1,
-                        "explanation_vi": "Câu hỏi kế hoạch sắp tới với chủ ngữ 'you' -> 'are you doing'.",
-                    },
-                ],
-            },
-            {
-                "id": "a1-05-prepositions-time-place",
-                "order": 11,
-                "level": "A1",
-                "category": "Giới từ",
-                "title": "Giới từ chỉ thời gian & nơi chốn (in / on / at)",
-                "summary": "Nắm quy tắc kim tự tháp ngược in -> on -> at từ khái quát đến cụ thể cho cả thời gian lẫn vị trí.",
-                "explanation_vi": (
-                    "Quy tắc dễ nhớ nhất cho in / on / at là từ RỘNG đến HẸP: "
-                    "'in' dùng cho khoảng thời gian lớn (năm, tháng, mùa, buổi: in 2026, in May, in the morning) và không gian bao quanh (in Vietnam, in a room). "
-                    "'on' dùng cho ngày cụ thể, thứ trong tuần (on Friday, on June 1st) và bề mặt (on the table, on the wall). "
-                    "'at' dùng cho mốc giờ chính xác (at 7:00, at noon, at night) và điểm vị trí cụ thể (at the bus stop, at home)."
-                ),
-                "formulas": [
-                    "IN: năm, tháng, mùa, buổi (trừ at night) | quốc gia, thành phố, bên trong vật",
-                    "ON: thứ, ngày tháng cụ thể | bề mặt, tầng lầu, phương tiện lớn (on a bus)",
-                    "AT: giờ chính xác, dịp lễ ngắn | địa điểm cụ thể (at school, at the door)",
-                ],
-                "examples": [
-                    {"en": "My birthday is on October 15th.", "vi": "Sinh nhật tôi vào ngày 15 tháng 10."},
-                    {"en": "I usually review vocabulary in the morning and at night.", "vi": "Tôi thường ôn từ vựng vào buổi sáng và ban đêm."},
-                    {"en": "Let's meet at the entrance of the library.", "vi": "Hãy gặp nhau ở cổng vào thư viện nhé."},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "I will see you in Monday morning.",
-                        "right": "I will see you on Monday morning.",
-                        "note_vi": "Dù có 'morning', nhưng gắn với thứ 'Monday' nên phải dùng 'on'.",
-                    },
-                    {
-                        "wrong": "She arrived to the airport at 6 PM.",
-                        "right": "She arrived at the airport at 6 PM.",
-                        "note_vi": "Động từ 'arrive' đi với 'at' (địa điểm nhỏ) hoặc 'in' (thành phố/quốc gia), không dùng 'arrive to'.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "We moved to this city ___ 2022.",
-                        "options": ["at", "on", "in", "by"],
-                        "answer_index": 2,
-                        "explanation_vi": "Trước năm dùng giới từ 'in' (in 2022).",
-                    },
-                    {
-                        "question": "There is a notebook ___ the desk.",
-                        "options": ["at", "on", "in", "into"],
-                        "answer_index": 1,
-                        "explanation_vi": "Vật nằm trên bề mặt bàn -> dùng 'on the desk'.",
-                    },
-                    {
-                        "question": "I prefer studying ___ night when the house is quiet.",
-                        "options": ["in", "on", "at", "during"],
-                        "answer_index": 2,
-                        "explanation_vi": "Cụm cố định chỉ thời điểm ban đêm là 'at night'.",
-                    },
-                ],
-            },
-            {
-                "id": "a1-06-can-there-is-questions",
-                "order": 12,
-                "level": "A1",
-                "category": "Cấu trúc câu cơ bản",
-                "title": "Động từ 'Can', 'There is/are' & Câu hỏi Wh-",
-                "summary": "Diễn đạt khả năng, sự tồn tại của sự vật và đặt câu hỏi lấy thông tin với What, Where, When, Why, How.",
-                "explanation_vi": (
-                    "'Can' diễn tả khả năng hoặc sự cho phép; động từ sau 'can/cannot (can't)' luôn ở dạng nguyên mẫu không 'to' và không thêm -s. "
-                    "'There is' dùng trước danh từ số ít hoặc không đếm được; 'There are' dùng trước danh từ số nhiều. "
-                    "Câu hỏi Wh- tuân theo trật tự: Từ hỏi (Wh-) + trợ động từ (am/is/are/do/does/can) + Chủ ngữ + Động từ."
-                ),
-                "formulas": [
-                    "Khả năng: S + can / can't + V-inf | Can + S + V-inf?",
-                    "Sự tồn tại: There is + N(số ít/không đếm được) | There are + N(số nhiều)",
-                    "Câu hỏi Wh-: Wh-word + Aux + S + V?",
-                ],
-                "examples": [
-                    {"en": "There are forty-four IPA sounds in English.", "vi": "Có bốn mươi bốn âm IPA trong tiếng Anh."},
-                    {"en": "She can speak Vietnamese and English fluently.", "vi": "Cô ấy có thể nói trôi chảy tiếng Việt và tiếng Anh."},
-                    {"en": "How often do you practice pronunciation?", "vi": "Bạn luyện phát âm thường xuyên như thế nào?"},
-                ],
-                "common_mistakes": [
-                    {
-                        "wrong": "He cans play the guitar very well.",
-                        "right": "He can play the guitar very well.",
-                        "note_vi": "Động từ khuyết thiếu 'can' không bao giờ thêm -s ở ngôi thứ 3 số ít.",
-                    },
-                    {
-                        "wrong": "Where you live?",
-                        "right": "Where do you live?",
-                        "note_vi": "Câu hỏi với động từ thường luôn cần trợ động từ 'do/does' trước chủ ngữ.",
-                    },
-                ],
-                "quiz": [
-                    {
-                        "question": "___ a lot of free resources on this platform.",
-                        "options": ["There is", "There are", "It has", "Have"],
-                        "answer_index": 1,
-                        "explanation_vi": "'resources' là danh từ đếm được số nhiều -> dùng 'There are'.",
-                    },
-                    {
-                        "question": "___ you help me pronounce this word?",
-                        "options": ["Can", "Do can", "Are", "Does"],
-                        "answer_index": 0,
-                        "explanation_vi": "Đưa 'Can' lên đầu câu để đặt câu hỏi đề nghị/khả năng.",
-                    },
-                    {
-                        "question": "___ does the library open on Saturdays?",
-                        "options": ["What time", "Who", "Which", "How many"],
-                        "answer_index": 0,
-                        "explanation_vi": "Hỏi giờ mở cửa dùng 'What time' hoặc 'When'.",
-                    },
-                ],
-            },
-        ],
+        "lessons": A1_LESSONS,
     },
     {
         "level": "A2",
@@ -3510,7 +3286,7 @@ STUDY_RESOURCES: list[dict[str, Any]] = [
                     "headers": ["Phân hệ LexiLibre", "Chức năng chính", "Cần đăng nhập?"],
                     "rows": [
                         ["Trang chủ & Từ điển", "Tra 235.601 mục từ, IPA UK/US, CEFR, đồng/trái nghĩa, collocations", "Không — Không giới hạn"],
-                        ["Lộ trình (A1–C2)", "42 bài Ngữ pháp + 790+ bài Từ vựng CEFR + 12 Chủ đề học thuật", "Không — Mở khóa 100%"],
+                        ["Lộ trình (A1–C2)", "49 bài Ngữ pháp + 790+ bài Từ vựng CEFR + 12 Chủ đề học thuật", "Không — Mở khóa 100%"],
                         ["Ôn tập (SRS)", "Flashcard lật 3D, SM-2 tự tính lịch ôn, dán hàng loạt tối đa 100 từ", "Không (Guest) / Tùy chọn đồng bộ"],
                         ["Học liệu & Công cụ", "8 cẩm nang chuyên sâu + Bảng tương tác 44 âm IPA + Đọc mẫu UK/US", "Không — Truy cập tự do"],
                     ],
@@ -3979,7 +3755,7 @@ class LearningService:
         }
 
     # ------------------------------------------------------------------
-    # 2. Grammar Roadmap (A1–C2, 42 Original Lessons)
+    # 2. Grammar Roadmap (A1–C2, 49 Original Lessons)
     # ------------------------------------------------------------------
 
     def get_grammar_roadmap(self, level: str | None = None) -> dict[str, Any]:

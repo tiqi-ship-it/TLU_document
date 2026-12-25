@@ -1,4 +1,4 @@
-"""8 bài ngữ pháp A1 nền tảng: lý thuyết ở đây, câu hỏi ở grammar_a1/*.txt.
+"""19 bài ngữ pháp A1: lý thuyết ở đây, câu hỏi ở grammar_a1/*.txt.
 
 Mỗi dòng câu hỏi có 6 phần ngăn bằng "|":
     loại|yêu cầu|câu|dịch|đáp án|giải thích
@@ -442,6 +442,559 @@ _LESSONS: list[dict[str, Any]] = [
             ("I have much books.", "I have a lot of books.", "Câu khẳng định thường dùng a lot of, và books không đi với much."),
         ),
     },
+    {
+        "id": "a1-adjectives-adverbs",
+        "file": "09-adjectives-adverbs.txt",
+        "category": "Từ loại",
+        "title": "Adjectives & adverbs",
+        "summary": "Tính từ tả người, vật; trạng từ tả cách làm.",
+        "explanation_vi": (
+            "Tính từ cho biết người hoặc vật như thế nào: a slow car. Trạng từ cho biết hành động diễn ra "
+            "như thế nào: He drives slowly. Tính từ đứng trước danh từ hoặc sau to be, "
+            "còn trạng từ chỉ cách thức thường đứng sau động từ hoặc sau tân ngữ."
+        ),
+        "tables": [
+            _table(
+                "Vị trí",
+                ["Loại từ", "Đứng ở đâu", "Ví dụ"],
+                [
+                    ["Tính từ", "trước danh từ", "a quiet room"],
+                    ["Tính từ", "sau be, look, feel, taste", "The room is quiet."],
+                    ["Trạng từ", "sau động từ", "She speaks quietly."],
+                    ["Trạng từ", "sau tân ngữ", "He opens the door quietly."],
+                ],
+            ),
+            _table(
+                "Đổi tính từ thành trạng từ",
+                ["Tính từ", "Cách đổi", "Trạng từ"],
+                [
+                    ["slow, quick", "+ ly", "slowly, quickly"],
+                    ["easy, happy", "y → ily", "easily, happily"],
+                    ["terrible, gentle", "le → ly", "terribly, gently"],
+                    ["good", "bất quy tắc", "well"],
+                    ["fast, hard, late, early", "giữ nguyên", "fast, hard, late, early"],
+                ],
+            ),
+        ],
+        "formulas": [
+            "tính từ + danh từ: a big house",
+            "S + be + tính từ: The house is big.",
+            "S + động từ + trạng từ: She sings beautifully.",
+            "Tính từ không có số nhiều: two big houses",
+        ],
+        "examples": _ex(
+            ("My sister is a careful driver.", "Chị tôi là người lái xe cẩn thận."),
+            ("My sister drives carefully.", "Chị tôi lái xe cẩn thận."),
+            ("He speaks English well.", "Anh ấy nói tiếng Anh giỏi."),
+        ),
+        "common_mistakes": _err(
+            ("She sings beautiful.", "She sings beautifully.", "Tả cách hát thì dùng trạng từ."),
+            ("a car red", "a red car", "Tính từ đứng trước danh từ, ngược với tiếng Việt."),
+            ("He runs fastly.", "He runs fast.", "Fast vừa là tính từ vừa là trạng từ, không thêm ly."),
+        ),
+    },
+    {
+        "id": "a1-adverbs-of-frequency",
+        "file": "10-adverbs-of-frequency.txt",
+        "category": "Từ loại",
+        "title": "Adverbs of frequency",
+        "summary": "always, usually, often, sometimes, never: nói mức độ thường xuyên.",
+        "explanation_vi": (
+            "Trạng từ tần suất cho biết việc gì xảy ra thường xuyên đến đâu. Nó đứng trước động từ thường "
+            "nhưng đứng sau to be. Các cụm như every day, once a week thường đứng cuối câu."
+        ),
+        "tables": [
+            _table(
+                "Mức độ thường xuyên",
+                ["Trạng từ", "Khoảng", "Nghĩa"],
+                [
+                    ["always", "100%", "luôn luôn"],
+                    ["usually", "80%", "thường thường"],
+                    ["often", "60%", "hay, thường"],
+                    ["sometimes", "40%", "thỉnh thoảng"],
+                    ["rarely", "10%", "hiếm khi"],
+                    ["never", "0%", "không bao giờ"],
+                ],
+            ),
+            _table(
+                "Vị trí trong câu",
+                ["Trường hợp", "Vị trí", "Ví dụ"],
+                [
+                    ["động từ thường", "trước động từ", "I always get up early."],
+                    ["to be", "sau to be", "She is always late."],
+                    ["phủ định", "sau don't / doesn't", "I don't usually eat meat."],
+                    ["câu hỏi", "sau chủ ngữ", "Do you often cook?"],
+                ],
+            ),
+        ],
+        "formulas": [
+            "S + trạng từ tần suất + động từ thường",
+            "S + am / is / are + trạng từ tần suất",
+            "How often + do / does + S + động từ?",
+            "once / twice / three times + a week",
+        ],
+        "examples": _ex(
+            ("I usually walk to school.", "Tôi thường đi bộ đến trường."),
+            ("He is never angry.", "Anh ấy không bao giờ giận."),
+            ("How often do you swim? – Twice a week.", "Bạn bơi bao lâu một lần? – Hai lần một tuần."),
+        ),
+        "common_mistakes": _err(
+            ("I drink always tea.", "I always drink tea.", "Trạng từ tần suất đứng trước động từ thường."),
+            ("She always is happy.", "She is always happy.", "Với to be thì trạng từ đứng sau."),
+            ("I don't never smoke.", "I never smoke.", "Never đã mang nghĩa phủ định nên không dùng thêm don't."),
+        ),
+    },
+    {
+        "id": "a1-05-prepositions-time-place",
+        "file": "11-prepositions.txt",
+        "category": "Giới từ",
+        "title": "Prepositions of time & place",
+        "summary": "in, on, at cho thời gian và nơi chốn, cùng các giới từ chỉ vị trí.",
+        "explanation_vi": (
+            "In, on, at đi từ rộng đến hẹp. In dùng cho khoảng lớn (năm, tháng, thành phố), on dùng cho ngày và bề mặt, "
+            "at dùng cho giờ và một điểm cụ thể. Các giới từ như under, next to, between, behind cho biết vị trí so với vật khác."
+        ),
+        "tables": [
+            _table(
+                "In, on, at",
+                ["Giới từ", "Thời gian", "Nơi chốn"],
+                [
+                    ["in", "in May, in 2026, in summer, in the morning", "in Vietnam, in the box, in the kitchen"],
+                    ["on", "on Monday, on 5 June, on Monday morning", "on the table, on the wall, on the second floor"],
+                    ["at", "at 7 o'clock, at night, at the weekend", "at home, at school, at the bus stop"],
+                ],
+            ),
+            _table(
+                "Giới từ chỉ vị trí",
+                ["Giới từ", "Nghĩa", "Ví dụ"],
+                [
+                    ["under", "ở dưới", "The cat is under the chair."],
+                    ["next to", "bên cạnh", "I sit next to Lan."],
+                    ["between", "ở giữa hai vật", "The bank is between the café and the school."],
+                    ["behind", "ở phía sau", "The garden is behind the house."],
+                    ["in front of", "ở phía trước", "The bus stops in front of the hotel."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "in + tháng, năm, mùa, buổi",
+            "on + thứ, ngày tháng, buổi của một ngày cụ thể",
+            "at + giờ, night, the weekend",
+            "Không dùng giới từ trước: today, tomorrow, every day, next week",
+        ],
+        "examples": _ex(
+            ("My birthday is in October.", "Sinh nhật tôi vào tháng Mười."),
+            ("The class starts at 8 o'clock on Monday.", "Lớp học bắt đầu lúc 8 giờ thứ Hai."),
+            ("The keys are on the table, next to the lamp.", "Chìa khóa ở trên bàn, bên cạnh cái đèn."),
+        ),
+        "common_mistakes": _err(
+            ("in Monday morning", "on Monday morning", "Đã có thứ cụ thể thì dùng on, dù có morning."),
+            ("in night", "at night", "In the morning, in the evening nhưng at night."),
+            ("I'll see you on next week.", "I'll see you next week.", "Trước next, last, every không dùng in, on, at."),
+        ),
+    },
+    {
+        "id": "a1-01-present-simple",
+        "file": "12-present-simple.txt",
+        "category": "Thì",
+        "title": "Present simple",
+        "summary": "Thì hiện tại đơn: thói quen, sự thật và lịch cố định.",
+        "explanation_vi": (
+            "Thì hiện tại đơn nói về thói quen, sự thật và lịch cố định. Với he, she, it, động từ thêm s hoặc es. "
+            "Câu phủ định và câu hỏi mượn do hoặc does, và khi đó động từ chính trở về nguyên mẫu."
+        ),
+        "tables": [
+            _table(
+                "Ba dạng câu",
+                ["Chủ ngữ", "Khẳng định", "Phủ định", "Câu hỏi"],
+                [
+                    ["I / You / We / They", "I work.", "I don't work.", "Do you work?"],
+                    ["He / She / It", "She works.", "She doesn't work.", "Does she work?"],
+                ],
+            ),
+            _table(
+                "Thêm s, es sau he, she, it",
+                ["Động từ tận cùng", "Cách đổi", "Ví dụ"],
+                [
+                    ["đa số", "+ s", "read → reads"],
+                    ["o, s, sh, ch, x", "+ es", "go → goes, watch → watches"],
+                    ["phụ âm + y", "y → ies", "study → studies"],
+                    ["nguyên âm + y", "+ s", "play → plays"],
+                    ["have", "bất quy tắc", "has"],
+                ],
+            ),
+        ],
+        "formulas": [
+            "(+) S + V / V-s / V-es",
+            "(-) S + don't / doesn't + V",
+            "(?) Do / Does + S + V?",
+            "Trả lời ngắn: Yes, I do. / No, she doesn't.",
+        ],
+        "examples": _ex(
+            ("He teaches English.", "Anh ấy dạy tiếng Anh."),
+            ("They don't work on Sundays.", "Họ không làm việc vào Chủ nhật."),
+            ("Does the shop open at nine?", "Cửa hàng có mở cửa lúc chín giờ không?"),
+        ),
+        "common_mistakes": _err(
+            ("She like coffee.", "She likes coffee.", "Chủ ngữ she thì động từ thêm s."),
+            ("He doesn't likes fish.", "He doesn't like fish.", "Đã có doesn't thì động từ về nguyên mẫu."),
+            ("Do she live here?", "Does she live here?", "She đi với does."),
+        ),
+    },
+    {
+        "id": "a1-like-love-hate-ving",
+        "file": "13-like-love-hate.txt",
+        "category": "Dạng thức động từ",
+        "title": "Like, love & hate + V-ing",
+        "summary": "Nói về việc mình thích, yêu hoặc ghét làm.",
+        "explanation_vi": (
+            "Sau like, love, enjoy, hate, khi nói về một hoạt động, ta dùng động từ thêm ing: I like swimming. "
+            "Sau các từ này cũng có thể là danh từ hoặc đại từ: I like music, I like it. "
+            "Riêng would like nghĩa là muốn, và đi với to + động từ."
+        ),
+        "tables": [
+            _table(
+                "Mức độ thích",
+                ["Động từ", "Nghĩa", "Ví dụ"],
+                [
+                    ["love", "rất thích", "I love cooking."],
+                    ["like / enjoy", "thích", "She enjoys reading."],
+                    ["don't mind", "không ngại", "I don't mind waiting."],
+                    ["don't like", "không thích", "He doesn't like running."],
+                    ["hate", "ghét", "They hate getting up early."],
+                ],
+            ),
+            _table(
+                "Cách thêm ing",
+                ["Động từ", "Cách đổi", "Ví dụ"],
+                [
+                    ["đa số", "+ ing", "read → reading"],
+                    ["tận cùng là e câm", "bỏ e + ing", "dance → dancing"],
+                    ["ngắn: phụ âm + nguyên âm + phụ âm", "gấp đôi chữ cuối", "swim → swimming"],
+                    ["tận cùng là ie", "ie → ying", "lie → lying"],
+                ],
+            ),
+        ],
+        "formulas": [
+            "S + like / love / enjoy / hate + V-ing",
+            "S + don't / doesn't + like + V-ing",
+            "Do / Does + S + like + V-ing?",
+            "would like + to + động từ: I'd like to go.",
+        ],
+        "examples": _ex(
+            ("My father loves fishing.", "Bố tôi rất thích câu cá."),
+            ("Do you like dancing?", "Bạn có thích nhảy không?"),
+            ("She hates washing the dishes.", "Cô ấy ghét rửa bát."),
+        ),
+        "common_mistakes": _err(
+            ("I like swim.", "I like swimming.", "Sau like cần V-ing khi nói về sở thích."),
+            ("She enjoys to read.", "She enjoys reading.", "Enjoy chỉ đi với V-ing."),
+            ("I am like cooking.", "I like cooking.", "Like đã là động từ, không thêm am."),
+        ),
+    },
+    {
+        "id": "a1-04-present-continuous",
+        "file": "14-present-continuous.txt",
+        "category": "Thì",
+        "title": "Present continuous",
+        "summary": "Thì hiện tại tiếp diễn: việc đang xảy ra lúc nói.",
+        "explanation_vi": (
+            "Thì hiện tại tiếp diễn dùng cho việc đang diễn ra lúc nói hoặc việc tạm thời quanh hiện tại. "
+            "Luôn cần đủ hai phần: am, is, are và động từ thêm ing. "
+            "Các động từ như know, want, like, need thường không dùng ở thì này."
+        ),
+        "tables": [
+            _table(
+                "Ba dạng câu",
+                ["Chủ ngữ", "Khẳng định", "Phủ định", "Câu hỏi"],
+                [
+                    ["I", "I am eating.", "I'm not eating.", "Am I eating?"],
+                    ["He / She / It", "She is eating.", "She isn't eating.", "Is she eating?"],
+                    ["You / We / They", "They are eating.", "They aren't eating.", "Are they eating?"],
+                ],
+            ),
+            _table(
+                "Phân biệt với hiện tại đơn",
+                ["", "Hiện tại đơn", "Hiện tại tiếp diễn"],
+                [
+                    ["Dùng cho", "thói quen", "việc đang xảy ra"],
+                    ["Dấu hiệu", "every day, usually, often", "now, at the moment, Look!, Listen!"],
+                    ["Ví dụ", "I drink tea every day.", "I'm drinking tea now."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "(+) S + am / is / are + V-ing",
+            "(-) S + am / is / are + not + V-ing",
+            "(?) Am / Is / Are + S + V-ing?",
+            "What + am / is / are + S + doing?",
+        ],
+        "examples": _ex(
+            ("Listen! The baby is crying.", "Nghe này! Em bé đang khóc."),
+            ("We aren't watching TV at the moment.", "Lúc này chúng tôi không xem TV."),
+            ("What are you doing?", "Bạn đang làm gì vậy?"),
+        ),
+        "common_mistakes": _err(
+            ("She reading a book.", "She is reading a book.", "Thiếu to be trước V-ing."),
+            ("I am wanting some water.", "I want some water.", "Want thường không chia tiếp diễn."),
+            ("They are play football now.", "They are playing football now.", "Sau are phải là V-ing."),
+        ),
+    },
+    {
+        "id": "a1-basic-word-order",
+        "file": "15-basic-word-order.txt",
+        "category": "Cấu trúc câu",
+        "title": "Basic word order",
+        "summary": "Sắp xếp từ trong câu: chủ ngữ, động từ, tân ngữ, nơi chốn, thời gian.",
+        "explanation_vi": (
+            "Câu tiếng Anh cơ bản đi theo thứ tự: chủ ngữ, động từ, tân ngữ, nơi chốn, thời gian. "
+            "Câu luôn phải có chủ ngữ, và không để từ nào chen giữa động từ và tân ngữ. "
+            "Thời gian có thể đưa lên đầu câu."
+        ),
+        "tables": [
+            _table(
+                "Khung câu",
+                ["Chủ ngữ", "Động từ", "Tân ngữ", "Nơi chốn", "Thời gian"],
+                [
+                    ["I", "drink", "coffee", "at home", "every morning."],
+                    ["My son", "plays", "football", "in the park", "on Sundays."],
+                    ["We", "live", "", "in Hue.", ""],
+                ],
+            ),
+            _table(
+                "Trong cụm danh từ",
+                ["Thứ tự", "Ví dụ"],
+                [
+                    ["mạo từ + tính từ + danh từ", "a small house"],
+                    ["sở hữu + tính từ + danh từ", "my new phone"],
+                    ["số đếm + tính từ + danh từ", "two black cats"],
+                    ["very + tính từ", "The cake is very good."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "S + V + O + nơi chốn + thời gian",
+            "S + be + tính từ / danh từ",
+            "Thời gian + , + S + V + O",
+            "S + like + O + very much",
+        ],
+        "examples": _ex(
+            ("She reads books in bed at night.", "Cô ấy đọc sách trên giường vào buổi tối."),
+            ("On Fridays, we eat fish.", "Vào thứ Sáu, chúng tôi ăn cá."),
+            ("I like this song very much.", "Tôi rất thích bài hát này."),
+        ),
+        "common_mistakes": _err(
+            ("I like very much coffee.", "I like coffee very much.", "Không chen very much giữa động từ và tân ngữ."),
+            ("I go every day to school.", "I go to school every day.", "Nơi chốn đứng trước thời gian."),
+            ("Is very hot today.", "It is very hot today.", "Câu phải có chủ ngữ."),
+        ),
+    },
+    {
+        "id": "a1-negatives-questions",
+        "file": "16-negatives-questions.txt",
+        "category": "Cấu trúc câu",
+        "title": "Negatives & questions",
+        "summary": "Tạo câu phủ định và câu hỏi Yes/No với be, do và can.",
+        "explanation_vi": (
+            "Trước hết xem câu có to be, can hay động từ thường. Với be và can, thêm not để phủ định "
+            "và đảo lên trước chủ ngữ để hỏi. Với động từ thường, phải mượn do hoặc does. "
+            "Câu trả lời ngắn lặp lại đúng trợ động từ của câu hỏi."
+        ),
+        "tables": [
+            _table(
+                "Phủ định và câu hỏi",
+                ["Loại câu", "Khẳng định", "Phủ định", "Câu hỏi"],
+                [
+                    ["to be", "He is tired.", "He isn't tired.", "Is he tired?"],
+                    ["can", "She can swim.", "She can't swim.", "Can she swim?"],
+                    ["động từ thường", "They like tea.", "They don't like tea.", "Do they like tea?"],
+                    ["he / she / it", "He likes tea.", "He doesn't like tea.", "Does he like tea?"],
+                    ["tiếp diễn", "It is raining.", "It isn't raining.", "Is it raining?"],
+                ],
+            ),
+            _table(
+                "Trả lời ngắn",
+                ["Câu hỏi", "Có", "Không"],
+                [
+                    ["Are you ready?", "Yes, I am.", "No, I'm not."],
+                    ["Do you drive?", "Yes, I do.", "No, I don't."],
+                    ["Does she drive?", "Yes, she does.", "No, she doesn't."],
+                    ["Can they drive?", "Yes, they can.", "No, they can't."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "be / can: S + be / can + not",
+            "be / can: Be / Can + S + ... ?",
+            "động từ thường: S + don't / doesn't + V",
+            "động từ thường: Do / Does + S + V?",
+        ],
+        "examples": _ex(
+            ("I'm not hungry.", "Tôi không đói."),
+            ("Does your brother play the guitar?", "Anh trai bạn có chơi đàn guitar không?"),
+            ("Can you help me? – Yes, I can.", "Bạn giúp tôi được không? – Được."),
+        ),
+        "common_mistakes": _err(
+            ("I not like fish.", "I don't like fish.", "Động từ thường phải mượn don't."),
+            ("Are you like coffee?", "Do you like coffee?", "Like là động từ thường nên câu hỏi dùng do."),
+            ("Do you a student?", "Are you a student?", "Trước danh từ cần to be, không phải do."),
+        ),
+    },
+    {
+        "id": "a1-wh-questions",
+        "file": "17-wh-questions.txt",
+        "replaces": "a1-06-can-there-is-questions",
+        "category": "Cấu trúc câu",
+        "title": "Wh- questions",
+        "summary": "Hỏi thông tin với what, who, where, when, why, which, how.",
+        "explanation_vi": (
+            "Từ hỏi đứng đầu câu, sau đó là trợ động từ, chủ ngữ và động từ. "
+            "Chọn từ hỏi theo thông tin muốn biết. Khi who hoặc what chính là chủ ngữ, "
+            "không cần do, does: Who lives here?"
+        ),
+        "tables": [
+            _table(
+                "Chọn từ hỏi",
+                ["Từ hỏi", "Hỏi về", "Ví dụ"],
+                [
+                    ["what", "vật, việc", "What is your job?"],
+                    ["who", "người", "Who is that man?"],
+                    ["where", "nơi chốn", "Where do you live?"],
+                    ["when / what time", "thời gian / giờ", "When is your birthday?"],
+                    ["why", "lý do", "Why are you sad? – Because..."],
+                    ["which", "chọn trong vài cái", "Which bag is yours?"],
+                    ["how", "cách thức, phương tiện", "How do you go to work?"],
+                ],
+            ),
+            _table(
+                "How đi với từ khác",
+                ["Cụm từ", "Hỏi về"],
+                [
+                    ["How old", "tuổi"],
+                    ["How many / How much", "số lượng"],
+                    ["How often", "mức độ thường xuyên"],
+                    ["How long", "độ dài, thời gian bao lâu"],
+                    ["How far", "khoảng cách"],
+                ],
+            ),
+        ],
+        "formulas": [
+            "Wh- + am / is / are + S?",
+            "Wh- + do / does + S + V?",
+            "Wh- + can + S + V?",
+            "Who + V-s ... ? (hỏi chủ ngữ)",
+        ],
+        "examples": _ex(
+            ("Where does your aunt work?", "Cô bạn làm việc ở đâu?"),
+            ("Why is he late? – Because the bus is slow.", "Sao anh ấy đến muộn? – Vì xe buýt chạy chậm."),
+            ("Who wants ice cream?", "Ai muốn ăn kem?"),
+        ),
+        "common_mistakes": _err(
+            ("Where you live?", "Where do you live?", "Động từ thường cần do hoặc does trong câu hỏi."),
+            ("What does he does?", "What does he do?", "Sau does, động từ ở nguyên mẫu."),
+            ("Who does live here?", "Who lives here?", "Who là chủ ngữ nên không cần does."),
+        ),
+    },
+    {
+        "id": "a1-there-is-there-are",
+        "file": "18-there-is-there-are.txt",
+        "replaces": "a1-06-can-there-is-questions",
+        "category": "Cấu trúc câu",
+        "title": "There is / There are",
+        "summary": "Nói có cái gì ở đâu.",
+        "explanation_vi": (
+            "Dùng there is, there are để nói có một vật hoặc người ở đâu đó. There is đi với số ít hoặc danh từ "
+            "không đếm được, there are đi với số nhiều. Nói ai sở hữu cái gì thì dùng have, không dùng there is."
+        ),
+        "tables": [
+            _table(
+                "Các dạng câu",
+                ["", "Số ít, không đếm được", "Số nhiều"],
+                [
+                    ["Khẳng định", "There is a bed.", "There are two beds."],
+                    ["Phủ định", "There isn't any milk.", "There aren't any eggs."],
+                    ["Câu hỏi", "Is there a bank near here?", "Are there any shops?"],
+                    ["Trả lời ngắn", "Yes, there is.", "No, there aren't."],
+                ],
+            ),
+            _table(
+                "Phân biệt",
+                ["Muốn nói", "Dùng", "Ví dụ"],
+                [
+                    ["có gì ở đâu", "there is / are", "There is a dog in the garden."],
+                    ["ai có gì", "have / has", "She has a dog."],
+                    ["nói tiếp về vật đó", "it / they", "There is a dog. It is black."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "There is + a / an + danh từ số ít",
+            "There is + some + danh từ không đếm được",
+            "There are + some / số đếm + danh từ số nhiều",
+            "How many + danh từ số nhiều + are there?",
+        ],
+        "examples": _ex(
+            ("There is a park near my house.", "Có một công viên gần nhà tôi."),
+            ("There are thirty students in the class.", "Có ba mươi học sinh trong lớp."),
+            ("Is there any sugar? – No, there isn't.", "Có đường không? – Không."),
+        ),
+        "common_mistakes": _err(
+            ("There is two chairs.", "There are two chairs.", "Two chairs là số nhiều nên dùng are."),
+            ("Have a book on the table.", "There is a book on the table.", "Câu \"có\" chỉ sự tồn tại dùng there is, không dùng have."),
+            ("Are there any milk?", "Is there any milk?", "Milk không đếm được nên dùng is."),
+        ),
+    },
+    {
+        "id": "a1-can-could-imperatives",
+        "file": "19-can-could-imperatives.txt",
+        "replaces": "a1-06-can-there-is-questions",
+        "category": "Động từ khuyết thiếu",
+        "title": "Can, could & imperatives",
+        "summary": "Nói khả năng, xin phép, nhờ giúp và ra lời chỉ dẫn.",
+        "explanation_vi": (
+            "Can nói về khả năng hiện tại hoặc xin phép. Could nói về khả năng trong quá khứ, "
+            "và cũng dùng để nhờ một cách lịch sự. Sau can và could là động từ nguyên mẫu, không có to. "
+            "Câu mệnh lệnh bắt đầu ngay bằng động từ, phủ định thêm Don't."
+        ),
+        "tables": [
+            _table(
+                "Can và could",
+                ["Dùng để", "Từ", "Ví dụ"],
+                [
+                    ["nói khả năng hiện tại", "can / can't", "I can swim."],
+                    ["nói khả năng trong quá khứ", "could / couldn't", "I could swim when I was five."],
+                    ["xin phép", "Can I ... ?", "Can I open the window?"],
+                    ["nhờ lịch sự", "Could you ... ?", "Could you help me, please?"],
+                ],
+            ),
+            _table(
+                "Câu mệnh lệnh",
+                ["Loại", "Cấu trúc", "Ví dụ"],
+                [
+                    ["bảo làm", "động từ nguyên mẫu", "Open your book."],
+                    ["bảo đừng làm", "Don't + động từ", "Don't run."],
+                    ["lịch sự hơn", "thêm please", "Please sit down."],
+                    ["rủ cùng làm", "Let's + động từ", "Let's go home."],
+                ],
+            ),
+        ],
+        "formulas": [
+            "S + can / could + động từ nguyên mẫu",
+            "S + can't / couldn't + động từ nguyên mẫu",
+            "Can / Could + S + động từ?",
+            "Động từ + ... ! / Don't + động từ + ... !",
+        ],
+        "examples": _ex(
+            ("She can speak three languages.", "Cô ấy nói được ba thứ tiếng."),
+            ("Could you close the door, please?", "Bạn đóng cửa giúp tôi được không?"),
+            ("Don't touch that! It's hot.", "Đừng chạm vào! Nóng đấy."),
+        ),
+        "common_mistakes": _err(
+            ("He cans swim.", "He can swim.", "Can không thêm s."),
+            ("I can to drive.", "I can drive.", "Sau can không có to."),
+            ("Not open the door.", "Don't open the door.", "Mệnh lệnh phủ định bắt đầu bằng Don't."),
+        ),
+    },
 ]
 
 
@@ -457,4 +1010,4 @@ def load_lessons() -> list[dict[str, Any]]:
     return out
 
 
-A1_CORE_LESSONS = load_lessons()
+A1_LESSONS = load_lessons()

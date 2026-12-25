@@ -41,6 +41,7 @@ import type { Accent, CefrItem } from '../types/dictionary';
 import type {
   CefrLevel,
   CefrVocabResponse,
+  CompletedLessonRecord,
   GrammarLessonItem,
   GrammarLevelGroup,
   GrammarRoadmapResponse,
@@ -54,7 +55,7 @@ interface RoadmapViewProps {
   track: RoadmapTrack;
   initialLevel?: CefrLevel;
   initialTopic?: string;
-  completedLessonIds: string[];
+  completedLessons: CompletedLessonRecord[];
   savedWordSet: Set<string>;
   defaultAccent: Accent;
   onChangeTrack: (track: RoadmapTrack, level?: CefrLevel, topic?: string) => void;
@@ -80,7 +81,7 @@ const TRACK_HEADER_META: Record<
     eyebrow: 'LỘ TRÌNH NGỮ PHÁP',
     title: 'Ngữ pháp theo bậc CEFR',
     subtitle:
-      '42 bài học từ A1 đến C2, có lý thuyết, lỗi thường gặp và bài tập chấm điểm ngay. Tám bài A1 đầu tiên có ba mức Dễ, Vừa, Khó.',
+      '49 bài học từ A1 đến C2, có lý thuyết, lỗi thường gặp và bài tập chấm điểm ngay. Các bài A1 có ba mức Dễ, Vừa, Khó.',
   },
   topics: {
     eyebrow: 'LỘ TRÌNH TỪ VỰNG CHỦ ĐỀ',
@@ -100,7 +101,7 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
   track,
   initialLevel,
   initialTopic,
-  completedLessonIds,
+  completedLessons,
   savedWordSet,
   defaultAccent,
   onChangeTrack,
@@ -109,7 +110,10 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
   onRecordLessonComplete,
   onToast,
 }) => {
-  const completedSet = useMemo(() => new Set(completedLessonIds), [completedLessonIds]);
+  const completedSet = useMemo(
+    () => new Set(completedLessons.map((c) => c.lesson_id)),
+    [completedLessons]
+  );
 
   // Grammar state
   const [grammarData, setGrammarData] = useState<GrammarRoadmapResponse | null>(null);
@@ -390,9 +394,17 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                 const doneCount = group
                   ? group.lessons.filter((l) => isLessonDone(l, completedSet)).length
                   : 0;
-                const totalCount = group?.lesson_count ?? 6;
+                const totalCount = group?.lesson_count ?? (lvl === 'A1' ? 19 : 6);
                 const pct = Math.round((doneCount / Math.max(1, totalCount)) * 100);
                 const active = activeGrammarLevel === lvl;
+                // Điểm bài kiểm tra vượt cấp gần nhất; từ 75% thì hiện PASS như một huy hiệu.
+                const test = completedLessons.find(
+                  (c) => c.lesson_id === `placement-${lvl.toLowerCase()}`
+                );
+                const testPct = Math.round(
+                  ((test?.score ?? 0) / Math.max(1, test?.total_questions ?? 1)) * 100
+                );
+                const passed = testPct >= 75;
 
                 return (
                   <button
@@ -418,9 +430,11 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                         <span className="truncate font-display text-sm font-bold text-[#0f2524] dark:text-[#f3eee6]">
                           {sq.label}
                         </span>
-                        <span className="font-mono text-[11px] font-bold text-[#0d7c71] dark:text-[#4cc8bb]">
-                          {doneCount}/{totalCount}
-                        </span>
+                        {passed && (
+                          <span className="rounded-full bg-[#2ac8bb] px-2 py-0.5 text-[10px] font-extrabold text-[#082524]">
+                            PASS
+                          </span>
+                        )}
                       </div>
                       <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[#dcebe9] dark:bg-[#0d2222]">
                         <div
@@ -429,7 +443,8 @@ export const RoadmapView: React.FC<RoadmapViewProps> = ({
                         />
                       </div>
                       <p className="mt-1 text-[10.5px] text-[#65807e] dark:text-[#93a2a3]">
-                        {doneCount}/{totalCount} bài đã hoàn thành
+                        {passed ? `PASS · ${testPct}% · ` : ''}
+                        {doneCount}/{totalCount} bài đã học
                       </p>
                     </div>
                   </button>
