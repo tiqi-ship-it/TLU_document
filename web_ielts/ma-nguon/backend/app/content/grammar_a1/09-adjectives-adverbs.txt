@@ -1,0 +1,85 @@
+[easy]
+C||She has a ___ dress for the party.|Cô ấy có một chiếc váy đẹp cho bữa tiệc.|pretty;prettily;pretties;prettiness|Tính từ pretty đứng trước danh từ dress để miêu tả đặc điểm của chiếc váy.
+C||The classroom is very ___ today.|Hôm nay lớp học rất sạch sẽ.|clean;cleanly;cleaning;cleans|Sau động từ to be is cần dùng tính từ clean.
+C||The old man walks ___.|Ông cụ đi bộ chậm rãi.|slowly;slow;slowness;slows|Walks là động từ thường nên cần trạng từ chỉ cách thức slowly đứng sau.
+C||The students listen ___ to the teacher.|Học sinh yên lặng lắng nghe giáo viên.|quietly;quiet;quiets;quietness|Listen là động từ thường nên cần trạng từ quietly để chỉ cách thức.
+C||My dog is a ___ pet.|Chú chó của tôi là một thú cưng thân thiện.|friendly;friend;friendlily;friends|Trước danh từ pet cần tính từ friendly.
+C||Please speak ___ in the library.|Làm ơn nói nhỏ nhẹ trong thư viện.|softly;soft;soften;softness|Speak là động từ thường nên cần trạng từ softly đứng sau.
+C||This math problem is ___.|Bài toán này rất dễ.|easy;easily;easiness;eased|Sau động từ to be is cần dùng tính từ easy.
+C||The baby smiles ___ at her mother.|Em bé mỉm cười hạnh phúc với mẹ.|happily;happy;happiness;happyly|Smiles là động từ thường nên dùng trạng từ happily, đổi y thành i rồi thêm ly.
+C||He opens the glass door ___.|Anh ấy mở cửa kính một cách cẩn thận.|carefully;careful;care;carefulness|Opens là động từ thường nên cần trạng từ carefully, thêm ly vào careful.
+C||The boy runs very ___.|Cậu bé chạy rất nhanh.|fast;fastly;fasterly;fastness|Fast là trạng từ bất quy tắc, giữ nguyên hình thức và không thêm ly.
+C||She sings very ___.|Cô ấy hát rất hay.|well;good;goodly;bestly|Sings là động từ thường nên dùng trạng từ bất quy tắc well của tính từ good.
+C||The soup tastes ___.|Món súp có vị ngon.|delicious;deliciously;delight;deliciousness|Sau động từ tri giác taste cần dùng tính từ delicious.
+C||You look ___ today after your holiday.|Hôm nay bạn trông thật vui vẻ sau kỳ nghỉ.|happy;happily;happiness;happen|Sau động từ tri giác look cần dùng tính từ happy.
+C||The flowers in the vase smell ___.|Những bông hoa trong bình có mùi thơm ngọt ngào.|sweet;sweetly;sweetness;sweets|Sau động từ tri giác smell cần dùng tính từ sweet.
+C|Chọn câu đúng.||Đó là một ngôi nhà lớn màu trắng.|That is a big white house.;That is a house big white.;That is a bigly white house.;That is big a white house.|Tính từ big và white phải đứng trước danh từ house.
+C|Chọn câu đúng.||Lan vẽ tranh rất đẹp.|Lan draws pictures beautifully.;Lan draws pictures beautiful.;Lan draws beautifully pictures.;Lan beautiful draws pictures.|Draws là động từ thường nên dùng trạng từ beautifully đứng sau tân ngữ pictures.
+F|Điền dạng trạng từ của từ trong ngoặc.|He answers the question ___. (quick)|Anh ấy trả lời câu hỏi một cách nhanh chóng.|quickly|Quick là tính từ thường nên thêm ly thành trạng từ quickly.
+F|Điền dạng trạng từ của từ trong ngoặc.|The children play ___ in the yard. (loud)|Bọn trẻ chơi ồn ào ngoài sân.|loudly|Loud thêm ly thành trạng từ loudly bổ nghĩa cho động từ play.
+F|Điền dạng đúng của từ trong ngoặc.|The coffee smells ___. (good)|Cà phê có mùi thơm ngon.|good|Sau động từ tri giác smell phải dùng tính từ good.
+F|Điền dạng đúng của từ trong ngoặc.|My sister is a ___ cook. (good)|Chị gái tôi là một đầu bếp giỏi.|good|Trước danh từ cook cần dùng tính từ good.
+
+[medium]
+C||She holds the little kitten ___.|Cô ấy ôm chú mèo con một cách nhẹ nhàng.|gently;gentle;gentlyly;gentleness|Tính từ gentle tận cùng bằng le nên bỏ e và thêm y thành trạng từ gently.
+C||He finishes the puzzle ___.|Anh ấy hoàn thành trò ghép hình một cách dễ dàng.|easily;easy;easyly;easiness|Tính từ easy tận cùng bằng phụ âm và y nên đổi y thành ily thành easily.
+C||The manager shouts ___ at the broken printer.|Người quản lý hét lên giận dữ trước chiếc máy in hỏng.|angrily;angry;angryly;anger|Tính từ angry đổi y thành i rồi thêm ly thành trạng từ angrily.
+C||My dad works ___ every day.|Bố tôi làm việc chăm chỉ mỗi ngày.|hard;hardly;hardily;hardness|Trạng từ chỉ cách thức mang nghĩa chăm chỉ của hard vẫn là hard, không dùng hardly.
+C||The train arrives ___ at the station.|Chuyến tàu đến ga sớm.|early;earlily;earliness;earlys|Early là trạng từ bất quy tắc, có hình thức giống hệt tính từ.
+C||Please do not arrive ___ for the exam.|Làm ơn đừng đến muộn trong kỳ thi.|late;lately;lateness;laterly|Late khi mang nghĩa trễ giờ có dạng trạng từ giữ nguyên là late.
+C||Your plan for the picnic sounds ___.|Kế hoạch dã ngoại của bạn nghe thật tuyệt.|great;greatly;greatness;greats|Sau động từ tri giác sound phải dùng tính từ great.
+C||This wool sweater feels very ___.|Chiếc áo len này sờ vào rất mềm.|soft;softly;softness;soften|Sau động từ tri giác feel để miêu tả cảm giác phải dùng tính từ soft.
+C||Nam writes his English essays very ___.|Nam viết bài luận tiếng Anh rất gọn gàng.|neatly;neat;neatness;neaten|Writes là động từ thường nên dùng trạng từ neatly sau tân ngữ.
+C||The nurse speaks ___ to the sick child.|Cô y tá nói chuyện lịch sự với đứa trẻ bị ốm.|politely;polite;politly;politeness|Tính từ polite thêm ly thành trạng từ politely, giữ nguyên chữ e.
+C||I feel ___ before my first speech.|Tôi cảm thấy lo lắng trước bài phát biểu đầu tiên của mình.|nervous;nervously;nervousness;nerve|Sau động từ tri giác feel phải dùng tính từ nervous.
+C||The lemonade tastes too ___ for me.|Nước chanh có vị quá chua đối với tôi.|sour;sourly;sourness;sours|Sau động từ tri giác taste cần dùng tính từ sour.
+C|Chọn câu đúng.||Bác tài xế lái xe buýt rất an toàn.|The driver drives the bus safely.;The driver drives the bus safe.;The driver drives safely the bus.;The driver safe drives the bus.|Drives là động từ thường nên trạng từ safely đứng sau tân ngữ the bus.
+C|Chọn câu đúng.||Cô ấy giải thích quy tắc rất đơn giản.|She explains the rule simply.;She explains the rule simple.;She explains the rule simplely.;She simple explains the rule.|Simple tận cùng bằng le nên đổi thành trạng từ simply và đứng sau tân ngữ the rule.
+F|Điền dạng trạng từ của từ trong ngoặc.|The rain falls ___ on the roof. (heavy)|Mưa rơi nặng hạt trên mái nhà.|heavily|Heavy kết thúc bằng phụ âm và y nên đổi thành heavily.
+F|Điền dạng trạng từ của từ trong ngoặc.|The cat jumps ___ onto the sofa. (quiet)|Con mèo nhảy nhẹ nhàng lên ghế sofa.|quietly|Quiet thêm ly thành trạng từ quietly bổ nghĩa cho động từ jumps.
+F|Điền dạng trạng từ của từ trong ngoặc.|Please explain the lesson ___. (clear)|Làm ơn giải thích bài học một cách rõ ràng.|clearly|Clear thêm ly thành trạng từ clearly bổ nghĩa cho explain.
+F|Điền dạng trạng từ của từ trong ngoặc.|They live ___ in the countryside. (happy)|Họ sống hạnh phúc ở vùng quê.|happily|Happy đổi y thành ily thành trạng từ happily.
+F|Điền dạng trạng từ của từ trong ngoặc.|The chef cuts the onions ___. (careful)|Đầu bếp thái hành tây rất cẩn thận.|carefully|Careful thêm ly thành trạng từ carefully, có hai chữ l.
+F|Điền dạng trạng từ của từ trong ngoặc.|She touches the newborn puppy ___. (gentle)|Cô ấy chạm vào chú chó con mới sinh một cách nhẹ nhàng.|gently|Gentle kết thúc bằng le nên bỏ e thêm y thành gently.
+F|Điền dạng trạng từ của từ trong ngoặc.|Our team plays basketball very ___. (good)|Đội của chúng tôi chơi bóng rổ rất giỏi.|well|Trạng từ bất quy tắc của good là well.
+F|Điền dạng trạng từ của từ trong ngoặc.|He runs ___ to catch the school bus. (fast)|Cậu ấy chạy nhanh để kịp chuyến xe buýt trường.|fast|Fast là trạng từ bất quy tắc nên giữ nguyên là fast.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The music in the cafe sounds ___. (relaxing)|Âm nhạc trong quán cà phê nghe thật thư giãn.|relaxing|Sau động từ tri giác sound dùng tính từ relaxing.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|This fresh bread smells ___. (wonderful)|Ổ bánh mì tươi này có mùi thật tuyệt vời.|wonderful|Sau động từ tri giác smell dùng tính từ wonderful.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The curry tastes very ___. (spicy)|Món cà ri có vị rất cay.|spicy|Sau động từ tri giác taste dùng tính từ spicy.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|Minh looks ___ after the long walk. (tired)|Minh trông mệt mỏi sau chuyến đi bộ dài.|tired|Sau động từ tri giác look dùng tính từ tired.
+F|Điền dạng trạng từ của từ trong ngoặc.|The pupils study ___ for the final test. (hard)|Các học sinh học tập chăm chỉ cho bài kiểm tra cuối kỳ.|hard|Trạng từ chỉ cách thức của hard vẫn là hard.
+F|Điền dạng trạng từ của từ trong ngoặc.|The students walk ___ into the hall. (noisy)|Các học sinh bước vào hội trường ồn ào.|noisily|Noisy kết thúc bằng phụ âm và y nên đổi thành noisily.
+F|Điền dạng trạng từ của từ trong ngoặc.|My mom wakes up ___ on weekdays. (early)|Mẹ tôi thức dậy sớm vào các ngày trong tuần.|early|Early là trạng từ bất quy tắc nên giữ nguyên hình thức.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The pillow on my bed feels ___. (comfortable)|Chiếc gối trên giường tôi mang lại cảm giác êm ái.|comfortable|Sau động từ tri giác feel cần dùng tính từ comfortable.
+
+[hard]
+C||My brother swims very ___, so he wins many races.|Anh trai tôi bơi rất nhanh nên anh ấy thắng nhiều cuộc đua.|fast;fastly;fastness;fasting|Fast vừa là tính từ vừa là trạng từ, tuyệt đối không có từ fastly.
+C||She studies ___ every evening to pass the exam.|Cô ấy học tập chăm chỉ mỗi tối để vượt qua kỳ thi.|hard;hardly;hardily;hardness|Để diễn đạt làm việc hay học tập chăm chỉ, dùng trạng từ hard, không dùng hardly.
+C||After taking medicine, Grandpa feels ___ again.|Sau khi uống thuốc, ông cảm thấy khỏe mạnh trở lại.|well;goodly;quickly;loudly|Sau feel, từ well được dùng như tính từ mang nghĩa khỏe mạnh về sức khỏe.
+C||That old milk smells ___. Do not drink it!|Hộp sữa cũ đó có mùi rất kinh khủng. Đừng uống nó!|terrible;terribly;terribleness;terriblies|Sau động từ tri giác smell phải dùng tính từ terrible, không dùng trạng từ terribly.
+C||The singer's voice sounds ___ on the radio.|Giọng hát của ca sĩ nghe thật tuyệt vời trên đài.|beautiful;beautifully;beauty;beautify|Sau động từ tri giác sound dùng tính từ beautiful để miêu tả chủ ngữ voice.
+C||He sits ___ in the big armchair.|Anh ấy ngồi thoải mái trong chiếc ghế bành lớn.|comfortably;comfortable;comfortabely;comfort|Sits là động từ thường nên cần trạng từ comfortably, đổi le thành ly.
+C||My cousin speaks French very ___.|Anh họ tôi nói tiếng Pháp rất tốt.|well;good;goodly;nice|Speaks là động từ thường nên dùng trạng từ well sau tân ngữ French.
+C|Chọn câu đúng.||Cô ấy nói tiếng Anh rất rõ ràng.|She speaks English clearly.;She speaks clearly English.;She speaks English clear.;She clear speaks English.|Trạng từ chỉ cách thức clearly không đứng giữa động từ speaks và tân ngữ English.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về tính từ và trạng từ.|The pizza tastes deliciously.;The pizza tastes delicious.;She cooks the pizza carefully.;This is a delicious pizza.|Taste là động từ tri giác nên phải đi với tính từ delicious, không dùng trạng từ deliciously.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về vị trí hoặc dạng từ.|He drives very fastly on the road.;He drives very fast on the road.;That is a very fast car.;She always drives carefully.|Fast là trạng từ bất quy tắc nên không bao giờ thêm đuôi ly thành fastly.
+F|Điền good hoặc well.|Tom is a ___ dancer.|Tom là một vũ công giỏi.|good|Trước danh từ dancer phải dùng tính từ good.
+F|Điền good hoặc well.|Tom dances very ___.|Tom nhảy rất đẹp.|well|Sau động từ thường dances phải dùng trạng từ well.
+F|Điền good hoặc well (chỉ tình trạng sức khỏe).|Grandma is in hospital because she is not ___.|Bà đang nằm viện vì bà không khỏe.|well|Khi nói về sức khỏe, well là tính từ mang nghĩa khỏe mạnh.
+F|Điền good hoặc well.|Her English grammar is very ___.|Ngữ pháp tiếng Anh của cô ấy rất tốt.|good|Sau động từ to be is để đánh giá chất lượng dùng tính từ good.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The teacher looks ___ because nobody listens. (angry)|Giáo viên trông có vẻ tức giận vì không ai lắng nghe.|angry|Look là động từ tri giác nối với chủ ngữ nên dùng tính từ angry.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The teacher looks at the messy desk ___. (angry)|Giáo viên nhìn vào chiếc bàn bừa bộn một cách giận dữ.|angrily|Look at là động từ hành động nhìn vào cái gì nên dùng trạng từ angrily.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|This dish tastes very ___. (salty)|Món ăn này có vị rất mặn.|salty|Sau động từ tri giác taste phải dùng tính từ salty.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The boy eats his lunch very ___. (quick)|Cậu bé ăn bữa trưa của mình rất nhanh.|quickly|Eats là động từ thường nên dùng trạng từ quickly.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The bus always comes ___ in the morning. (late)|Xe buýt luôn đến muộn vào buổi sáng.|late|Late khi mang nghĩa trễ có dạng trạng từ giữ nguyên là late.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The new library looks very ___. (modern)|Thư viện mới trông rất hiện đại.|modern|Sau động từ tri giác look dùng tính từ modern.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|Please answer the phone ___. (polite)|Làm ơn trả lời điện thoại một cách lịch sự.|politely|Answer là động từ thường nên cần trạng từ politely.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The singer performs the song ___. (beautiful)|Ca sĩ biểu diễn bài hát rất hay.|beautifully|Performs là động từ thường nên dùng trạng từ beautifully, có hai chữ l.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|Your idea sounds very ___. (simple)|Ý tưởng của bạn nghe rất đơn giản.|simple|Sau động từ tri giác sound dùng tính từ simple.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The book explains the rules very ___. (simple)|Cuốn sách giải thích các quy tắc rất đơn giản.|simply|Explains là động từ thường nên đổi tính từ simple thành trạng từ simply.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The wind blows ___ in winter. (hard)|Gió thổi mạnh vào mùa đông.|hard|Hard là trạng từ bất quy tắc mang nghĩa mạnh hoặc dữ dội, giữ nguyên không thêm ly.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|She finishes her homework ___ every afternoon. (easy)|Cô ấy làm xong bài tập về nhà một cách dễ dàng mỗi buổi chiều.|easily|Finishes là động từ thường nên đổi easy thành trạng từ easily.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The cat sleeps ___ on the warm rug. (lazy)|Con mèo ngủ lười biếng trên tấm thảm ấm.|lazily|Sleeps là động từ thường nên đổi lazy thành trạng từ lazily.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|The fried chicken smells really ___. (good)|Món gà rán có mùi thực sự thơm ngon.|good|Sau động từ tri giác smell phải dùng tính từ good.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|My father drives very ___ in the rain. (careful)|Bố tôi lái xe rất cẩn thận khi trời mưa.|carefully|Drives là động từ thường nên dùng trạng từ carefully.
+F|Điền dạng đúng của từ trong ngoặc (tính từ hoặc trạng từ).|He learns new English words very ___. (fast)|Cậu ấy học từ mới tiếng Anh rất nhanh.|fast|Fast là trạng từ bất quy tắc nên giữ nguyên, không viết fastly.

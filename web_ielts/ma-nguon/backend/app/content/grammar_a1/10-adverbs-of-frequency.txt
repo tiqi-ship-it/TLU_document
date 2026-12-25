@@ -1,0 +1,85 @@
+[easy]
+C||I ___ brush my teeth before bed. (100%)|Tôi luôn đánh răng trước khi ngủ.|always;never;rarely;sometimes|Mức độ 100 phần trăm luôn luôn tương ứng với trạng từ always.
+C||She ___ drinks coffee because she hates it. (0%)|Cô ấy không bao giờ uống cà phê vì cô ấy ghét nó.|never;always;usually;often|Mức độ 0 phần trăm không bao giờ tương ứng với trạng từ never.
+C||We ___ go to the park on Sunday. (80%)|Chúng tôi thường đi công viên vào Chủ nhật.|usually;never;rarely;once|Mức độ thường xuyên khoảng 80 phần trăm dùng trạng từ usually.
+C||He ___ watches cartoons after dinner. (50%)|Cậu ấy thỉnh thoảng xem phim hoạt hình sau bữa tối.|sometimes;always;never;every|Mức độ thỉnh thoảng khoảng 50 phần trăm dùng trạng từ sometimes.
+C||My grandparents ___ use smartphones. (10%)|Ông bà tôi hiếm khi dùng điện thoại thông minh.|rarely;always;usually;every|Mức độ hiếm khi khoảng 10 phần trăm dùng trạng từ rarely.
+C||They ___ play football in the afternoon. (70%)|Họ thường chơi bóng đá vào buổi chiều.|often;never;rarely;twice|Mức độ khá thường xuyên khoảng 70 phần trăm dùng trạng từ often.
+C||___ do you visit your aunt?|Bạn có thường xuyên thăm dì của mình không?|How often;How many;How much;How old|Để hỏi mức độ thường xuyên của một hành động, dùng cụm từ để hỏi How often.
+C||She goes swimming ___ a week. (1 lần)|Cô ấy đi bơi một lần một tuần.|once;one;first;every|Một lần trong tiếng Anh dùng từ once, không dùng one.
+C||I check my email ___ a day. (2 lần)|Tôi kiểm tra email hai lần một ngày.|twice;two;second;both|Hai lần trong tiếng Anh dùng từ twice.
+C||We have English class three ___ a week.|Chúng tôi có tiết tiếng Anh ba lần một tuần.|times;time;twice;once|Từ ba lần trở lên dùng số đếm cộng với danh từ số nhiều times.
+C||Lan walks to school ___ morning.|Lan đi bộ đến trường mỗi sáng.|every;always;often;once|Trước danh từ chỉ thời gian số ít morning để chỉ thói quen hằng ngày dùng every.
+C||He ___ late for class.|Cậu ấy luôn đi học muộn.|is always;always is;be always;always be|Trạng từ chỉ tần suất always đứng sau động từ to be is.
+C||My dad ___ reads the newspaper at breakfast.|Bố tôi luôn đọc báo vào bữa sáng.|always;is always;always is;always does|Trạng từ chỉ tần suất always đứng ngay trước động từ thường reads.
+C||We eat dinner together ___ day.|Chúng tôi ăn tối cùng nhau mỗi ngày.|every;all;always;once|Cụm từ chỉ thói quen mỗi ngày là every day.
+C|Chọn câu đúng.||Cô ấy luôn thân thiện với mọi người.|She is always friendly to everyone.;She always friendly to everyone.;She is friendly always to everyone.;Always she is friendly to everyone.|Trạng từ always phải đứng sau động từ to be is.
+C|Chọn câu đúng.||Tôi thường thức dậy lúc sáu giờ.|I usually get up at six o'clock.;I get up usually at six o'clock.;I get usually up at six o'clock.;Usually I am get up at six o'clock.|Trạng từ usually phải đứng trước động từ thường get up.
+F|Điền trạng từ tần suất đúng nghĩa (always / never).|The sun ___ rises in the east.|Mặt trời luôn mọc ở hướng đông.|always|Sự thật hiển nhiên xảy ra 100 phần trăm nên dùng always.
+F|Điền trạng từ tần suất đúng nghĩa (always / never).|Fish ___ fly in the sky.|Cá không bao giờ bay trên bầu trời.|never|Điều không bao giờ xảy ra ở mức 0 phần trăm nên dùng never.
+F|Điền How often hoặc How many.|___ does your brother play tennis?|Anh trai bạn có thường chơi quần vợt không?|How often|Câu hỏi về mức độ thường xuyên dùng How often.
+F|Điền once hoặc twice.|We clean the house ___ a week, on Sunday only.|Chúng tôi dọn nhà một lần một tuần, chỉ vào Chủ nhật.|once|Chỉ làm một lần vào Chủ nhật nên dùng once.
+
+[medium]
+C||She ___ eat fast food.|Cô ấy không thường xuyên ăn đồ ăn nhanh.|does not usually;usually not does;does usually not;not usually does|Trong câu phủ định, trạng từ tần suất usually đứng giữa trợ động từ does not và động từ chính nguyên mẫu eat.
+C||___ you often listen to English podcasts?|Bạn có thường nghe podcast tiếng Anh không?|Do;Are;Does;Is|Listen là động từ thường đi với chủ ngữ you nên câu hỏi dùng trợ động từ Do.
+C||My sister ___ busy on Saturday afternoons.|Chị gái tôi thường bận vào các chiều thứ Bảy.|is often;often is;does often;often does|Busy là tính từ đi với động từ to be is nên trạng từ often đứng sau is.
+C||You ___ always ask me for help.|Bạn luôn có thể nhờ tôi giúp đỡ.|can;are;does;have|Trạng từ tần suất always đứng giữa động từ khuyết thiếu can và động từ nguyên mẫu ask.
+C||How often ___ Mai go to the dentist?|Mai có thường đi khám nha sĩ không?|does;do;is;are|Chủ ngữ Mai là ngôi thứ ba số ít và go là động từ thường nên dùng trợ động từ does.
+C||My parents go to the cinema ___ a month. (2 lần)|Bố mẹ tôi đi xem phim hai lần một tháng.|twice;two time;second;two|Hai lần một tháng là twice a month.
+C||The train comes four ___ a day.|Chuyến tàu đến bốn lần một ngày.|times;time;days;every|Từ ba lần trở lên dùng số đếm cộng danh từ số nhiều times.
+C||We visit our hometown ___ year.|Chúng tôi về thăm quê mỗi năm.|every;once;twice;always|Trước danh từ thời gian số ít year dùng every để nói mỗi năm.
+C||They ___ tired after soccer practice.|Họ hiếm khi mệt sau buổi tập bóng đá.|are rarely;rarely are;do rarely;rarely do|Tired là tính từ đi với động từ to be are nên trạng từ rarely đứng sau are.
+C||I do not ___ watch horror movies.|Tôi không thường xem phim kinh dị.|often;never;rarely;once|Trong câu phủ định với do not, dùng often đặt giữa trợ động từ và động từ chính watch.
+C||How often ___ the school bus late?|Xe buýt trường có thường bị trễ không?|is;does;do;are|Late là tính từ nên câu hỏi với chủ ngữ số ít the school bus dùng động từ to be is.
+C||He ___ forgets his umbrella on rainy days.|Cậu ấy thỉnh thoảng quên ô vào những ngày mưa.|sometimes;is sometimes;sometimes is;does sometimes|Forgets là động từ thường nên trạng từ sometimes đứng ngay trước forgets.
+C|Chọn câu đúng.||Bạn có luôn ăn sáng trước khi đi học không?|Do you always eat breakfast before school?;Do always you eat breakfast before school?;Are you always eat breakfast before school?;You do always eat breakfast before school?|Trong câu hỏi với động từ thường, trạng từ always đứng giữa chủ ngữ you và động từ chính eat.
+C|Chọn câu đúng.||Họ không bao giờ đi làm muộn.|They are never late for work.;They are late never for work.;They do not never late for work.;They are not never late for work.|Never đứng sau động từ to be are và bản thân đã mang nghĩa phủ định nên không dùng thêm not.
+F|Điền once, twice hoặc three times.|I brush my teeth ___ a day, in the morning and at night.|Tôi đánh răng hai lần một ngày, vào buổi sáng và buổi tối.|twice|Sáng và tối là hai lần nên dùng twice.
+F|Điền once, twice hoặc three times.|My family goes on holiday ___ a year, every July.|Gia đình tôi đi du lịch một lần một năm, vào mỗi tháng Bảy.|once|Chỉ đi vào mỗi tháng Bảy tức là một lần một năm nên dùng once.
+F|Điền once, twice hoặc three times.|She has piano lessons ___ a week: Monday, Wednesday, and Friday.|Cô ấy học đàn piano ba lần một tuần: thứ Hai, thứ Tư và thứ Sáu.|three times|Ba ngày trong tuần tương ứng với cụm three times.
+F|Điền dạng đúng của từ trong ngoặc.|He goes to the gym five ___ a week. (time)|Anh ấy đi tập gym năm lần một tuần.|times|Đi sau số năm nên danh từ time phải chia ở số nhiều là times.
+F|Điền dạng đúng của từ trong ngoặc.|We drink water ___ day. (every)|Chúng tôi uống nước mỗi ngày.|every|Cụm trạng ngữ chỉ tần suất hằng ngày là every day.
+F|Điền mạo từ thích hợp (a / an / the).|I water the garden twice ___ week.|Tôi tưới vườn hai lần một tuần.|a|Cấu trúc chỉ số lần trong một khoảng thời gian dùng mạo từ a trước week.
+F|Điền do hoặc does.|How often ___ you read comic books?|Bạn có thường đọc truyện tranh không?|do|Chủ ngữ you đi với động từ thường read nên dùng trợ động từ do.
+F|Điền do hoặc does.|How often ___ Nam ride his bike to school?|Nam có thường đạp xe đến trường không?|does|Chủ ngữ Nam là ngôi thứ ba số ít đi với động từ thường ride nên dùng does.
+F|Điền is hoặc are.|How often ___ your brother late for school?|Em trai bạn có hay đi học muộn không?|is|Late là tính từ và chủ ngữ your brother là số ít nên dùng is.
+F|Điền cụm từ để hỏi tần suất (2 từ).|___ do they play badminton?|Họ có thường chơi cầu lông không?|How often|Cụm từ để hỏi mức độ thường xuyên là How often.
+F|Sắp xếp hai từ trong ngoặc vào chỗ trống.|My brother ___ angry. (is / never)|Anh trai tôi không bao giờ tức giận.|is never|Trạng từ tần suất never luôn đứng sau động từ to be is.
+F|Sắp xếp hai từ trong ngoặc vào chỗ trống.|We ___ our homework before dinner. (do / usually)|Chúng tôi thường làm bài tập về nhà trước bữa tối.|usually do|Trạng từ tần suất usually đứng trước động từ thường do.
+F|Sắp xếp hai từ trong ngoặc vào chỗ trống.|She ___ in the park on Sunday. (runs / often)|Cô ấy thường chạy bộ trong công viên vào Chủ nhật.|often runs;runs often|Trạng từ tần suất often đứng trước động từ thường runs.
+F|Sắp xếp hai từ trong ngoặc vào chỗ trống.|The classrooms ___ clean and bright. (are / always)|Các phòng học luôn sạch sẽ và sáng sủa.|are always|Trạng từ tần suất always đứng sau động từ to be are.
+F|Điền rarely hoặc always.|It ___ rains in the desert.|Trời hiếm khi mưa ở sa mạc.|rarely|Sa mạc rất khô, gần như không có mưa nên dùng rarely.
+F|Điền sometimes hoặc never.|I ___ cook dinner when my mom is busy.|Tôi thỉnh thoảng nấu bữa tối khi mẹ tôi bận.|sometimes|Hành động chỉ xảy ra vào những lúc mẹ bận nên dùng sometimes.
+
+[hard]
+C||My grandfather ___ eats spicy food.|Ông nội tôi không bao giờ ăn đồ ăn cay.|never;does not never;never does not;is never|Never bản thân đã mang nghĩa phủ định nên đi thẳng với động từ chia số ít eats, không dùng does not.
+C||She ___ to the beach in winter because it is too cold.|Cô ấy hiếm khi đi biển vào mùa đông vì trời quá lạnh.|rarely goes;does not rarely go;rarely go;is rarely go|Rarely mang nghĩa phủ định nhẹ nên không đi với does not và phải đứng trước động từ thường goes.
+C||My cousin visits London ___ a year.|Anh họ tôi đến thăm Luân Đôn hai lần một năm.|twice;two;two time;second time|Với hai lần, tiếng Anh dùng twice.
+C||We have a team meeting ___ Monday morning.|Chúng tôi có cuộc họp nhóm vào mỗi sáng thứ Hai.|every;on every;in every;at every|Trước every không dùng giới từ on, in hay at.
+C||How often ___ your parents go to the market?|Bố mẹ bạn có thường đi chợ không?|do;does;are;is|Chủ ngữ your parents là số nhiều và go là động từ thường nên dùng trợ động từ do.
+C||He ___ remember all the English words.|Cậu ấy không thể luôn nhớ hết mọi từ tiếng Anh.|cannot always;always cannot;can always not;not always can|Trạng từ always đứng giữa động từ khuyết thiếu phủ định cannot và động từ chính remember.
+C||They ___ at home on Friday nights.|Họ không thường xuyên ở nhà vào các tối thứ Sáu.|are not usually;not usually are;do not usually;are usually not be|Với động từ to be phủ định, trạng từ usually đứng sau are not.
+C|Chọn câu đúng.||Cô ấy không bao giờ uống nước ngọt có ga.|She never drinks soda.;She does not never drink soda.;She never drink soda.;She drinks never soda.|Never đứng trước động từ thường, không dùng phủ định kép và động từ drinks vẫn chia số ít theo chủ ngữ she.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về trạng từ tần suất.|He does not never eat fish.;He never eats fish.;He does not often eat fish.;He rarely eats fish.|Không được dùng phủ định kép does not cùng với never trong cùng một câu.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về cụm từ chỉ tần suất.|I go to the library one a week.;I go to the library once a week.;I go to the library twice a week.;I go to the library three times a week.|Một lần một tuần phải dùng once a week, không nói one a week.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|She ___ late for her piano class. (never / is)|Cô ấy không bao giờ đi học đàn piano muộn.|is never|Trạng từ tần suất never luôn đứng sau động từ to be is.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|My dad ___ coffee after 8 p.m. (drinks / never)|Bố tôi không bao giờ uống cà phê sau 8 giờ tối.|never drinks|Never đứng trước động từ thường và động từ vẫn chia số ít drinks theo chủ ngữ my dad.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|Does your sister ___ to music after school? (listen / often)|Chị gái bạn có thường nghe nhạc sau giờ học không?|often listen|Trong câu hỏi với trợ động từ Does, trạng từ often đứng ngay trước động từ nguyên mẫu listen.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|We ___ fast food on weekdays. (eat / do not / usually)|Chúng tôi không thường ăn đồ ăn nhanh vào các ngày trong tuần.|do not usually eat;don't usually eat;usually do not eat|Trong câu phủ định, usually thường đứng giữa do not và động từ chính eat. Đặt usually trước do not cũng đúng.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|My teacher ___ patient with new students. (always / is)|Giáo viên của tôi luôn kiên nhẫn với học sinh mới.|is always|Trạng từ always luôn đứng sau động từ to be is.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|He ___ to the cinema alone. (goes / rarely)|Anh ấy hiếm khi đi xem phim một mình.|rarely goes|Trạng từ rarely đứng trước động từ thường và động từ chia số ít goes theo chủ ngữ he.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|I ___ my grandparents at Tet. (always / visit)|Tôi luôn đến thăm ông bà vào dịp Tết.|always visit|Trạng từ always đứng ngay trước động từ thường visit.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|My sister ___ me with my homework. (can / always / help)|Chị gái tôi luôn có thể giúp tôi làm bài tập về nhà.|can always help|Trạng từ always đứng giữa động từ khuyết thiếu can và động từ nguyên mẫu help.
+F|Sắp xếp các từ trong ngoặc để hoàn thành câu.|Do they ___ football at the stadium? (play / sometimes)|Họ có thỉnh thoảng chơi bóng đá ở sân vận động không?|sometimes play|Trong câu hỏi, trạng từ sometimes đứng giữa chủ ngữ they và động từ chính play.
+F|Điền cụm từ chỉ số lần thích hợp (1 lần mỗi tháng).|She buys new shoes ___ a month.|Cô ấy mua giày mới một lần một tháng.|once;one time|Một lần trong tiếng Anh thường dùng once.
+F|Điền cụm từ chỉ số lần thích hợp (2 lần mỗi tuần).|Our class has art lessons ___ a week.|Lớp chúng tôi có tiết mỹ thuật hai lần một tuần.|twice;two times|Hai lần trong tiếng Anh thường dùng twice.
+F|Điền dạng đúng của từ trong ngoặc.|My grandmother calls me four ___ a week. (time)|Bà tôi gọi điện cho tôi bốn lần một tuần.|times|Đi sau số bốn nên danh từ time phải ở dạng số nhiều times.
+F|Điền dạng đúng của từ trong ngoặc.|He practices speaking English every ___. (day)|Cậu ấy luyện nói tiếng Anh mỗi ngày.|day|Sau every luôn dùng danh từ đếm được số ít nên giữ nguyên day, không thêm s.
+F|Điền từ thích hợp (every / on every).|We have a family dinner ___ Sunday.|Chúng tôi có bữa tối gia đình vào mỗi Chủ nhật.|every|Trước every không bao giờ dùng giới từ on.
+F|Điền từ thích hợp (a / in / on).|She takes vitamins once ___ day.|Cô ấy uống vitamin một lần một ngày.|a|Cấu trúc chuẩn là once a day, không dùng giới từ in hay on.
+F|Điền dạng đúng của từ trong ngoặc.|Lan never ___ her phone during class. (use)|Lan không bao giờ dùng điện thoại trong giờ học.|uses|Câu có never ở thể khẳng định nên động từ use vẫn chia ngôi thứ ba số ít là uses.
+F|Điền dạng đúng của từ trong ngoặc.|My dog rarely ___ at strangers. (bark)|Chú chó của tôi hiếm khi sủa người lạ.|barks|Chủ ngữ my dog là số ít và câu không dùng trợ động từ nên bark thêm s thành barks.
+F|Điền cụm từ để hỏi tần suất (2 từ).|___ does the bus stop at this corner?|Xe buýt có thường dừng ở góc đường này không?|How often|Câu hỏi về tần suất hoạt động luôn bắt đầu bằng How often.
+F|Điền do, does, is hoặc are.|How often ___ you late for work?|Bạn có thường đi làm muộn không?|are|Late là tính từ và chủ ngữ là you nên câu hỏi dùng động từ to be are.
+F|Điền do, does, is hoặc are.|How often ___ he wash his car?|Anh ấy có thường rửa xe hơi không?|does|Wash là động từ thường và chủ ngữ là he nên câu hỏi dùng trợ động từ does.

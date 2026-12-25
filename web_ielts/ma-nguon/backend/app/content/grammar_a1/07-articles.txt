@@ -1,0 +1,85 @@
+[easy]
+C||I have ___ dog.|Tôi có một con chó.|a;an;the;(không cần mạo từ)|Dog là danh từ đếm được số ít, nhắc lần đầu và bắt đầu bằng phụ âm nên dùng a.
+C||She eats ___ orange every morning.|Cô ấy ăn một quả cam mỗi sáng.|an;a;the;(không cần mạo từ)|Orange bắt đầu bằng nguyên âm và được nhắc chung chung số ít nên dùng an.
+C||___ sun is very bright today.|Mặt trời hôm nay rất sáng.|The;A;An;(không cần mạo từ)|Mặt trời là vật duy nhất trên bầu trời nên luôn dùng mạo từ The.
+C||___ moon is round tonight.|Mặt trăng tối nay rất tròn.|The;A;An;(không cần mạo từ)|Mặt trăng là vật duy nhất nên luôn dùng mạo từ The.
+C||My father is ___ doctor.|Bố tôi là một bác sĩ.|a;an;the;(không cần mạo từ)|Trước danh từ chỉ nghề nghiệp số ít bắt đầu bằng phụ âm như doctor phải dùng a.
+C||My uncle is ___ engineer.|Chú tôi là một kỹ sư.|an;a;the;(không cần mạo từ)|Trước nghề nghiệp số ít bắt đầu bằng nguyên âm như engineer phải dùng an.
+C||I see a cat in the yard. ___ cat is black.|Tôi thấy một con mèo trong sân. Con mèo đó màu đen.|The;A;An;(không cần mạo từ)|Con mèo đã được nhắc đến ở câu trước nên lần nhắc thứ hai dùng The.
+C||She has ___ umbrella in her bag.|Cô ấy có một chiếc ô trong túi.|an;a;the;(không cần mạo từ)|Umbrella bắt đầu bằng nguyên âm /ʌ/ nên dùng mạo từ an.
+C||There is ___ egg on the plate.|Có một quả trứng trên đĩa.|an;a;the;(không cần mạo từ)|Egg là danh từ số ít bắt đầu bằng nguyên âm nên dùng an.
+C||He buys ___ new bike.|Anh ấy mua một chiếc xe đạp mới.|a;an;the;(không cần mạo từ)|New bắt đầu bằng phụ âm /n/ và danh từ số ít nhắc lần đầu nên dùng a.
+C||I have ___ breakfast at seven o'clock.|Tôi ăn sáng lúc bảy giờ.|(không cần mạo từ);a;an;the|Trước tên các bữa ăn như breakfast, lunch, dinner nói chung không dùng mạo từ.
+C||My favorite subject is ___ English.|Môn học yêu thích của tôi là tiếng Anh.|(không cần mạo từ);a;an;the|Trước tên môn học như English không dùng mạo từ.
+C||Nam plays ___ football after school.|Nam chơi bóng đá sau giờ học.|(không cần mạo từ);a;an;the|Trước tên môn thể thao như football không dùng mạo từ.
+C||___ sky is full of stars tonight.|Bầu trời đêm nay đầy sao.|The;A;An;(không cần mạo từ)|Bầu trời là vật duy nhất nên dùng mạo từ The.
+C||I like ___ apples.|Tôi thích táo.|(không cần mạo từ);a;an;the|Apples là danh từ số nhiều nói chung nên không dùng mạo từ.
+C|Chọn câu đúng.||Tôi có một quả chuối.|I have a banana.;I have an banana.;I have banana.;I have the bananas.|Banana là danh từ đếm được số ít bắt đầu bằng phụ âm nên cần mạo từ a.
+F|Điền a hoặc an.|There is ___ elephant at the zoo.|Có một con voi ở sở thú.|an|Elephant bắt đầu bằng nguyên âm nên dùng an.
+F|Điền a hoặc an.|Lan has ___ pink ruler.|Lan có một cây thước màu hồng.|a|Pink bắt đầu bằng phụ âm /p/ nên dùng a.
+F|Điền a, an hoặc the.|I buy a pen. ___ pen is blue.|Tôi mua một cây bút. Cây bút đó màu xanh dương.|The|Cây bút đã được nhắc ở câu đầu nên lần nhắc sau dùng The.
+F|Điền a, an hoặc the.|Look at ___ sky! It is very blue.|Nhìn bầu trời kìa! Nó rất xanh.|the|Bầu trời là vật duy nhất nên dùng mạo từ the.
+
+[medium]
+C||We wait for ___ hour at the bus stop.|Chúng tôi chờ một tiếng đồng hồ ở trạm xe buýt.|an;a;the;(không cần mạo từ)|Chữ h trong hour là âm câm, từ bắt đầu bằng nguyên âm /aʊ/ nên dùng an.
+C||My sister studies at ___ university in Hanoi.|Chị gái tôi học tại một trường đại học ở Hà Nội.|a;an;the;(không cần mạo từ)|University bắt đầu bằng phụ âm /juː/ nên dùng a, không dùng an.
+C||Nam has ___ uniform for his football team.|Nam có một bộ đồng phục cho đội bóng của mình.|a;an;the;(không cần mạo từ)|Uniform bắt đầu bằng phụ âm /juː/ nên dùng a, không dùng an.
+C||She lives in ___ old house near the park.|Cô ấy sống trong một ngôi nhà cũ gần công viên.|an;a;the;(không cần mạo từ)|Tính từ old đứng ngay sau chỗ trống bắt đầu bằng nguyên âm nên dùng an.
+C||Please close ___ door. It is cold outside.|Làm ơn đóng cửa lại. Bên ngoài lạnh lắm.|the;a;an;(không cần mạo từ)|Cả người nói và người nghe đều biết rõ cánh cửa nào trong phòng nên dùng the.
+C||We eat ___ lunch at twelve o'clock every day.|Chúng tôi ăn trưa lúc mười hai giờ mỗi ngày.|(không cần mạo từ);a;an;the|Không dùng mạo từ trước tên bữa ăn lunch khi nói chung.
+C||Minh is very good at ___ Math.|Minh rất giỏi môn Toán.|(không cần mạo từ);a;an;the|Không dùng mạo từ trước tên môn học ở trường như Math.
+C||My brother plays ___ badminton with his friends.|Anh trai tôi chơi cầu lông với các bạn của anh ấy.|(không cần mạo từ);a;an;the|Không dùng mạo từ trước tên các môn thể thao như badminton.
+C||___ water is important for life.|Nước rất quan trọng đối với sự sống.|(không cần mạo từ);A;An;The|Water là danh từ không đếm được nói chung nên không dùng mạo từ.
+C||___ dogs are very loyal animals.|Chó là loài động vật rất trung thành.|(không cần mạo từ);A;An;The|Dogs là danh từ số nhiều nói chung về cả loài nên không dùng mạo từ.
+C||My aunt is ___ artist.|Dì tôi là một họa sĩ.|an;a;the;(không cần mạo từ)|Trước danh từ nghề nghiệp bắt đầu bằng nguyên âm như artist cần dùng an.
+C||There is a lamp on my desk. ___ lamp is white.|Có một chiếc đèn trên bàn học của tôi. Chiếc đèn màu trắng.|The;A;An;(không cần mạo từ)|Chiếc đèn đã được nhắc đến lần đầu bằng a lamp nên lần thứ hai dùng The.
+C|Chọn câu đúng.||Cô ấy uống sữa mỗi sáng.|She drinks milk every morning.;She drinks a milk every morning.;She drinks milks every morning.;She drinks an milk every morning.|Milk là danh từ không đếm được nói chung nên không dùng a, an và không thêm s.
+C|Chọn câu đúng.||Bố tôi có một chiếc ô màu đen.|My father has a black umbrella.;My father has an black umbrella.;My father has black umbrella.;My father has the a black umbrella.|Từ đứng ngay sau mạo từ là black bắt đầu bằng phụ âm /b/ nên dùng a.
+F|Điền a hoặc an.|It takes ___ hour to go from my home to the beach.|Mất một tiếng để đi từ nhà tôi ra bãi biển.|an|Hour có âm h câm và bắt đầu bằng nguyên âm nên dùng an.
+F|Điền a hoặc an.|He wears ___ hat when it is sunny.|Cậu ấy đội một chiếc mũ khi trời nắng.|a|Hat có âm h được phát âm /h/ là phụ âm nên dùng a.
+F|Điền a hoặc an.|My brother wants to go to ___ university in Ho Chi Minh City.|Anh trai tôi muốn học tại một trường đại học ở Thành phố Hồ Chí Minh.|a|University bắt đầu bằng phụ âm /j/ nên dùng a.
+F|Điền a hoặc an.|Look! There is ___ island in the middle of the lake.|Nhìn kìa! Có một hòn đảo ở giữa hồ.|an|Island bắt đầu bằng nguyên âm /aɪ/ nên dùng an.
+F|Điền a hoặc an.|I need ___ umbrella because it rains a lot here.|Tôi cần một chiếc ô vì ở đây mưa nhiều.|an|Umbrella bắt đầu bằng nguyên âm /ʌ/ nên dùng an.
+F|Điền a hoặc an.|She has ___ useful dictionary on her desk.|Cô ấy có một quyển từ điển hữu ích trên bàn học.|a|Useful bắt đầu bằng phụ âm /j/ nên dùng a.
+F|Điền a, an hoặc the.|I have a hamster. ___ hamster is very cute.|Tôi có một chú chuột hamster. Chú chuột hamster đó rất dễ thương.|The|Chú chuột đã được nhắc đến ở câu trước nên lần sau dùng The.
+F|Điền a, an hoặc the.|___ sun rises in the east.|Mặt trời mọc ở hướng đông.|The|Mặt trời là vật thể duy nhất nên luôn dùng The.
+F|Điền a, an hoặc the.|Where is ___ bathroom, please?|Cho hỏi phòng tắm ở đâu vậy?|the|Phòng tắm trong ngôi nhà hay địa điểm đang đứng là nơi xác định nên dùng the.
+F|Điền a, an hoặc the.|There is a big tree in front of my house. ___ tree has green leaves.|Có một cái cây lớn trước nhà tôi. Cái cây đó có lá xanh.|The|Cái cây đã được nhắc đến ở câu trước nên lần sau dùng The.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|We have ___ dinner with our grandparents on Sunday.|Chúng tôi ăn tối với ông bà vào ngày Chủ nhật.|-;không|Không dùng mạo từ trước tên bữa ăn dinner nói chung.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|My sister loves ___ History.|Chị gái tôi yêu thích môn Lịch sử.|-;không|Không dùng mạo từ trước tên môn học như History.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|They play ___ tennis every Saturday morning.|Họ chơi quần vợt mỗi sáng thứ Bảy.|-;không|Không dùng mạo từ trước tên môn thể thao như tennis.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|___ cats like fish.|Mèo thích cá.|-;không|Cats là danh từ số nhiều chỉ loài mèo nói chung nên không dùng mạo từ.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|I drink ___ tea after lunch.|Tôi uống trà sau bữa trưa.|-;không|Tea là danh từ không đếm được nói chung nên không dùng mạo từ.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|She is ___ English teacher at a primary school.|Cô ấy là một giáo viên tiếng Anh ở một trường tiểu học.|an|English đứng ngay sau chỗ trống bắt đầu bằng nguyên âm và đây là nghề nghiệp số ít nên dùng an.
+
+[hard]
+C||Hung is ___ honest boy. Everyone trusts him.|Hùng là một cậu bé trung thực. Mọi người đều tin tưởng cậu ấy.|an;a;the;(không cần mạo từ)|Chữ h trong honest là âm câm, từ bắt đầu bằng nguyên âm nên phải dùng an.
+C||There is ___ horse on my uncle's farm.|Có một con ngựa ở nông trại của chú tôi.|a;an;the;(không cần mạo từ)|Chữ h trong horse được phát âm /h/ là phụ âm nên dùng a.
+C||___ milk in this glass is very sweet.|Sữa trong chiếc ly này rất ngọt.|The;(không cần mạo từ);A;An|Sữa ở đây đã được xác định cụ thể là sữa trong chiếc ly này nên phải dùng The.
+C||I love ___ music, especially pop songs.|Tôi yêu âm nhạc, đặc biệt là nhạc pop.|(không cần mạo từ);the;a;an|Music là danh từ không đếm được nói chung nên không dùng mạo từ.
+C||I have two kites. ___ kites are red.|Tôi có hai con diều. Hai con diều đó màu đỏ.|The;A;An;(không cần mạo từ)|Hai con diều đã được nhắc ở câu trước nên lần nhắc thứ hai dùng The, kể cả khi danh từ ở số nhiều.
+C||He has ___ big orange in his lunchbox.|Cậu ấy có một quả cam lớn trong hộp cơm trưa.|a;an;the;(không cần mạo từ)|Mạo từ chọn theo âm đầu của từ đứng ngay sau nó là big (/b/) nên dùng a, không chọn theo orange.
+C||That is ___ easy question for all students.|Đó là một câu hỏi dễ đối với tất cả học sinh.|an;a;the;(không cần mạo từ)|Từ đứng ngay sau chỗ trống là easy bắt đầu bằng nguyên âm nên dùng an.
+C||France is ___ European country.|Pháp là một quốc gia châu Âu.|a;an;the;(không cần mạo từ)|European bắt đầu bằng phụ âm /j/ nên dùng a dù chữ cái đầu là E.
+C|Chọn câu đúng.||Tôi thích môn Khoa học và tôi chơi cờ vua với bố.|I like Science and I play chess with my father.;I like the Science and I play the chess with my father.;I like a Science and I play a chess with my father.;I like Science and I play the chess with my father.|Tên môn học Science và trò chơi thể thao chess đều không dùng mạo từ.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về mạo từ.|My sister is an university student.;My sister is a university student.;We wait for an hour.;The moon is bright tonight.|University phát âm bắt đầu bằng phụ âm /j/ nên phải dùng a university, không dùng an.
+F|Điền a hoặc an.|Mr. Minh is ___ honest man.|Ông Minh là một người đàn ông trung thực.|an|Honest có âm h câm và bắt đầu bằng nguyên âm nên dùng an.
+F|Điền a hoặc an.|My grandparents live in ___ house near the sea.|Ông bà tôi sống trong một ngôi nhà gần biển.|a|House có âm h được phát âm /h/ là phụ âm nên dùng a.
+F|Điền a hoặc an.|That shop sells ___ uniform for every grade.|Cửa hàng đó bán đồng phục cho mọi khối lớp.|a|Uniform bắt đầu bằng phụ âm /j/ nên dùng a.
+F|Điền a hoặc an.|My mom has ___ uncle in Can Tho.|Mẹ tôi có một người chú ở Cần Thơ.|an|Uncle bắt đầu bằng nguyên âm /ʌ/ nên dùng an.
+F|Điền a hoặc an.|There is ___ unit about animals in this book.|Có một bài học về động vật trong quyển sách này.|a|Unit bắt đầu bằng phụ âm /j/ nên dùng a.
+F|Điền a hoặc an.|She writes ___ email to her pen pal every week.|Cô ấy viết một thư điện tử cho bạn qua thư mỗi tuần.|an|Email bắt đầu bằng nguyên âm /iː/ nên dùng an.
+F|Điền a hoặc an.|My brother has ___ yellow umbrella.|Anh trai tôi có một chiếc ô màu vàng.|a|Từ đứng ngay sau chỗ trống là yellow bắt đầu bằng phụ âm /j/ nên dùng a.
+F|Điền a hoặc an.|There is ___ old hospital on Le Loi Street.|Có một bệnh viện cũ trên đường Lê Lợi.|an|Từ đứng ngay sau chỗ trống là old bắt đầu bằng nguyên âm nên dùng an.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|___ coffee in this cup is too bitter.|Cà phê trong cái tách này quá đắng.|The|Cà phê đã được xác định cụ thể là cà phê trong tách này nên dùng The.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|___ coffee is a popular drink in Vietnam.|Cà phê là một thức uống phổ biến ở Việt Nam.|-;không|Coffee là danh từ không đếm được nói chung nên không dùng mạo từ.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|___ children love ice cream.|Trẻ em thích kem.|-;không|Children là danh từ số nhiều nói chung nên không dùng mạo từ.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|There are two children in the yard. ___ children are my cousins.|Có hai đứa trẻ trong sân. Hai đứa trẻ đó là em họ của tôi.|The|Hai đứa trẻ đã được nhắc ở câu trước nên lần sau dùng The.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|What do you usually eat for ___ breakfast?|Bạn thường ăn gì vào bữa sáng?|-;không|Không dùng mạo từ trước bữa ăn breakfast nói chung.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|Our class has ___ Geography on Tuesday.|Lớp chúng tôi có môn Địa lý vào thứ Ba.|-;không|Không dùng mạo từ trước tên môn học Geography.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|My friends and I play ___ basketball in the park.|Tôi và các bạn chơi bóng rổ trong công viên.|-;không|Không dùng mạo từ trước tên môn thể thao basketball.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|___ world is full of amazing places.|Thế giới có đầy những nơi tuyệt vời.|The|Thế giới là duy nhất nên luôn đi với mạo từ The.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|My aunt is ___ nurse at Bach Mai Hospital.|Cô tôi là một y tá tại Bệnh viện Bạch Mai.|a|Trước danh từ chỉ nghề nghiệp số ít bắt đầu bằng phụ âm như nurse bắt buộc phải dùng a.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|We have a small boat. ___ boat is red and white.|Chúng tôi có một chiếc thuyền nhỏ. Chiếc thuyền màu đỏ và trắng.|The|Chiếc thuyền đã được nhắc đến lần đầu bằng a small boat nên lần sau dùng The.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|Please open ___ window next to your desk.|Làm ơn mở cửa sổ bên cạnh bàn học của bạn.|the|Cửa sổ đã được xác định rõ là chiếc cửa sổ bên cạnh bàn của bạn nên dùng the.
+F|Điền a, an, the hoặc - nếu không cần mạo từ.|I need ___ fresh air in this small room.|Tôi cần không khí trong lành trong căn phòng nhỏ này.|-;không|Air là danh từ không đếm được nói chung nên không dùng mạo từ a, an hay the.

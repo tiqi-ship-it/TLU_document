@@ -1,0 +1,85 @@
+[easy]
+C||I ___ coffee every morning.|Tôi uống cà phê mỗi sáng.|drink;drinks;drinking;to drink|Chủ ngữ là I nên động từ ở thì hiện tại đơn giữ nguyên dạng drink.
+C||She ___ English at school.|Cô ấy học tiếng Anh ở trường.|studies;study;studys;studying|Chủ ngữ số ít She đi với study tận cùng bằng phụ âm và y nên đổi thành studies.
+C||He ___ football with his friends.|Anh ấy chơi bóng đá với bạn bè.|plays;play;playes;playing|Trước y là nguyên âm a nên play chỉ thêm s thành plays với chủ ngữ He.
+C||My brother ___ to school by bike.|Em trai tôi đi học bằng xe đạp.|goes;go;gos;going|Động từ go tận cùng bằng o nên với chủ ngữ số ít thêm es thành goes.
+C||Nam ___ TV after dinner.|Nam xem tivi sau bữa tối.|watches;watch;watchs;watching|Động từ watch tận cùng bằng ch nên chia ngôi thứ ba số ít thêm es thành watches.
+C||Lan ___ a small white cat.|Lan có một con mèo trắng nhỏ.|has;have;haves;having|Động từ have là trường hợp bất quy tắc, đổi thành has với chủ ngữ số ít Lan.
+C||They ___ in a big house.|Họ sống trong một ngôi nhà lớn.|live;lives;living;to live|Chủ ngữ số nhiều They đi với động từ giữ nguyên dạng live.
+C||My dad ___ the housework on Sunday.|Bố tôi làm việc nhà vào ngày Chủ nhật.|does;do;dos;doing|Động từ do tận cùng bằng o nên khi đi với chủ ngữ số ít đổi thành does.
+C||I ___ like spicy food.|Tôi không thích đồ ăn cay.|don't;doesn't;isn't;aren't|Phủ định thì hiện tại đơn với chủ ngữ I dùng trợ động từ don't.
+C||She ___ eat meat.|Cô ấy không ăn thịt.|doesn't;don't;isn't;aren't|Phủ định thì hiện tại đơn với chủ ngữ số ít She dùng trợ động từ doesn't.
+C||___ you play the guitar?|Bạn có chơi đàn ghi-ta không?|Do;Does;Are;Is|Câu hỏi thì hiện tại đơn với chủ ngữ you và động từ thường dùng trợ động từ Do.
+C||___ he work in a bank?|Anh ấy có làm việc ở ngân hàng không?|Does;Do;Is;Are|Câu hỏi thì hiện tại đơn với chủ ngữ số ít he dùng trợ động từ Does.
+C||Do you like apples? – Yes, I ___.|Bạn có thích táo không? – Có, tôi thích.|do;does;am;like|Câu hỏi bắt đầu bằng Do you nên câu trả lời ngắn khẳng định là Yes, I do.
+C||Does Mai live in Hue? – No, she ___.|Mai có sống ở Huế không? – Không, cô ấy không sống ở đó.|doesn't;don't;isn't;aren't|Câu hỏi dùng Does nên câu trả lời ngắn phủ định là No, she doesn't.
+C||We ___ bread for breakfast.|Chúng tôi ăn bánh mì vào bữa sáng.|eat;eats;eating;to eat|Chủ ngữ số nhiều We đi với động từ nguyên thể eat.
+C|Chọn câu đúng.||Cô ấy đọc sách mỗi ngày.|She reads books every day.;She read books every day.;She reading books every day.;She is read books every day.|Chủ ngữ số ít She nên động từ read phải thêm s thành reads.
+F|Điền dạng đúng của động từ trong ngoặc.|He ___ orange juice every day. (drink)|Anh ấy uống nước cam mỗi ngày.|drinks|Chủ ngữ số ít He nên động từ drink thêm s thành drinks.
+F|Điền dạng đúng của động từ trong ngoặc.|My mom ___ to the market in the morning. (go)|Mẹ tôi đi chợ vào buổi sáng.|goes|Chủ ngữ số ít My mom đi với go tận cùng bằng o nên thêm es thành goes.
+F|Điền don't hoặc doesn't.|We ___ watch TV late at night.|Chúng tôi không xem tivi khuya.|don't;do not|Chủ ngữ số nhiều We dùng trợ động từ phủ định don't hoặc do not.
+F|Điền Do hoặc Does.|___ your friends speak English?|Các bạn của bạn có nói tiếng Anh không?|Do|Chủ ngữ your friends ở dạng số nhiều nên câu hỏi dùng Do.
+
+[medium]
+C||My sister ___ her teeth twice a day.|Em gái tôi đánh răng hai lần một ngày.|brushes;brush;brushs;brushing|Động từ brush tận cùng bằng sh nên chia ngôi thứ ba số ít thêm es thành brushes.
+C||Mr. Hung ___ math at a primary school.|Thầy Hùng dạy toán ở một trường tiểu học.|teaches;teach;teachs;teaching|Động từ teach tận cùng bằng ch nên với chủ ngữ số ít thêm es thành teaches.
+C||A bird ___ high in the sky.|Một con chim bay cao trên bầu trời.|flies;fly;flys;flying|Động từ fly tận cùng bằng phụ âm và y nên đổi y thành ies thành flies.
+C||Dad ___ my old bicycle on Sunday.|Bố sửa chiếc xe đạp cũ của tôi vào Chủ nhật.|fixes;fix;fixs;fixing|Động từ fix tận cùng bằng x nên khi chia số ít phải thêm es thành fixes.
+C||She ___ her hands before every meal.|Cô ấy rửa tay trước mỗi bữa ăn.|washes;wash;washs;washing|Động từ wash tận cùng bằng sh nên thêm es thành washes.
+C||My aunt ___ fresh fruit at the store.|Cô tôi mua trái cây tươi ở cửa hàng.|buys;buy;buies;buying|Trước y là nguyên âm u nên buy chỉ thêm s thành buys.
+C||The baby often ___ at night.|Em bé thường khóc vào ban đêm.|cries;cry;crys;crying|Cry tận cùng bằng phụ âm r và y nên đổi thành cries với chủ ngữ số ít.
+C||My grandfather ___ a newspaper every morning.|Ông tôi đọc báo mỗi sáng.|reads;read;reades;reading|Chủ ngữ số ít My grandfather đi với động từ thường read thêm s thành reads.
+C||Where ___ your parents live?|Bố mẹ bạn sống ở đâu?|do;does;are;is|Chủ ngữ your parents ở dạng số nhiều nên dùng trợ động từ do.
+C||What time ___ the bus arrive?|Mấy giờ xe buýt đến?|does;do;is;are|Chủ ngữ số ít the bus đi với động từ thường arrive nên dùng trợ động từ does.
+C||We ___ have school on Sunday.|Chúng tôi không đi học vào Chủ nhật.|don't;doesn't;aren't;isn't|Chủ ngữ We đi với trợ động từ phủ định don't trước động từ have.
+C||Does your dog eat fish? – Yes, it ___.|Con chó của bạn có ăn cá không? – Có, nó ăn.|does;do;is;eats|Câu hỏi dùng Does it nên câu trả lời ngắn khẳng định là Yes, it does.
+C|Chọn câu đúng.||Minh không thích cà phê.|Minh doesn't like coffee.;Minh don't like coffee.;Minh doesn't likes coffee.;Minh isn't like coffee.|Chủ ngữ số ít Minh dùng doesn't và động từ like giữ nguyên thể.
+C|Chọn câu đúng.||Các bạn có học tiếng Pháp không?|Do you study French?;Does you study French?;Are you study French?;Do you studies French?|Câu hỏi với you và động từ thường dùng Do và giữ động từ study nguyên thể.
+F|Điền dạng đúng của động từ trong ngoặc.|Hoa ___ her homework after dinner. (do)|Hoa làm bài tập về nhà sau bữa tối.|does|Chủ ngữ số ít Hoa nên động từ do thêm es thành does.
+F|Điền dạng đúng của động từ trong ngoặc.|He ___ cartoons on Saturday. (watch)|Anh ấy xem phim hoạt hình vào thứ Bảy.|watches|Watch tận cùng bằng ch nên với chủ ngữ He phải thêm es thành watches.
+F|Điền dạng đúng của động từ trong ngoặc.|She ___ hard for the test. (study)|Cô ấy học chăm chỉ cho bài kiểm tra.|studies|Study tận cùng bằng phụ âm và y nên đổi y thành ies thành studies.
+F|Điền dạng đúng của động từ trong ngoặc.|The dog ___ in the yard. (play)|Con chó chơi ở ngoài sân.|plays|Play có nguyên âm a trước y nên chỉ thêm s thành plays.
+F|Điền dạng đúng của động từ trong ngoặc.|My uncle ___ two red cars. (have)|Chú tôi có hai chiếc ô tô màu đỏ.|has|Chủ ngữ số ít My uncle nên động từ have đổi sang dạng bất quy tắc has.
+F|Điền dạng đúng của động từ trong ngoặc.|She ___ a heavy bag to school. (carry)|Cô ấy mang một chiếc cặp nặng đến trường.|carries|Carry tận cùng bằng phụ âm r và y nên đổi thành carries.
+F|Điền dạng đúng của động từ trong ngoặc.|My mom ___ the dishes after lunch. (wash)|Mẹ tôi rửa bát sau bữa trưa.|washes|Wash tận cùng bằng sh nên chia số ít thêm es thành washes.
+F|Điền dạng đúng của động từ trong ngoặc.|He always ___ the morning bus. (miss)|Anh ấy luôn lỡ chuyến xe buýt buổi sáng.|misses|Miss tận cùng bằng ss nên khi chia ngôi thứ ba số ít thêm es thành misses.
+F|Điền dạng đúng của động từ trong ngoặc.|The teacher ___ music on Tuesday. (teach)|Giáo viên dạy âm nhạc vào thứ Ba.|teaches|Teach tận cùng bằng ch nên thêm es thành teaches.
+F|Điền dạng đúng của động từ trong ngoặc.|He ___ to cook dinner every weekend. (try)|Anh ấy cố gắng nấu bữa tối mỗi cuối tuần.|tries|Try tận cùng bằng phụ âm r và y nên đổi y thành ies thành tries.
+F|Điền don't hoặc doesn't.|My cat ___ drink cold milk.|Con mèo của tôi không uống sữa lạnh.|doesn't;does not|Chủ ngữ số ít My cat dùng trợ động từ phủ định doesn't hoặc does not.
+F|Điền don't hoặc doesn't.|They ___ live near the park.|Họ không sống gần công viên.|don't;do not|Chủ ngữ số nhiều They dùng trợ động từ phủ định don't hoặc do not.
+F|Điền Do hoặc Does.|___ your sister like chocolate?|Em gái bạn có thích sô cô la không?|Does|Chủ ngữ số ít your sister nên câu hỏi hiện tại đơn dùng Does.
+F|Điền Do hoặc Does.|___ you and Lan walk to school?|Bạn và Lan có đi bộ đến trường không?|Do|Chủ ngữ you and Lan gồm hai người là số nhiều nên dùng Do.
+F|Điền từ còn thiếu cho câu trả lời ngắn.|Do they play tennis? – No, they ___.|Họ có chơi quần vợt không? – Không, họ không chơi.|don't;do not|Câu hỏi dùng Do they nên trả lời ngắn phủ định dùng don't hoặc do not.
+F|Điền từ còn thiếu cho câu trả lời ngắn.|Does your dad cook dinner? – Yes, he ___.|Bố bạn có nấu bữa tối không? – Có, bố tôi có nấu.|does|Câu hỏi dùng Does your dad nên trả lời ngắn khẳng định dùng does.
+
+[hard]
+C||My brother doesn't ___ to bed early.|Em trai tôi không đi ngủ sớm.|go;goes;going;went|Sau trợ động từ doesn't, động từ chính luôn ở dạng nguyên thể go.
+C||Does she ___ a brother?|Cô ấy có anh trai không?|have;has;having;to have|Trong câu hỏi đã có trợ động từ Does nên động từ have giữ nguyên thể, không đổi thành has.
+C||What ___ your mom cook for dinner?|Mẹ bạn nấu món gì cho bữa tối?|does;do;is;are|Chủ ngữ số ít your mom đi với động từ thường cook nên phải mượn trợ động từ does.
+C||He ___ play video games on school days.|Anh ấy không chơi trò chơi điện tử vào ngày đi học.|doesn't;isn't;not;don't|Trước động từ thường play ở ngôi thứ ba số ít phải dùng doesn't, không dùng isn't hay not.
+C||Water ___ at 100 degrees Celsius.|Nước sôi ở 100 độ C.|boils;boil;boiling;to boil|Water là danh từ không đếm được nên chia động từ ở dạng số ít boils.
+C||Lan and Mai ___ English together every afternoon.|Lan và Mai học tiếng Anh cùng nhau mỗi chiều.|study;studies;studys;studying|Chủ ngữ gồm hai người Lan and Mai là số nhiều nên động từ study giữ nguyên.
+C||This music ___ very nice.|Bản nhạc này nghe rất hay.|sounds;sound;sounding;to sound|Music là danh từ không đếm được nên luôn chia động từ số ít sounds.
+C||Everyone in my class ___ our teacher.|Mọi người trong lớp tôi đều yêu quý cô giáo.|loves;love;loving;to love|Everyone luôn được xem là chủ ngữ số ít nên động từ love thêm s thành loves.
+C|Chọn câu đúng.||Nam không có xe đạp.|Nam doesn't have a bike.;Nam doesn't has a bike.;Nam don't have a bike.;Nam isn't have a bike.|Sau doesn't động từ phải giữ nguyên thể là have, không chia thành has.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về thì hiện tại đơn.|Does your sister watches cartoons?;My sister watches cartoons.;My sister doesn't watch cartoons.;Do your sisters watch cartoons?|Trong câu hỏi đã có Does nên động từ watch phải giữ nguyên thể, không thêm es.
+F|Điền dạng đúng của động từ trong ngoặc.|She doesn't ___ milk in the morning. (drink)|Cô ấy không uống sữa vào buổi sáng.|drink|Sau trợ động từ doesn't, động từ drink phải giữ nguyên thể không thêm s.
+F|Điền dạng đúng của động từ trong ngoặc.|Does your brother ___ football after school? (play)|Anh trai bạn có chơi bóng đá sau giờ học không?|play|Trong câu hỏi đã có Does nên động từ play giữ nguyên thể.
+F|Điền dạng đúng của động từ trong ngoặc.|My dad doesn't ___ a car. (have)|Bố tôi không có ô tô.|have|Sau doesn't phải dùng động từ nguyên thể have, không dùng has.
+F|Điền dạng đúng của động từ trong ngoặc.|Where does she ___ French? (study)|Cô ấy học tiếng Pháp ở đâu?|study|Câu hỏi đã có trợ động từ does nên study giữ nguyên thể, không đổi thành studies.
+F|Điền dạng đúng của động từ trong ngoặc.|He doesn't ___ TV before homework. (watch)|Cậu ấy không xem tivi trước khi làm bài tập.|watch|Sau doesn't động từ watch giữ nguyên dạng, không thêm es.
+F|Điền dạng đúng của động từ trong ngoặc.|Does your mom ___ to work by bus? (go)|Mẹ bạn có đi làm bằng xe buýt không?|go|Trong câu hỏi có Does nên động từ go giữ nguyên thể, không thêm es.
+F|Điền dạng đúng của động từ trong ngoặc.|My cousin ___ at our house every summer. (stay)|Em họ tôi ở lại nhà chúng tôi mỗi mùa hè.|stays|Stay có nguyên âm a trước y nên chỉ thêm s thành stays, không đổi thành staies.
+F|Điền dạng đúng của động từ trong ngoặc.|She ___ her music class very much. (enjoy)|Cô ấy rất thích lớp học âm nhạc của mình.|enjoys|Trước y là nguyên âm o nên enjoy chỉ thêm s thành enjoys.
+F|Điền dạng đúng của động từ trong ngoặc.|Sugar ___ very sweet. (taste)|Đường có vị rất ngọt.|tastes|Sugar là danh từ không đếm được nên chia động từ ở dạng số ít tastes.
+F|Điền dạng đúng của động từ trong ngoặc.|Rice ___ well in warm weather. (grow)|Lúa phát triển tốt trong thời tiết ấm áp.|grows|Rice là danh từ không đếm được nên động từ chia số ít thành grows.
+F|Điền dạng đúng của động từ trong ngoặc.|The news ___ at seven o'clock. (start)|Bản tin bắt đầu lúc bảy giờ.|starts|News là danh từ không đếm được nên luôn chia động từ số ít starts.
+F|Điền dạng đúng của động từ trong ngoặc.|My brother and I ___ up early on weekdays. (wake)|Anh trai tôi và tôi thức dậy sớm vào các ngày trong tuần.|wake|Chủ ngữ My brother and I là hai người ở số nhiều nên động từ wake giữ nguyên.
+F|Điền dạng đúng của động từ trong ngoặc.|That bakery ___ fresh bread every morning. (sell)|Tiệm bánh đó bán bánh mì tươi mỗi sáng.|sells|Chủ ngữ số ít That bakery nên động từ sell thêm s thành sells.
+F|Điền dạng đúng của động từ trong ngoặc.|What time does the train ___? (leave)|Mấy giờ tàu hỏa khởi hành?|leave|Đã có trợ động từ does trong câu hỏi nên động từ leave giữ nguyên thể.
+F|Điền dạng đúng của động từ trong ngoặc.|The sun ___ in the east. (rise)|Mặt trời mọc ở hướng đông.|rises|The sun là chủ ngữ số ít nên động từ rise thêm s thành rises.
+F|Điền 1 từ (do / does / is / are).|___ you know the answer?|Bạn có biết câu trả lời không?|Do|Know là động từ thường đi với chủ ngữ you nên câu hỏi dùng trợ động từ Do, không dùng Are.
+F|Điền 1 từ (don't / doesn't / isn't / aren't).|This shop ___ sell shoes.|Cửa hàng này không bán giày.|doesn't;does not|Sell là động từ thường và chủ ngữ This shop ở dạng số ít nên dùng doesn't.
+F|Điền 1 từ cho câu trả lời ngắn.|Does it rain a lot in August? – No, it ___.|Tháng Tám có mưa nhiều không? – Không, không mưa nhiều.|doesn't;does not|Câu hỏi dùng Does it nên câu trả lời ngắn phủ định phải dùng doesn't.
+F|Điền 1 từ (do / does).|How often ___ your father wash the car?|Bố bạn rửa xe bao lâu một lần?|does|Chủ ngữ số ít your father đi với động từ thường wash nên dùng trợ động từ does.
+F|Điền dạng đúng của động từ trong ngoặc.|My mother's friend ___ in a hospital. (work)|Bạn của mẹ tôi làm việc trong một bệnh viện.|works|Chủ ngữ chính là friend ở dạng số ít nên động từ work thêm s thành works.

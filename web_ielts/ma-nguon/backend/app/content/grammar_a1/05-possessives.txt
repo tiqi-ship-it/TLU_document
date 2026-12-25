@@ -1,0 +1,85 @@
+[easy]
+C||I have a new bike. ___ bike is blue.|Tôi có một chiếc xe đạp mới. Chiếc xe đạp của tôi màu xanh dương.|My;I;Me;Mine|Chủ ngữ là I nên tính từ sở hữu đứng trước danh từ bike là my.
+C||Nam is a student. ___ bag is green.|Nam là học sinh. Cặp của cậu ấy màu xanh lá.|His;He;Him;Her|Nam là con trai nên tính từ sở hữu đứng trước danh từ bag là his.
+C||Mai likes cats. ___ cat is white.|Mai thích mèo. Con mèo của cô ấy màu trắng.|Her;She;His;Hers|Mai là con gái nên tính từ sở hữu đứng trước danh từ cat là her.
+C||We live in Hanoi. ___ house is small.|Chúng tôi sống ở Hà Nội. Ngôi nhà của chúng tôi nhỏ.|Our;We;Us;Ours|Chủ ngữ là we nên tính từ sở hữu đứng trước danh từ house là our.
+C||They have two dogs. ___ dogs are friendly.|Họ có hai con chó. Những con chó của họ rất thân thiện.|Their;They;Them;Theirs|Chủ ngữ là they nên tính từ sở hữu đứng trước danh từ dogs là their.
+C||You have a nice watch. Is ___ watch new?|Bạn có một chiếc đồng hồ đẹp. Đồng hồ của bạn mới phải không?|your;you;yours;my|Chủ ngữ là you nên tính từ sở hữu đứng trước danh từ watch là your.
+C||The dog eats ___ food in the kitchen.|Con chó ăn thức ăn của nó trong bếp.|its;it's;it;its'|Tính từ sở hữu của vật hoặc con vật số ít là its, không có dấu nháy đơn.
+C||The red pen is ___.|Cây bút màu đỏ là của tôi.|mine;my;I;me|Vị trí cuối câu không có danh từ theo sau nên dùng đại từ sở hữu mine.
+C||The blue umbrella is ___.|Chiếc ô màu xanh dương là của cô ấy.|hers;her;she;my|Không có danh từ theo sau nên dùng đại từ sở hữu hers để thay cho her umbrella.
+C||The big house on the corner is ___.|Ngôi nhà lớn ở góc phố là của chúng tôi.|ours;our;we;us|Đứng một mình không có danh từ theo sau nên dùng đại từ sở hữu ours.
+C||The yellow bike is not mine. It is ___.|Chiếc xe đạp màu vàng không phải của tôi. Nó là của bạn.|yours;your;you;my|Vị trí cuối câu thay cho your bike nên dùng đại từ sở hữu yours.
+C||The two small notebooks are ___.|Hai quyển vở nhỏ là của họ.|theirs;their;they;them|Không có danh từ phía sau nên dùng đại từ sở hữu theirs để thay cho their notebooks.
+C||It is ___ hat.|Đó là chiếc mũ của Lan.|Lan's;Lan;Lans;Lan is|Để nói đồ vật thuộc về một người tên Lan, ta thêm 's sau tên thành Lan's.
+C||___ pencil is on the desk?|Bút chì của ai ở trên bàn học?|Whose;Who;Who's;Where|Để hỏi một đồ vật thuộc về ai, ta dùng từ để hỏi Whose.
+C||Look at the bird. ___ very small.|Nhìn con chim kìa. Nó rất nhỏ.|It's;Its;It;His|It's là dạng viết tắt của It is, phù hợp trước tính từ very small.
+C|Chọn câu đúng.||Tôi thích màu sắc của nó.|I like its color.;I like it's color.;I like it color.;I like its' color.|Tính từ sở hữu của it là its không có dấu nháy đơn, còn it's nghĩa là it is.
+F|Điền tính từ sở hữu thích hợp.|I love ___ mother very much.|Tôi rất yêu mẹ của tôi.|my|Chủ ngữ là I nên tính từ sở hữu đứng trước mother là my.
+F|Điền tính từ sở hữu thích hợp.|Minh has a brother. ___ brother is ten years old.|Minh có một em trai. Em trai của cậu ấy mười tuổi.|His|Minh là con trai nên tính từ sở hữu đứng trước brother là His.
+F|Điền tính từ sở hữu thích hợp.|Hoa is my sister. ___ favorite color is pink.|Hoa là em gái tôi. Màu yêu thích của em ấy là màu hồng.|Her|Hoa là con gái nên tính từ sở hữu đứng trước favorite color là Her.
+F|Điền tính từ sở hữu thích hợp.|My friends have a ball. ___ ball is red.|Các bạn của tôi có một quả bóng. Quả bóng của họ màu đỏ.|Their|My friends là số nhiều (they) nên tính từ sở hữu đứng trước ball là Their.
+
+[medium]
+C||My brother has a car. The black car is ___.|Anh trai tôi có một chiếc ô tô. Chiếc ô tô màu đen là của anh ấy.|his;him;he;hers|Đại từ sở hữu của he vẫn là his, đứng cuối câu thay cho his car.
+C||We have a small garden. ___ garden has many flowers.|Chúng tôi có một khu vườn nhỏ. Khu vườn của chúng tôi có nhiều hoa.|Our;Ours;We;Us|Trước danh từ garden phải dùng tính từ sở hữu Our, không dùng đại từ sở hữu Ours.
+C||Is the green notebook ___ or mine?|Quyển vở màu xanh lá là của bạn hay của tôi?|yours;your;you;her|Vị trí này không có danh từ theo sau và song song với mine nên dùng đại từ sở hữu yours.
+C||___ shoes are under the chair?|Giày của ai ở dưới ghế?|Whose;Who's;Who;Whom|Whose đứng trước danh từ shoes để hỏi chủ nhân của đôi giày.
+C||My ___ car is in front of the house.|Xe hơi của bố tôi ở trước nhà.|father's;fathers;father;fathers'|Father là danh từ số ít nên thêm 's thành father's để chỉ sở hữu.
+C||My ___ bedroom is on the second floor.|Phòng ngủ của bố mẹ tôi ở tầng hai.|parents';parent's;parents;parent|Parents là danh từ số nhiều đã có sẵn chữ s ở cuối nên chỉ thêm dấu nháy đơn thành parents'.
+C||The ___ classroom is very clean.|Phòng học của các học sinh rất sạch sẽ.|students';student's;students;student|Các học sinh là danh từ số nhiều students nên sở hữu cách chỉ thêm dấu nháy đơn thành students'.
+C||The cat loves ___ warm bed.|Con mèo thích chiếc giường ấm áp của nó.|its;it's;it;their|The cat là số ít và phía sau có danh từ warm bed nên dùng tính từ sở hữu its.
+C||Look at the clock. ___ seven o'clock.|Nhìn đồng hồ kìa. Bây giờ là bảy giờ rồi.|It's;Its;It;Is|Khi nói giờ, ta dùng It is và viết tắt là It's, không dùng tính từ sở hữu Its.
+C||Her dress is long, and ___ is short.|Váy của cô ấy dài, còn váy của tôi thì ngắn.|mine;my;me;I|Đứng một mình làm chủ ngữ thay cho my dress nên dùng đại từ sở hữu mine.
+C||Our classroom is big, but ___ is small.|Lớp học của chúng tôi lớn, nhưng lớp của họ thì nhỏ.|theirs;their;them;they|Đứng một mình thay cho their classroom nên dùng đại từ sở hữu theirs.
+C||The ___ toys are in the big box.|Đồ chơi của những đứa trẻ ở trong chiếc hộp lớn.|children's;childrens';children;childrens|Children là danh từ số nhiều bất quy tắc không tận cùng bằng s nên thêm 's thành children's.
+C|Chọn câu đúng.||Quyển sách màu xanh là của cô ấy.|The blue book is hers.;The blue book is her.;The blue book is she.;The blue book is her's.|Đại từ sở hữu của she là hers, không có dấu nháy đơn và không cần danh từ phía sau.
+C|Chọn câu đúng.||Bàn làm việc của cô giáo ở gần cửa sổ.|The teacher's desk is near the window.;The teachers desk is near the window.;The desk's teacher is near the window.;The teacher desk is near the window.|Trong sở hữu cách, chủ sở hữu đứng trước có 's rồi đến đồ vật nên là The teacher's desk.
+F|Điền tính từ sở hữu thích hợp.|We are in class 6A. ___ teacher is Mrs. Nga.|Chúng tôi học lớp 6A. Giáo viên của chúng tôi là cô Nga.|Our|Chủ ngữ là we nên tính từ sở hữu đứng trước teacher là Our.
+F|Điền tính từ sở hữu thích hợp.|The baby elephant stays near ___ mother.|Chú voi con ở gần mẹ của nó.|its;his;her|The baby elephant là con vật số ít nên dùng its. Nếu biết con vật là đực hay cái thì dùng his hoặc her cũng được.
+F|Điền tính từ sở hữu thích hợp.|You have a cute puppy. What is ___ puppy's name?|Bạn có một chú cún dễ thương. Tên cún của bạn là gì?|your|Chủ ngữ câu trước là you nên tính từ sở hữu đứng trước puppy's name là your.
+F|Điền tính từ sở hữu thích hợp.|Mr. Tuan is a doctor. ___ clinic is on Nguyen Trai Street.|Ông Tuấn là bác sĩ. Phòng khám của ông ấy ở đường Nguyễn Trãi.|His|Ông Tuấn là nam giới nên tính từ sở hữu đứng trước clinic là His.
+F|Điền đại từ sở hữu thích hợp.|My ruler is wooden, and your ruler is plastic. The plastic ruler is ___.|Thước của tôi bằng gỗ, còn thước của bạn bằng nhựa. Cây thước nhựa là của bạn.|yours|Thay cho cụm your ruler ở cuối câu nên dùng đại từ sở hữu yours.
+F|Điền đại từ sở hữu thích hợp.|I have a white shirt. The white shirt on the bed is ___.|Tôi có một chiếc áo sơ mi trắng. Chiếc áo trắng trên giường là của tôi.|mine|Thay cho cụm my white shirt ở cuối câu nên dùng đại từ sở hữu mine.
+F|Điền đại từ sở hữu thích hợp.|Linh has a purple backpack. The purple backpack is ___.|Linh có một chiếc ba lô màu tím. Chiếc ba lô màu tím là của cô ấy.|hers|Linh là con gái nên đại từ sở hữu thay cho her backpack là hers.
+F|Điền đại từ sở hữu thích hợp.|Nam and I share a desk. The desk near the door is ___.|Nam và tôi dùng chung một cái bàn. Cái bàn gần cửa là của chúng tôi.|ours|Nam and I tương đương với we nên đại từ sở hữu là ours.
+F|Điền đại từ sở hữu thích hợp.|My cousins have a big kite. The big kite in the yard is ___.|Các anh chị em họ của tôi có một con diều lớn. Con diều lớn trong sân là của họ.|theirs|My cousins là số nhiều (they) nên đại từ sở hữu là theirs.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|___ sister is a nurse. (Minh)|Chị gái của Minh là y tá.|Minh's|Minh là tên riêng số ít nên thêm 's để chỉ sở hữu thành Minh's.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ bikes are in the yard. (boys)|Xe đạp của các bạn nam ở trong sân.|boys'|Boys là danh từ số nhiều có s ở cuối nên chỉ thêm dấu nháy đơn thành boys'.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|My ___ kitchen is always tidy. (grandmother)|Bếp của bà tôi luôn gọn gàng.|grandmother's|Grandmother là danh từ số ít nên thêm 's thành grandmother's.
+F|Điền từ để hỏi thích hợp.|___ jacket is on the sofa? – It is Phong's.|Áo khoác của ai ở trên ghế sô pha? – Của Phong.|Whose|Để hỏi chiếc áo khoác thuộc về ai, ta dùng Whose trước danh từ jacket.
+F|Điền từ để hỏi thích hợp.|___ keys are on the table? – They are mine.|Chìa khóa của ai ở trên bàn? – Của tôi.|Whose|Whose đi được với cả danh từ số ít và số nhiều như keys để hỏi sở hữu.
+F|Điền its hoặc it's.|The table is old, and one of ___ legs is broken.|Cái bàn đã cũ, và một chân của nó bị gãy.|its|Trước danh từ legs cần tính từ sở hữu its, không có dấu nháy đơn.
+F|Điền its hoặc it's.|___ a sunny day in Da Nang today.|Hôm nay là một ngày nắng ở Đà Nẵng.|It's|Đầu câu cần chủ ngữ và động từ It is, viết tắt là It's.
+
+[hard]
+C||___ at the door? – It is my uncle.|Ai đang ở ngoài cửa vậy? – Là chú của tôi.|Who's;Whose;Who;Whos|Câu này cần động từ to be nên dùng Who's là viết tắt của Who is.
+C||___ umbrella is near the door? – It is Trang's.|Ô của ai ở gần cửa vậy? – Của Trang.|Whose;Who's;Who;Whos|Đứng trước danh từ umbrella để hỏi chủ sở hữu phải dùng Whose, không dùng Who's.
+C||The store sells ___ shoes on the second floor.|Cửa hàng bán giày của nam giới ở tầng hai.|men's;mens';mens;men|Men là danh từ số nhiều bất quy tắc không có s ở cuối nên thêm 's thành men's.
+C||___ bags are on sale today.|Túi xách của phụ nữ hôm nay được giảm giá.|Women's;Womens';Womens;Woman's|Women là số nhiều bất quy tắc không tận cùng bằng s nên sở hữu cách là Women's.
+C||The ___ room is next to the library.|Phòng của các giáo viên ở cạnh thư viện.|teachers';teacher's;teachers;teacher|Phòng chung của nhiều giáo viên nên dùng số nhiều teachers rồi thêm dấu nháy đơn thành teachers'.
+C||___ very late now. We need to go home.|Bây giờ rất muộn rồi. Chúng ta cần về nhà.|It's;Its;It;Its'|Câu cần chủ ngữ It và động từ is nên dùng It's, không dùng tính từ sở hữu Its.
+C||___ my best friend at school.|Bạn là người bạn thân nhất của tôi ở trường.|You're;Your;Yours;You|Câu thiếu chủ ngữ và động từ nên dùng You're là viết tắt của You are.
+C||___ very happy in their new apartment.|Họ rất hạnh phúc trong căn hộ mới của họ.|They're;Their;Theirs;There|Câu cần chủ ngữ They và động từ are nên dùng They're, không dùng Their.
+C|Chọn câu đúng.||Bạn của tôi có một con chó nhỏ.|My friend has a small dog.;The my friend has a small dog.;Mine friend has a small dog.;A my friend has a small dog.|Không dùng mạo từ a hay the trước tính từ sở hữu my và không dùng đại từ mine trước danh từ.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về sở hữu.|The red scarf is her's.;The red scarf is hers.;Her scarf is red.;Whose scarf is red?|Đại từ sở hữu hers không bao giờ có dấu nháy đơn, viết her's là sai.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ playground is behind the school. (children)|Sân chơi của trẻ em ở phía sau trường.|children's|Children là số nhiều bất quy tắc không kết thúc bằng s nên thêm 's thành children's.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|My ___ house is near the river. (parents)|Ngôi nhà của bố mẹ tôi ở gần sông.|parents'|Parents là danh từ số nhiều có s ở cuối nên sở hữu cách chỉ thêm dấu nháy đơn thành parents'.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ bowls are full of milk. (cats)|Bát của những con mèo đầy sữa.|cats'|Cats là danh từ số nhiều tận cùng bằng s nên chỉ thêm dấu nháy đơn thành cats'.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ coat is black and warm. (man)|Áo khoác của người đàn ông màu đen và ấm áp.|man's|Man là danh từ số ít nên sở hữu cách thêm 's thành man's.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ hats are on the top shelf. (women)|Mũ của những người phụ nữ ở trên kệ cao nhất.|women's|Women là danh từ số nhiều bất quy tắc không có s ở cuối nên thêm 's thành women's.
+F|Điền dạng sở hữu cách của từ trong ngoặc.|The ___ uniforms are white and blue. (girls)|Đồng phục của các bạn nữ có màu trắng và xanh dương.|girls'|Girls là danh từ số nhiều tận cùng bằng s nên sở hữu cách là girls'.
+F|Điền its hoặc it's.|The puppy wags ___ tail every time I come home.|Chú cún vẫy đuôi của nó mỗi khi tôi về nhà.|its|Trước danh từ tail cần tính từ sở hữu its không có dấu nháy đơn.
+F|Điền its hoặc it's.|I love my hometown because ___ peaceful and green.|Tôi yêu quê hương mình vì nó yên bình và xanh mát.|it's|Sau because cần một mệnh đề có chủ ngữ và động từ nên dùng it's nghĩa là it is.
+F|Điền whose hoặc who's.|___ the tall boy next to the blackboard?|Cậu bé cao bên cạnh bảng đen là ai?|Who's|Câu hỏi cần động từ to be nên dùng Who's là viết tắt của Who is.
+F|Điền whose hoặc who's.|___ dictionary is on the teacher's chair?|Từ điển của ai ở trên ghế của cô giáo?|Whose|Đứng trước danh từ dictionary để hỏi sở hữu phải dùng Whose.
+F|Điền your hoặc you're.|Please put ___ books in the schoolbag.|Làm ơn cất sách của bạn vào cặp sách.|your|Trước danh từ books cần tính từ sở hữu your.
+F|Điền your hoặc you're.|___ a very good student in English class.|Bạn là một học sinh rất giỏi trong lớp tiếng Anh.|You're|Câu cần chủ ngữ You và động từ are nên dùng You're.
+F|Điền their hoặc they're.|My neighbors are kind, and ___ garden is beautiful.|Hàng xóm của tôi tốt bụng, và khu vườn của họ rất đẹp.|their|Trước danh từ garden cần tính từ sở hữu their.
+F|Điền their hoặc they're.|Look at the two girls. ___ twin sisters.|Nhìn hai cô gái kìa. Họ là chị em sinh đôi.|They're|Câu thiếu chủ ngữ và động từ nên dùng They're là viết tắt của They are.
+F|Điền đại từ sở hữu thích hợp.|My bag is heavy, and Phong's bag is light. The light bag is ___.|Cặp của tôi nặng, còn cặp của Phong nhẹ. Chiếc cặp nhẹ là của cậu ấy.|his|Phong là con trai nên đại từ sở hữu thay cho his bag là his.
+F|Điền đại từ sở hữu thích hợp.|Your coffee is hot, but ___ is cold. (tôi)|Cà phê của bạn nóng, nhưng cà phê của tôi thì nguội.|mine|Không có danh từ lặp lại phía sau nên dùng đại từ sở hữu mine thay cho my coffee.
+F|Điền đại từ sở hữu thích hợp.|My cousins have a red car, and we have a white car. The white car is ___.|Các anh chị em họ tôi có xe đỏ, còn chúng tôi có xe trắng. Chiếc xe trắng là của chúng tôi.|ours|Chủ sở hữu là we nên đại từ sở hữu đứng cuối câu là ours.
+F|Điền đại từ sở hữu thích hợp.|My pencil case is green. Lan's pencil case is yellow. The yellow one is ___.|Hộp bút của tôi màu xanh lá. Hộp bút của Lan màu vàng. Cái màu vàng là của cô ấy.|hers|Lan là con gái nên đại từ sở hữu thay cho her pencil case là hers.
+F|Điền đại từ sở hữu thích hợp.|Our classroom has twenty desks, and class 6B has twenty-five. The bigger room is ___.|Lớp chúng tôi có hai mươi cái bàn, còn lớp 6B có hai mươi lăm cái. Căn phòng lớn hơn là của họ.|theirs|Class 6B là tập thể số nhiều (they) nên đại từ sở hữu là theirs.
+F|Điền tính từ sở hữu hoặc đại từ sở hữu thích hợp.|Is the key on the desk ___? (bạn)|Chiếc chìa khóa trên bàn có phải của bạn không?|yours|Không có danh từ theo sau chỗ trống nên phải dùng đại từ sở hữu yours thay cho your key.

@@ -1,0 +1,85 @@
+[easy]
+C||I like ___ comic books.|Tôi thích đọc truyện tranh.|reading;read;reads;to reading|Sau like khi nói về sở thích ta dùng động từ thêm ing là reading.
+C||She loves ___ to music.|Cô ấy yêu thích nghe nhạc.|listening;listen;listens;listened|Sau love dùng động từ dạng V-ing là listening.
+C||He hates ___ up early.|Anh ấy ghét việc thức dậy sớm.|getting;get;gets;geting|Sau hate dùng V-ing và get gấp đôi phụ âm cuối t thành getting.
+C||We enjoy ___ soccer after school.|Chúng tôi thích chơi bóng đá sau giờ học.|playing;play;plays;to play|Động từ enjoy luôn đi với V-ing nên play thêm ing thành playing.
+C||My mom loves ___ cakes.|Mẹ tôi yêu thích làm bánh.|making;make;makeing;makes|Động từ make tận cùng bằng e câm nên bỏ e rồi thêm ing thành making.
+C||Lan likes ___ in the pool.|Lan thích bơi trong hồ bơi.|swimming;swim;swiming;swims|Swim có dạng phụ âm-nguyên âm-phụ âm nên gấp đôi m thành swimming.
+C||They love ___ in the park every morning.|Họ yêu thích chạy bộ trong công viên mỗi sáng.|running;run;runing;runs|Run là từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi n thành running.
+C||I hate ___ my bedroom.|Tôi ghét việc dọn dẹp phòng ngủ.|cleaning;clean;cleans;cleanning|Clean có hai nguyên âm ea trước n nên không gấp đôi, chỉ thêm ing thành cleaning.
+C||My brother enjoys ___ cartoons.|Em trai tôi thích xem phim hoạt hình.|watching;watch;watches;to watch|Sau enjoy luôn dùng V-ing nên chọn watching.
+C||She likes ___ pictures of flowers.|Cô ấy thích vẽ tranh hoa.|drawing;draw;draws;drawwing|Từ kết thúc bằng w như draw không gấp đôi phụ âm cuối, chỉ thêm ing thành drawing.
+C||I would like ___ a glass of water, please.|Làm ơn cho tôi uống một ly nước.|to drink;drinking;drink;drinks|Cấu trúc lịch sự would like luôn đi với to cộng động từ nguyên thể to drink.
+C||She'd like ___ some noodles for lunch.|Cô ấy muốn ăn mì cho bữa trưa.|to eat;eating;eat;eats|Dạng viết tắt 'd like là would like nên theo sau luôn là to V là to eat.
+C||Nam loves ___ his bike to the park.|Nam thích đạp xe ra công viên.|riding;ride;rideing;rides|Ride tận cùng bằng e câm nên bỏ e rồi thêm ing thành riding.
+C||I don't mind ___ the dishes.|Tôi không ngại rửa bát.|washing;wash;washes;to wash|Cụm don't mind luôn đi với động từ dạng V-ing là washing.
+C||My cat loves ___ on the sofa.|Con mèo của tôi thích ngồi trên ghế sô pha.|sitting;sit;siting;sits|Sit gấp đôi phụ âm cuối t trước khi thêm ing thành sitting.
+C|Chọn câu đúng.||Tôi thích nấu bữa tối.|I enjoy cooking dinner.;I enjoy cook dinner.;I enjoy to cook dinner.;I enjoy cooking to dinner.|Sau enjoy luôn dùng trực tiếp V-ing nên I enjoy cooking dinner là đúng.
+F|Điền dạng V-ing của động từ trong ngoặc.|I love ___ songs in the shower. (sing)|Tôi thích hát trong lúc tắm.|singing|Động từ sing thêm trực tiếp ing thành singing.
+F|Điền dạng V-ing của động từ trong ngoặc.|She likes ___ in her free time. (dance)|Cô ấy thích nhảy múa trong thời gian rảnh.|dancing|Dance kết thúc bằng e câm nên bỏ e rồi thêm ing thành dancing.
+F|Điền dạng V-ing của động từ trong ngoặc.|My sister hates ___ in a small boat. (sit)|Chị tôi ghét ngồi trên thuyền nhỏ.|sitting|Sit có cấu trúc phụ âm-nguyên âm-phụ âm nên gấp đôi t thành sitting.
+F|Điền dạng đúng (to V) của động từ trong ngoặc.|I'd like ___ a new pen. (buy)|Tôi muốn mua một cây bút mới.|to buy|Sau 'd like luôn dùng to cộng động từ nguyên thể nên điền to buy.
+
+[medium]
+C||My father enjoys ___ in the garden.|Bố tôi thích làm việc trong vườn.|working;work;works;to work|Động từ enjoy luôn đi với V-ing nên chọn working.
+C||She doesn't mind ___ for the bus.|Cô ấy không ngại chờ xe buýt.|waiting;wait;waitting;to wait|Sau doesn't mind dùng V-ing và wait có hai nguyên âm ai nên không gấp đôi t.
+C||Do you like ___ English stories?|Bạn có thích viết truyện tiếng Anh không?|writing;write;writeing;writes|Write tận cùng bằng e câm nên bỏ e trước khi thêm ing thành writing.
+C||My aunt loves ___ at the supermarket.|Cô tôi thích mua sắm ở siêu thị.|shopping;shop;shoping;shops|Shop là động từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi p thành shopping.
+C||Hoa hates ___ late for class.|Hoa ghét việc đến lớp muộn.|being;be;beeng;is|Sau hate dùng V-ing và động từ be thêm ing thành being.
+C||They enjoy ___ in the lake in summer.|Họ thích bơi ở hồ vào mùa hè.|swimming;swim;swiming;to swim|Enjoy đi với V-ing và swim gấp đôi phụ âm cuối m thành swimming.
+C||Would you like ___ a cup of tea?|Bạn có muốn uống một tách trà không?|to have;having;have;has|Câu mời lịch sự Would you like luôn đi với to V là to have.
+C||He would like ___ Da Nang next summer.|Anh ấy muốn đến thăm Đà Nẵng vào mùa hè tới.|to visit;visiting;visit;visits|Cấu trúc would like luôn đi với to V là to visit.
+C||I don't mind ___ my little brother with homework.|Tôi không ngại giúp em trai làm bài tập.|helping;help;helps;to help|Sau don't mind luôn dùng động từ dạng V-ing là helping.
+C||She loves ___ photos of nature.|Cô ấy yêu thích chụp ảnh thiên nhiên.|taking;take;takeing;takes|Take kết thúc bằng e câm nên bỏ e rồi thêm ing thành taking.
+C||Minh likes ___ chess with his grandpa.|Minh thích chơi cờ vua với ông nội.|playing;play;plaing;playying|Động từ tận cùng bằng y giữ nguyên y rồi thêm ing thành playing.
+C||My sister enjoys ___ cookies on Sunday.|Em gái tôi thích nướng bánh quy vào Chủ nhật.|baking;bake;bakeing;to bake|Enjoy đi với V-ing và bake bỏ e câm rồi thêm ing thành baking.
+C|Chọn câu đúng.||Bố tôi thích lái xe đến bãi biển.|My dad enjoys driving to the beach.;My dad enjoys driveing to the beach.;My dad enjoys to drive to the beach.;My dad enjoy driving to the beach.|Chủ ngữ số ít dùng enjoys, sau enjoy dùng V-ing và drive bỏ e thành driving.
+C|Chọn câu đúng.||Bạn có muốn xem phim tối nay không?|Would you like to watch a film tonight?;Would you like watching a film tonight?;Would you like watch a film tonight?;Do you would like to watch a film tonight?|Câu mời với Would you like luôn đi với to cộng động từ nguyên thể.
+F|Điền dạng V-ing của động từ trong ngoặc.|She loves ___ English every day. (study)|Cô ấy thích học tiếng Anh mỗi ngày.|studying|Động từ tận cùng bằng y luôn giữ nguyên y khi thêm ing thành studying.
+F|Điền dạng V-ing của động từ trong ngoặc.|My mom enjoys ___ bread on Sunday. (make)|Mẹ tôi thích làm bánh mì vào Chủ nhật.|making|Make kết thúc bằng e câm nên bỏ e rồi thêm ing thành making.
+F|Điền dạng V-ing của động từ trong ngoặc.|He likes ___ in the park after work. (jog)|Anh ấy thích chạy bộ chậm ở công viên sau giờ làm.|jogging|Jog là động từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi g thành jogging.
+F|Điền dạng V-ing của động từ trong ngoặc.|I hate ___ up at 5:00 a.m. (get)|Tôi ghét việc thức dậy lúc 5 giờ sáng.|getting|Get gấp đôi phụ âm cuối t trước khi thêm ing thành getting.
+F|Điền dạng V-ing của động từ trong ngoặc.|We don't mind ___ by bus. (go)|Chúng tôi không ngại đi bằng xe buýt.|going|Sau don't mind dùng V-ing, động từ go thêm ing thành going.
+F|Điền dạng V-ing của động từ trong ngoặc.|They love ___ lunch together. (have)|Họ yêu thích ăn trưa cùng nhau.|having|Have tận cùng bằng e câm nên bỏ e trước khi thêm ing thành having.
+F|Điền dạng V-ing của động từ trong ngoặc.|My sister enjoys ___ online with friends. (chat)|Chị tôi thích trò chuyện trực tuyến với bạn bè.|chatting|Chat là từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi t thành chatting.
+F|Điền dạng V-ing của động từ trong ngoặc.|Lan likes ___ kites in the field. (fly)|Lan thích thả diều ngoài cánh đồng.|flying|Động từ tận cùng bằng y giữ nguyên y rồi thêm ing thành flying.
+F|Điền dạng V-ing của động từ trong ngoặc.|I don't mind ___ vegetables for dinner. (cut)|Tôi không ngại cắt rau củ cho bữa tối.|cutting|Cut gấp đôi phụ âm cuối t trước khi thêm ing thành cutting.
+F|Điền dạng V-ing của động từ trong ngoặc.|He hates ___ old bicycles. (fix)|Anh ấy ghét sửa xe đạp cũ.|fixing|Động từ tận cùng bằng x không bao giờ gấp đôi phụ âm cuối, chỉ thêm ing thành fixing.
+F|Điền dạng V-ing của động từ trong ngoặc.|She loves ___ to our house for tea. (come)|Cô ấy thích đến nhà chúng tôi uống trà.|coming|Come tận cùng bằng e câm nên bỏ e rồi thêm ing thành coming.
+F|Điền dạng V-ing của động từ trong ngoặc.|My brother likes ___ his toys in the box. (put)|Em trai tôi thích xếp đồ chơi vào hộp.|putting|Put gấp đôi phụ âm cuối t trước khi thêm ing thành putting.
+F|Điền dạng đúng (to V) của động từ trong ngoặc.|We'd like ___ some fruit juice, please. (order)|Làm ơn cho chúng tôi gọi nước ép trái cây.|to order|Sau 'd like phải dùng to cộng động từ nguyên thể là to order.
+F|Điền dạng đúng (to V) của động từ trong ngoặc.|Would you like ___ with us? (sit)|Bạn có muốn ngồi cùng chúng tôi không?|to sit|Sau Would you like luôn dùng to V là to sit.
+F|Điền dạng đúng của động từ trong ngoặc.|My cousin ___ playing badminton. (love)|Em họ tôi yêu thích chơi cầu lông.|loves|Chủ ngữ số ít My cousin nên động từ love ở hiện tại đơn thêm s thành loves.
+F|Điền dạng đúng của động từ trong ngoặc.|He doesn't ___ walking to school. (mind)|Cậu ấy không ngại đi bộ đến trường.|mind|Sau trợ động từ doesn't, động từ mind giữ nguyên thể không thêm s.
+
+[hard]
+C||I'm very thirsty. I'd like ___ some cold water.|Tôi rất khát. Tôi muốn uống một ít nước lạnh.|to drink;drinking;drink;drinks|Khi diễn tả mong muốn ngay lúc này với 'd like ta luôn dùng to V là to drink.
+C||She ___ like to learn Japanese next year.|Cô ấy muốn học tiếng Nhật vào năm tới.|would;woulds;is;are|Động từ khuyết thiếu would không bao giờ thêm s dù chủ ngữ là số ít She.
+C||My brother doesn't mind ___ heavy boxes.|Anh trai tôi không ngại bê những chiếc hộp nặng.|carrying;carring;carry;to carry|Sau doesn't mind dùng V-ing và carry giữ nguyên y khi thêm ing thành carrying.
+C||Do you enjoy ___ in the sea?|Bạn có thích bơi ở biển không?|swimming;to swim;swiming;swim|Enjoy chỉ đi với V-ing và swim gấp đôi phụ âm cuối m thành swimming.
+C||He hates ___ his car at red lights.|Anh ấy ghét phải dừng xe ở đèn đỏ.|stopping;stoping;stop;stops|Stop là từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi p thành stopping.
+C||My grandma enjoys ___ fresh fruit at the market.|Bà tôi thích mua trái cây tươi ở chợ.|buying;buing;to buy;buyying|Sau enjoy dùng V-ing và buy giữ nguyên y không gấp đôi nên là buying.
+C||We love ___ our friends on weekends.|Chúng tôi thích gặp bạn bè vào cuối tuần.|seeing;seing;see;sees|Động từ tận cùng bằng ee như see không bỏ e mà thêm trực tiếp ing thành seeing.
+C||Does your sister ___ cooking dinner?|Em gái bạn có thích nấu bữa tối không?|enjoy;enjoys;enjoying;to enjoy|Trong câu hỏi đã có trợ động từ Does nên động từ enjoy giữ nguyên thể.
+C|Chọn câu đúng.||Cô ấy muốn đi đến sở thú hôm nay.|She would like to go to the zoo today.;She would likes to go to the zoo today.;She would like going to the zoo today.;She would like go to the zoo today.|Cấu trúc đúng là would like to V và would không thêm s với chủ ngữ số ít.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về cấu trúc like, enjoy hoặc would like.|My dad enjoys to read the news.;My dad enjoys reading the news.;My dad would like to read the news.;My dad doesn't mind reading the news.|Động từ enjoy chỉ đi với V-ing, không đi với to V.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|I'm hungry. I would like ___ a sandwich. (eat)|Tôi đói rồi. Tôi muốn ăn một cái bánh mì kẹp.|to eat|Cấu trúc would like luôn đi với to cộng động từ nguyên thể to eat.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|She enjoys ___ noodles at that shop. (eat)|Cô ấy thích ăn mì ở quán đó.|eating|Sau enjoy luôn dùng V-ing và eat có hai nguyên âm ea nên không gấp đôi t.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|Would you like ___ to the cinema tonight? (go)|Tối nay bạn có muốn đi xem phim không?|to go|Câu mời lịch sự Would you like luôn đi với to V là to go.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|My mom doesn't mind ___ early on Sunday. (wake)|Mẹ tôi không ngại thức dậy sớm vào Chủ nhật.|waking|Sau doesn't mind luôn dùng V-ing và wake bỏ e câm thành waking.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|He'd like ___ a birthday cake for Mom. (make)|Anh ấy muốn làm một chiếc bánh sinh nhật cho mẹ.|to make|Dạng viết tắt 'd like luôn đi với to cộng động từ nguyên thể to make.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|We enjoy ___ at Grandma's house in summer. (stay)|Chúng tôi thích ở nhà bà vào mùa hè.|staying|Sau enjoy luôn dùng V-ing và stay giữ nguyên y thành staying.
+F|Điền dạng V-ing của động từ trong ngoặc.|My cat loves ___ on the warm rug. (sleep)|Con mèo của tôi thích ngủ trên tấm thảm ấm.|sleeping|Sleep có hai nguyên âm ee trước p nên không gấp đôi p, chỉ thêm ing thành sleeping.
+F|Điền dạng V-ing của động từ trong ngoặc.|I like ___ books before bedtime. (read)|Tôi thích đọc sách trước giờ đi ngủ.|reading|Read có hai nguyên âm ea trước d nên không gấp đôi d, chỉ thêm ing thành reading.
+F|Điền dạng V-ing của động từ trong ngoặc.|She hates ___ new foods. (try)|Cô ấy ghét thử những món ăn mới.|trying|Động từ tận cùng bằng y không đổi thành i mà giữ nguyên y rồi thêm ing thành trying.
+F|Điền dạng V-ing của động từ trong ngoặc.|My uncle enjoys ___ his car to the mountains. (drive)|Chú tôi thích lái xe lên núi.|driving|Drive tận cùng bằng e câm nên bỏ e rồi thêm ing thành driving.
+F|Điền dạng V-ing của động từ trong ngoặc.|They love ___ in the rain. (run)|Họ thích chạy dưới mưa.|running|Run là động từ một âm tiết tận cùng phụ âm-nguyên âm-phụ âm nên gấp đôi n thành running.
+F|Điền dạng V-ing của động từ trong ngoặc.|She likes ___ rice and soup for her family. (cook)|Cô ấy thích nấu cơm và canh cho gia đình.|cooking|Cook có hai nguyên âm oo trước k nên không gấp đôi k, chỉ thêm ing thành cooking.
+F|Điền dạng V-ing của động từ trong ngoặc.|My brother doesn't mind ___ the floor. (clean)|Em trai tôi không ngại lau sàn nhà.|cleaning|Clean có hai nguyên âm ea trước n nên chỉ thêm ing thành cleaning.
+F|Điền dạng V-ing của động từ trong ngoặc.|Do you like ___ letters to your pen pal? (write)|Bạn có thích viết thư cho bạn qua thư không?|writing|Write tận cùng bằng e câm nên bỏ e rồi thêm ing thành writing.
+F|Điền dạng V-ing của động từ trong ngoặc.|He enjoys ___ to school with his sister. (walk)|Cậu ấy thích đi bộ đến trường cùng chị gái.|walking|Walk kết thúc bằng hai phụ âm lk nên chỉ thêm ing thành walking.
+F|Điền dạng V-ing của động từ trong ngoặc.|The kids love ___ colorful pencils in art class. (use)|Lũ trẻ thích dùng bút chì màu trong giờ mỹ thuật.|using|Use tận cùng bằng e câm nên bỏ e trước khi thêm ing thành using.
+F|Điền dạng V-ing của động từ trong ngoặc.|My dog hates ___ a bath. (take)|Con chó của tôi ghét đi tắm.|taking|Take tận cùng bằng e câm nên bỏ e rồi thêm ing thành taking.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|Nam would like ___ a doctor in the future. (be)|Nam muốn trở thành bác sĩ trong tương lai.|to be|Sau would like luôn dùng to cộng động từ nguyên thể là to be.
+F|Điền dạng đúng (V-ing hoặc to V) của động từ trong ngoặc.|Does your father enjoy ___ coffee in the morning? (drink)|Bố bạn có thích uống cà phê vào buổi sáng không?|drinking|Động từ enjoy luôn đi với dạng V-ing là drinking.
+F|Điền 1 từ còn thiếu.|My sister ___ like to visit Japan one day.|Chị tôi muốn đến thăm Nhật Bản một ngày nào đó.|would|Cấu trúc diễn tả mong muốn ước mơ là would like to V, và would không chia theo ngôi.

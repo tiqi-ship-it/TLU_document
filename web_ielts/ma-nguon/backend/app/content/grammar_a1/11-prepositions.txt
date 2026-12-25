@@ -1,0 +1,85 @@
+[easy]
+C||I get up ___ 6:30 every day.|Tôi thức dậy lúc 6 giờ 30 mỗi ngày.|at;on;in;under|Giờ giấc cụ thể như 6:30 luôn đi với giới từ at.
+C||We have English class ___ Monday.|Chúng tôi có tiết tiếng Anh vào thứ Hai.|on;in;at;next to|Các thứ trong tuần luôn đi với giới từ on.
+C||My birthday is ___ May.|Sinh nhật của tôi vào tháng Năm.|in;on;at;behind|Các tháng trong năm luôn đi với giới từ in.
+C||She drinks milk ___ the morning.|Cô ấy uống sữa vào buổi sáng.|in;on;at;under|Các buổi trong ngày như the morning dùng với giới từ in.
+C||The school opens ___ 2026.|Ngôi trường mở cửa vào năm 2026.|in;on;at;between|Các năm luôn đi với giới từ in.
+C||The stars shine ___ night.|Những ngôi sao tỏa sáng vào ban đêm.|at;in;on;under|Cụm từ cố định chỉ ban đêm luôn là at night.
+C||The cat is ___ the table.|Con mèo ở dưới cái bàn.|under;in;at;between|Giới từ under mang nghĩa ở phía dưới một vật.
+C||My books are ___ the bag.|Sách của tôi ở trong cặp.|in;on;at;behind|Giới từ in chỉ vị trí nằm bên trong một không gian kín như cái cặp.
+C||The cup is ___ the desk.|Cái tách ở trên mặt bàn học.|on;in;at;under|Giới từ on chỉ vị trí nằm trên một bề mặt như mặt bàn.
+C||My dad is ___ home now.|Bố tôi đang ở nhà bây giờ.|at;in;on;under|Cụm từ cố định chỉ trạng thái ở nhà là at home.
+C||The kids are ___ school today.|Lũ trẻ đang ở trường hôm nay.|at;on;under;between|Địa điểm học tập cụ thể dùng cụm cố định at school.
+C||The dog sits ___ the door.|Con chó ngồi phía sau cánh cửa.|behind;between;in;on|Giới từ behind mang nghĩa ở phía sau một vật.
+C||The library is ___ the bank.|Thư viện ở ngay bên cạnh ngân hàng.|next to;between;in;at|Cụm giới từ next to mang nghĩa ở ngay bên cạnh.
+C||The bus stops ___ the school.|Xe buýt dừng ở phía trước ngôi trường.|in front of;between;under;on|Cụm giới từ in front of mang nghĩa ở phía trước.
+C||Our teacher stands ___ Lan and Nam.|Giáo viên của chúng tôi đứng giữa Lan và Nam.|between;behind;under;in|Giới từ between dùng khi một người hoặc vật ở giữa hai đối tượng.
+C|Chọn câu đúng.||Bữa trưa bắt đầu lúc 12 giờ.|Lunch starts at 12:00.;Lunch starts in 12:00.;Lunch starts on 12:00.;Lunch starts under 12:00.|Giờ giấc cụ thể luôn đi với giới từ at nên at 12:00 là đúng.
+F|Điền in, on hoặc at.|The movie starts ___ 8:00.|Bộ phim bắt đầu lúc 8 giờ.|at|Trước giờ cụ thể như 8:00 ta luôn dùng giới từ at.
+F|Điền in, on hoặc at.|I visit my grandparents ___ Sunday.|Tôi thăm ông bà vào ngày Chủ nhật.|on|Trước tên các thứ trong tuần ta luôn dùng giới từ on.
+F|Điền in, on hoặc at.|We travel to Da Lat ___ July.|Chúng tôi đi du lịch Đà Lạt vào tháng Bảy.|in|Trước tên các tháng trong năm ta luôn dùng giới từ in.
+F|Điền giới từ chỉ vị trí thích hợp (under / in / on).|My shoes are ___ the bed.|Đôi giày của tôi ở dưới gầm giường.|under|Đôi giày nằm phía dưới gầm giường nên dùng giới từ under.
+
+[medium]
+C||Flowers bloom ___ spring.|Hoa nở vào mùa xuân.|in;on;at;behind|Các mùa trong năm như spring luôn đi với giới từ in.
+C||The new term begins ___ September 5th.|Học kỳ mới bắt đầu vào ngày 5 tháng 9.|on;in;at;under|Khi có ngày cụ thể trong tháng như September 5th ta luôn dùng on.
+C||We eat lunch together ___ noon.|Chúng tôi ăn trưa cùng nhau vào buổi trưa.|at;in;on;next to|Thời điểm chính trưa dùng cụm cố định at noon.
+C||My family watches TV ___ the evening.|Gia đình tôi xem tivi vào buổi tối.|in;on;at;behind|Cụm từ chỉ buổi tối luôn là in the evening.
+C||A big picture hangs ___ the wall.|Một bức tranh lớn treo trên tường.|on;in;at;under|Bức tường là bề mặt phẳng nên vật treo trên tường dùng giới từ on.
+C||Her cousin lives ___ Hanoi.|Anh họ của cô ấy sống ở Hà Nội.|in;on;at;between|Tên thành phố và quốc gia luôn đi với giới từ in.
+C||Mom makes breakfast ___ the kitchen every morning.|Mẹ làm bữa sáng trong bếp mỗi sáng.|in;on;at;under|Phòng bếp là không gian kín nên dùng giới từ in.
+C||The train arrives ___ midnight.|Chuyến tàu đến vào lúc nửa đêm.|at;in;on;behind|Thời điểm nửa đêm dùng cụm cố định at midnight.
+C||I wait for the bus ___ the bus stop.|Tôi đợi xe buýt ở trạm xe buýt.|at;in;under;between|Trạm xe buýt là một điểm dừng cụ thể nên dùng giới từ at.
+C||The bakery is ___ the café and the pharmacy.|Tiệm bánh nằm giữa quán cà phê và hiệu thuốc.|between;behind;next to;in front of|Có hai địa điểm được nối bằng and nên phải dùng giới từ between.
+C||My office is ___ the second floor.|Văn phòng của tôi ở tầng hai.|on;in;at;under|Số tầng trong tòa nhà luôn đi với giới từ on.
+C||Please put the milk ___ the fridge.|Làm ơn để sữa vào trong tủ lạnh.|in;on;at;behind|Tủ lạnh là không gian kín nên đặt đồ vào trong dùng giới từ in.
+C|Chọn câu đúng.||Bố tôi đang ở nơi làm việc.|My dad is at work.;My dad is in work.;My dad is on work.;My dad is under work.|Cụm từ cố định chỉ trạng thái đang ở nơi làm việc là at work.
+C|Chọn câu đúng.||Những đứa trẻ chơi trong công viên vào buổi chiều.|The children play in the park in the afternoon.;The children play at the park on the afternoon.;The children play on the park at the afternoon.;The children play in the park at the afternoon.|Không gian công viên dùng in the park và buổi chiều dùng in the afternoon.
+F|Điền in, on hoặc at.|It is very cold here ___ winter.|Ở đây rất lạnh vào mùa đông.|in|Trước tên các mùa trong năm ta luôn dùng giới từ in.
+F|Điền in, on hoặc at.|The concert is ___ June 12th.|Buổi hòa nhạc diễn ra vào ngày 12 tháng 6.|on|Trước ngày tháng cụ thể có ghi ngày ta dùng giới từ on.
+F|Điền in, on hoặc at.|I do my homework ___ the afternoon.|Tôi làm bài tập về nhà vào buổi chiều.|in|Trước the afternoon ta luôn dùng giới từ in.
+F|Điền in, on hoặc at.|My uncle works ___ a hospital in Hue.|Chú tôi làm việc trong một bệnh viện ở Huế.|in;at|Bệnh viện có thể dùng in (bên trong tòa nhà) hoặc at (tại địa điểm làm việc).
+F|Điền in, on hoặc at.|There is a clock ___ the wall.|Có một chiếc đồng hồ trên tường.|on|Bề mặt bức tường luôn dùng giới từ on.
+F|Điền in, on hoặc at.|A visitor waits ___ the door.|Một vị khách đợi ở cửa.|at|Cánh cửa là một điểm vị trí cụ thể nên dùng cụm at the door.
+F|Điền in, on hoặc at.|Vietnam is a beautiful country ___ Asia.|Việt Nam là một đất nước xinh đẹp ở châu Á.|in|Trước tên châu lục, quốc gia và thành phố ta luôn dùng in.
+F|Điền in, on hoặc at.|The baby sleeps well ___ night.|Em bé ngủ ngon vào ban đêm.|at|Ban đêm luôn đi với cụm cố định at night.
+F|Điền in, on hoặc at.|We have art lessons ___ Fridays.|Chúng tôi có các tiết mỹ thuật vào các ngày thứ Sáu.|on|Trước các thứ trong tuần dù ở số nhiều vẫn dùng giới từ on.
+F|Điền in, on hoặc at.|Our class finishes ___ 11:15.|Lớp học của chúng tôi kết thúc lúc 11 giờ 15.|at|Trước giờ giấc cụ thể luôn dùng giới từ at.
+F|Điền giới từ thích hợp (behind / under / between).|The mouse hides ___ the sofa.|Con chuột trốn phía sau ghế sô pha.|behind|Vị trí ẩn nấp phía sau ghế sô pha dùng giới từ behind.
+F|Điền giới từ thích hợp (under / between / in front of).|We sit ___ the big tree for shade.|Chúng tôi ngồi dưới cái cây lớn để tránh nắng.|under|Ngồi phía dưới tán cây để lấy bóng mát dùng giới từ under.
+F|Điền 2 từ chỉ vị trí.|The bank is ___ the post office.|Ngân hàng ở bên cạnh bưu điện.|next to|Nghĩa bên cạnh tương ứng với cụm hai từ next to.
+F|Điền 3 từ chỉ vị trí.|There is a small garden ___ my house.|Có một khu vườn nhỏ phía trước nhà tôi.|in front of|Nghĩa phía trước tương ứng với cụm ba từ in front of.
+F|Điền giới từ thích hợp (between / behind / next to).|Mai sits ___ Hoa and Minh in class.|Mai ngồi giữa Hoa và Minh trong lớp.|between|Ngồi giữa hai bạn Hoa và Minh nên dùng giới từ between.
+F|Điền in, on hoặc at.|My sister is still ___ bed.|Em gái tôi vẫn đang ở trên giường.|in|Cụm từ cố định chỉ việc đang nằm ngủ hay nghỉ trên giường là in bed.
+
+[hard]
+C||I play badminton ___ every Saturday.|Tôi chơi cầu lông vào mỗi thứ Bảy.|(không cần giới từ);on;in;at|Không dùng in, on hay at trước từ every nên vị trí này không điền giới từ.
+C||We have an English test ___ next Monday.|Chúng tôi có bài kiểm tra tiếng Anh vào thứ Hai tới.|(không cần giới từ);on;at;in|Không dùng giới từ chỉ thời gian trước từ next nên chỗ trống không cần giới từ.
+C||My family travels to Nha Trang ___ this summer.|Gia đình tôi đi du lịch Nha Trang vào mùa hè này.|(không cần giới từ);in;on;at|Trước từ this không dùng in, on hay at dù theo sau là tên mùa.
+C||The school party was ___ last Friday.|Bữa tiệc của trường diễn ra vào thứ Sáu tuần trước.|(không cần giới từ);on;at;in|Không dùng in, on hay at trước từ last khi nói về thời gian.
+C||We always have a meeting ___ Monday morning.|Chúng tôi luôn có cuộc họp vào sáng thứ Hai.|on;in;at;(không cần giới từ)|Khi kết hợp thứ và buổi như Monday morning ta dùng on theo thứ, không dùng in.
+C||My brother gets many gifts ___ his birthday.|Em trai tôi nhận được nhiều quà vào ngày sinh nhật.|on;in;at;under|Các ngày đặc biệt như birthday luôn đi với giới từ on.
+C||There are twenty people ___ the bus.|Có hai mươi người trên xe buýt.|on;in;at;under|Phương tiện công cộng lớn có thể đi lại bên trong như bus dùng giới từ on.
+C||My keys are ___ the car.|Chìa khóa của tôi ở trong xe ô tô.|in;on;at;between|Xe ô tô con là không gian nhỏ khép kín nên dùng giới từ in.
+C|Chọn câu đúng.||Tôi thăm cô của tôi vào mỗi tháng Bảy.|I visit my aunt every July.;I visit my aunt in every July.;I visit my aunt on every July.;I visit my aunt at every July.|Trước từ every không bao giờ dùng thêm in, on hay at.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về giới từ chỉ thời gian hoặc nơi chốn.|We go to the beach on this Sunday.;We go to the beach on Sunday.;The meeting is on Tuesday afternoon.;My dad drinks tea in the morning.|Trước this Sunday không được dùng giới từ on.
+F|Điền in, on hoặc at.|My piano class is ___ Wednesday evening.|Lớp học đàn piano của tôi vào tối thứ Tư.|on|Khi có tên thứ đứng trước buổi như Wednesday evening ta dùng on thay vì in.
+F|Điền in, on hoặc at.|We often watch films ___ Friday night.|Chúng tôi thường xem phim vào tối thứ Sáu.|on|Dù night thường đi với at nhưng khi có thứ đứng trước như Friday night ta phải dùng on.
+F|Điền in, on hoặc at.|Vietnamese students celebrate Teachers' Day ___ November 20th.|Học sinh Việt Nam kỷ niệm Ngày Nhà giáo vào ngày 20 tháng 11.|on|Dù tên tháng đứng trước nhưng cụm có ngày cụ thể nên vẫn phải dùng on.
+F|Điền in, on hoặc at.|I receive red envelopes ___ New Year's Day.|Tôi nhận lì xì vào ngày đầu năm mới.|on|Tên các ngày lễ cụ thể có chữ Day luôn đi với giới từ on.
+F|Điền in, on hoặc at.|The supermarket is very quiet ___ night.|Siêu thị rất yên tĩnh vào ban đêm.|at|Không có thứ hay tính từ đi kèm nên ban đêm luôn dùng cụm cố định at night.
+F|Điền in, on hoặc at.|He always goes to the gym ___ the weekend.|Anh ấy luôn đi tập thể dục vào cuối tuần.|at;on|Cuối tuần có thể dùng at the weekend theo Anh-Anh hoặc on the weekend theo Anh-Mỹ.
+F|Điền in, on hoặc at.|Our apartment is ___ the fifth floor.|Căn hộ của chúng tôi ở tầng năm.|on|Khi nói vị trí ở tầng mấy trong tòa nhà ta luôn dùng giới từ on, không dùng in.
+F|Điền in, on hoặc at.|Do not write ___ the wall.|Đừng viết lên tường.|on|Tường là bề mặt phẳng nên viết hay dán lên tường đều dùng giới từ on.
+F|Điền in, on hoặc at.|My mom is not ___ home right now.|Mẹ tôi không có ở nhà lúc này.|at|Cụm từ cố định chỉ ở nhà là at home, không dùng in home.
+F|Điền in, on hoặc at.|She meets her friend ___ the school gate.|Cô ấy gặp bạn tại cổng trường.|at|Cổng trường là một điểm hẹn cụ thể nên dùng giới từ at.
+F|Điền in, on hoặc at.|We sit ___ the taxi and go to the airport.|Chúng tôi ngồi trong xe taxi và đi ra sân bay.|in|Taxi là xe hơi nhỏ khép kín nên ngồi bên trong dùng giới từ in.
+F|Điền in, on hoặc at.|Many people read books ___ the train.|Nhiều người đọc sách trên tàu hỏa.|on|Tàu hỏa là phương tiện công cộng lớn nên dùng giới từ on.
+F|Điền in, on hoặc at.|The big sports event is ___ 2028.|Sự kiện thể thao lớn diễn ra vào năm 2028.|in|Trước các năm luôn dùng giới từ in.
+F|Điền in, on hoặc at.|Students have a short break ___ lunchtime.|Học sinh có giờ nghỉ ngắn vào giờ ăn trưa.|at|Các mốc giờ bữa ăn như lunchtime đi với giới từ at.
+F|Điền in, on hoặc at.|Our family eats mooncakes ___ autumn.|Gia đình tôi ăn bánh trung thu vào mùa thu.|in|Tên các mùa trong năm như autumn luôn đi với giới từ in.
+F|Điền 1 từ còn thiếu.|The café is next ___ the bookstore.|Quán cà phê ở bên cạnh hiệu sách.|to|Cụm giới từ chỉ bên cạnh đầy đủ là next to, không được thiếu to.
+F|Điền 1 từ còn thiếu.|A tall tree stands in front ___ the gate.|Một cái cây cao đứng trước cổng.|of|Cụm giới từ chỉ phía trước đầy đủ là in front of, không được thiếu of.
+F|Điền giới từ đúng (between / behind).|The ball rolls ___ the chair and the desk.|Quả bóng lăn vào giữa chiếc ghế và bàn học.|between|Vị trí nằm ở khoảng giữa hai vật dùng giới từ between.
+F|Điền giới từ đúng (behind / in front of).|The sun goes down ___ the mountains.|Mặt trời lặn phía sau những ngọn núi.|behind|Nghĩa phía sau tương ứng với giới từ behind và không thêm of.
+F|Điền in, on hoặc at.|The teacher writes new words ___ the board.|Giáo viên viết từ mới lên bảng.|on|Mặt bảng là bề mặt phẳng nên viết lên bảng luôn dùng giới từ on.

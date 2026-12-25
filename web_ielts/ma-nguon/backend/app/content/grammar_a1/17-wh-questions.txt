@@ -1,0 +1,85 @@
+[easy]
+C||___ is your name?|Tên của bạn là gì?|What;Where;When;Who|Dùng What để hỏi thông tin về tên gọi hoặc sự vật.
+C||___ do you live?|Bạn sống ở đâu?|Where;When;Who;Why|Dùng Where để hỏi về địa điểm hoặc nơi chốn.
+C||___ is that tall man?|Người đàn ông cao kia là ai?|Who;What;When;How many|Dùng Who để hỏi về người.
+C||___ is your birthday?|Sinh nhật của bạn là khi nào?|When;Where;Who;What|Dùng When để hỏi về thời gian.
+C||___ are you sad today?|Hôm nay sao bạn lại buồn?|Why;Who;Where;When|Dùng Why để hỏi lý do hoặc nguyên nhân.
+C||___ are you today?|Hôm nay bạn khỏe không?|How;Who;Which;When|Dùng How để hỏi thăm sức khỏe hoặc tình trạng.
+C||___ is your little sister?|Em gái của bạn bao nhiêu tuổi?|How old;How many;How long;How far|Dùng How old để hỏi tuổi tác.
+C||___ time is it now?|Bây giờ là mấy giờ rồi?|What;Where;Who;When|Dùng cụm What time để hỏi giờ giấc.
+C||___ are my new shoes?|Đôi giày mới của tôi ở đâu?|Where;Who;Why;When|Dùng Where để hỏi vị trí của đồ vật.
+C||___ brothers do you have?|Bạn có bao nhiêu anh em trai?|How many;How much;How old;How far|Brothers là danh từ đếm được số nhiều nên dùng How many để hỏi số lượng.
+C||___ is this blue shirt?|Chiếc áo sơ mi xanh này giá bao nhiêu?|How much;How many;How old;How often|Dùng How much để hỏi giá tiền.
+C||___ drink do you want, tea or coffee?|Bạn muốn đồ uống nào, trà hay cà phê?|Which;Who;Where;When|Khi có sẵn lựa chọn hạn chế giữa trà và cà phê thì dùng Which.
+C||Where ___ the bus stop?|Trạm xe buýt ở đâu?|is;are;do;does|Câu hỏi với động từ to be có chủ ngữ số ít the bus stop nên dùng is.
+C||What ___ you eat for breakfast?|Bạn ăn gì vào bữa sáng?|do;does;is;are|Câu hỏi với động từ thường eat và chủ ngữ you nên dùng trợ động từ do.
+C|Chọn câu đúng.||Bạn đến từ đâu?|Where are you from?;Where you are from?;Where from are you?;Where do you from?|Câu hỏi Wh- với động từ to be phải đảo are lên trước chủ ngữ you.
+C|Chọn câu đúng.||Cô ấy làm nghề gì?|What does she do?;What she does?;What is she do?;What do she does?|Câu hỏi Wh- với động từ thường ở ngôi ba số ít she dùng cấu trúc What + does + S + V nguyên thể.
+F|Điền từ để hỏi thích hợp (What / Where / Who).|___ is your best friend?|Ai là bạn thân nhất của bạn?|Who|Dùng Who để hỏi về người.
+F|Điền từ để hỏi thích hợp (Where / When / Why).|___ does the school bus arrive?|Xe buýt trường đến khi nào?|When|Dùng When để hỏi thời điểm xảy ra sự việc.
+F|Điền do hoặc does.|Where ___ Lan study English?|Lan học tiếng Anh ở đâu?|does|Chủ ngữ Lan là ngôi ba số ít và có động từ thường study nên dùng does.
+F|Điền is hoặc are.|How old ___ your grandparents?|Ông bà của bạn bao nhiêu tuổi?|are|Chủ ngữ your grandparents là số nhiều nên dùng động từ to be là are.
+
+[medium]
+C||___ do you play football? – Twice a week.|Bạn chơi bóng đá bao lâu một lần? – Hai lần một tuần.|How often;How long;How far;How old|Câu trả lời chỉ tần suất hai lần một tuần nên dùng How often.
+C||___ is the English class? – One hour.|Lớp học tiếng Anh kéo dài bao lâu? – Một tiếng.|How long;How far;How often;How many|Câu trả lời chỉ khoảng thời gian một tiếng nên dùng How long.
+C||___ is it from your house to school? – Two kilometers.|Từ nhà bạn đến trường bao xa? – Hai ki lô mét.|How far;How long;How often;How much|Câu trả lời chỉ khoảng cách hai ki lô mét nên dùng How far.
+C||___ bus goes to the airport, number 7 or number 9?|Xe buýt nào đi ra sân bay, số 7 hay số 9?|Which;What;Where;Who|Có hai lựa chọn cụ thể là số 7 và số 9 nên dùng Which.
+C||___ is your phone number?|Số điện thoại của bạn là gì?|What;Which;Who;How|Câu hỏi mở không có danh sách lựa chọn sẵn nên dùng What.
+C||___ teaches math in your class?|Ai dạy môn toán ở lớp bạn?|Who;What;Where;When|Dùng Who làm chủ ngữ để hỏi người thực hiện hành động dạy học.
+C||Who ___ the classroom every afternoon?|Ai dọn dẹp lớp học mỗi buổi chiều?|cleans;clean;does clean;is clean|Khi Who làm chủ ngữ, không dùng trợ động từ do/does và chia động từ ở ngôi ba số ít cleans.
+C||What ___ your father do on Sundays?|Bố bạn làm gì vào các ngày Chủ nhật?|does;do;is;are|Chủ ngữ your father là ngôi ba số ít và có động từ thường do nên dùng trợ động từ does.
+C||Where ___ your cousins live?|Các anh chị em họ của bạn sống ở đâu?|do;does;is;are|Chủ ngữ your cousins là số nhiều và có động từ thường live nên dùng trợ động từ do.
+C||Why ___ the baby cry at night?|Tại sao em bé khóc vào ban đêm?|does;do;is;are|Chủ ngữ the baby là ngôi ba số ít và có động từ thường cry nên dùng trợ động từ does.
+C||___ milk do we need for the cake?|Chúng ta cần bao nhiêu sữa cho chiếc bánh?|How much;How many;How long;How far|Milk là danh từ không đếm được nên dùng How much để hỏi lượng.
+C||___ chairs are there in the room?|Có bao nhiêu cái ghế trong phòng?|How many;How much;How often;How long|Chairs là danh từ đếm được số nhiều nên dùng How many.
+C|Chọn câu đúng.||Bạn đi học bằng phương tiện gì?|How do you go to school?;How you go to school?;How are you go to school?;How does you go to school?|Câu hỏi Wh- với động từ thường go và chủ ngữ you có trật tự How + do + you + go.
+C|Chọn câu đúng.||Cậu bé nào là em trai bạn, cậu mặc áo đỏ hay áo xanh?|Which boy is your brother, the one in red or in blue?;What boy is your brother, the one in red or in blue?;Where boy is your brother, the one in red or in blue?;Who boy is your brother, the one in red or in blue?|Khi chọn giữa hai đối tượng đã nêu rõ, dùng Which đứng trước danh từ boy.
+F|Điền cụm từ hỏi với How (2 từ).|___ do you brush your teeth? – Every morning and night.|Bạn đánh răng thường xuyên thế nào? – Mỗi sáng và tối.|How often|Câu trả lời chỉ tần suất nên dùng cụm How often.
+F|Điền cụm từ hỏi với How (2 từ).|___ is it from Hanoi to Hai Phong? – About 100 kilometers.|Từ Hà Nội đến Hải Phòng bao xa? – Khoảng 100 ki lô mét.|How far|Câu trả lời nêu khoảng cách địa lý nên dùng How far.
+F|Điền cụm từ hỏi với How (2 từ).|___ does the movie last? – About two hours.|Bộ phim kéo dài bao lâu? – Khoảng hai tiếng.|How long|Câu trả lời chỉ độ dài thời gian nên dùng How long.
+F|Điền cụm từ hỏi với How (2 từ).|___ students are in your English class?|Có bao nhiêu học sinh trong lớp tiếng Anh của bạn?|How many|Students là danh từ đếm được số nhiều nên dùng How many.
+F|Điền cụm từ hỏi với How (2 từ).|___ does this red bag cost?|Chiếc túi màu đỏ này giá bao nhiêu?|How much|Hỏi giá tiền luôn dùng cụm How much.
+F|Điền cụm từ hỏi với How (2 từ).|___ is your new puppy? – Three months old.|Chú cún con mới của bạn bao nhiêu tuổi? – Ba tháng tuổi.|How old|Câu trả lời chỉ tuổi nên dùng How old.
+F|Điền What hoặc Which.|___ fruit do you like best, apples or bananas?|Bạn thích loại quả nào nhất, táo hay chuối?|Which|Có hai lựa chọn giới hạn là táo và chuối nên dùng Which.
+F|Điền What hoặc Which.|___ do you usually have for dinner?|Bạn thường ăn gì vào bữa tối?|What|Câu hỏi mở không giới hạn phương án nên dùng What.
+F|Điền dạng đúng của động từ trong ngoặc.|Who ___ in that yellow house? (live)|Ai sống trong ngôi nhà màu vàng kia?|lives|Who làm chủ ngữ nên không dùng does và chia động từ ở ngôi ba số ít là lives.
+F|Điền dạng đúng của động từ trong ngoặc.|What does Minh ___ on TV every evening? (watch)|Minh xem gì trên tivi mỗi tối?|watch|Sau trợ động từ does, động từ chính phải giữ ở dạng nguyên thể watch.
+F|Điền do, does, is hoặc are.|Why ___ your sister always late for class?|Tại sao chị gái bạn luôn đi học muộn?|is|Câu có tính từ late và chủ ngữ số ít your sister nên dùng động từ to be is.
+F|Điền do, does, is hoặc are.|When ___ the supermarket close on Sunday?|Siêu thị đóng cửa khi nào vào Chủ nhật?|does|Chủ ngữ the supermarket là số ít và có động từ thường close nên dùng trợ động từ does.
+F|Điền do, does, is hoặc are.|Where ___ they play badminton after school?|Họ chơi cầu lông ở đâu sau giờ học?|do|Chủ ngữ they là số nhiều và có động từ thường play nên dùng trợ động từ do.
+F|Điền từ để hỏi thích hợp (1 từ).|___ are you wearing a thick coat? – Because it is very cold.|Tại sao bạn mặc áo khoác dày thế? – Vì trời rất lạnh.|Why|Câu trả lời bắt đầu bằng Because nên dùng Why để hỏi nguyên nhân.
+F|Điền từ để hỏi thích hợp (1 từ).|___ do you go to the library? – On Tuesday and Friday.|Bạn đi thư viện khi nào? – Vào thứ Ba và thứ Sáu.|When|Câu trả lời chỉ thời gian nên dùng từ để hỏi When.
+F|Điền dạng đúng của động từ trong ngoặc.|Who ___ the delicious soup in your family? (cook)|Ai nấu món súp ngon trong gia đình bạn?|cooks|Who là chủ ngữ nên không mượn trợ động từ và chia động từ số ít cooks.
+
+[hard]
+C||___ in that small apartment next door?|Ai sống trong căn hộ nhỏ bên cạnh?|Who lives;Who does live;Who do live;Who is live|Khi Who làm chủ ngữ, ta chia thẳng động từ số ít lives mà không dùng do hay does.
+C||___ sit with in class?|Bạn ngồi cùng ai trong lớp?|Who do you;Who you;Who are you;Who does you|Who ở đây là tân ngữ của giới từ with nên vẫn phải mượn trợ động từ do trước chủ ngữ you.
+C||___ you smile every day?|Điều gì khiến bạn mỉm cười mỗi ngày?|What makes;What does make;What is make;What make|What đóng vai trò chủ ngữ trong câu hỏi nên không dùng does và chia động từ số ít makes.
+C||Who ___ Mai visit every weekend?|Mai đi thăm ai mỗi cuối tuần?|does;is;do;are|Who ở đây là tân ngữ của động từ visit, còn chủ ngữ là Mai nên phải dùng trợ động từ does.
+C||Where ___ your uncle work?|Chú của bạn làm việc ở đâu?|does;is;do;are|Câu có động từ thường work và chủ ngữ số ít your uncle nên dùng does, không dùng is.
+C||___ does the train leave for Hue? – Every two hours.|Tàu đi Huế khởi hành bao lâu một lần? – Hai tiếng một chuyến.|How often;How long;How far;How many|Cụm Every two hours chỉ tần suất lặp lại nên dùng How often thay vì How long.
+C||___ does it take to walk to the park? – Ten minutes.|Đi bộ ra công viên mất bao lâu? – Mười phút.|How long;How far;How often;How much|Câu hỏi về thời gian di chuyển với động từ take dùng cụm How long.
+C||___ pen is yours, the blue one or the green one?|Cây bút nào là của bạn, cây xanh dương hay cây xanh lá?|Which;What;Who;How|Người hỏi đưa ra hai cây bút cụ thể để chọn nên dùng Which.
+C|Chọn câu đúng.||Ai giúp bạn làm bài tập về nhà?|Who helps you with your homework?;Who does help you with your homework?;Who help you with your homework?;Who is help you with your homework?|Who làm chủ ngữ nên không dùng trợ động từ does và chia động từ số ít helps.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về cấu trúc câu hỏi Wh-.|Where she goes every Sunday?;Where does she go every Sunday?;Who goes to the park on Sunday?;When is she at home?|Câu hỏi Wh- với động từ thường khi có chủ ngữ she bắt buộc phải mượn trợ động từ does thành Where does she go.
+F|Điền dạng đúng của động từ trong ngoặc.|Who ___ you to school every morning? (drive)|Ai chở bạn đi học mỗi sáng?|drives|Who làm chủ ngữ nên không dùng does và động từ chia ở ngôi ba số ít là drives.
+F|Điền dạng đúng của động từ trong ngoặc.|Who do you ___ on the phone every night? (call)|Bạn gọi điện cho ai mỗi tối?|call|Who làm tân ngữ và câu đã có trợ động từ do nên động từ call giữ nguyên thể.
+F|Điền trợ động từ thích hợp (do / does / is / are).|Who ___ your mother talking to right now?|Mẹ bạn đang nói chuyện với ai lúc này vậy?|is|Câu ở thì hiện tại tiếp diễn với V-ing talking và chủ ngữ số ít your mother nên dùng is.
+F|Điền dạng đúng của động từ trong ngoặc.|What ___ at the end of the story? (happen)|Điều gì xảy ra ở cuối câu chuyện?|happens|What làm chủ ngữ nên không dùng trợ động từ và chia động từ số ít happens.
+F|Điền trợ động từ thích hợp (do / does / is / are).|What ___ your brother do in his free time?|Anh trai bạn làm gì vào thời gian rảnh?|does|Câu có động từ thường do và chủ ngữ số ít your brother nên phải dùng trợ động từ does.
+F|Điền trợ động từ thích hợp (do / does / is / are).|How ___ you spell your last name?|Bạn đánh vần họ của mình thế nào?|do|Câu có động từ thường spell và chủ ngữ you nên dùng trợ động từ do.
+F|Điền dạng đúng của động từ trong ngoặc.|Where does the train ___? (stop)|Chuyến tàu dừng ở đâu?|stop|Đã có trợ động từ does nên động từ chính stop giữ nguyên thể, không thêm s.
+F|Điền cụm từ hỏi với How (2 từ).|___ is the beach from the hotel? – Only 500 meters.|Bãi biển cách khách sạn bao xa? – Chỉ 500 mét.|How far|Câu trả lời chỉ khoảng cách 500 mét nên dùng How far.
+F|Điền cụm từ hỏi với How (2 từ).|___ do you stay at your grandma's house in summer? – For two weeks.|Bạn ở nhà bà ngoại bao lâu vào mùa hè? – Trong hai tuần.|How long|Câu trả lời chỉ khoảng thời gian hai tuần nên dùng How long.
+F|Điền cụm từ hỏi với How (2 từ).|___ does Nam visit his grandparents? – Once a month.|Nam thăm ông bà bao lâu một lần? – Một tháng một lần.|How often|Câu trả lời chỉ tần suất một tháng một lần nên dùng How often.
+F|Điền cụm từ hỏi với How (2 từ).|___ water is in that big bottle?|Có bao nhiêu nước trong cái chai lớn kia?|How much|Water là danh từ không đếm được nên dùng How much.
+F|Điền cụm từ hỏi với How (2 từ).|___ people live in your house?|Có bao nhiêu người sống trong nhà bạn?|How many|People là danh từ đếm được số nhiều nên dùng How many.
+F|Điền What hoặc Which.|___ hand do you write with, your left or your right?|Bạn viết bằng tay nào, tay trái hay tay phải?|Which|Chỉ có hai lựa chọn giới hạn là tay trái và tay phải nên dùng Which.
+F|Điền What hoặc Which.|___ do you do after school?|Bạn làm gì sau giờ học?|What|Câu hỏi mở, không cho sẵn các lựa chọn nên dùng What.
+F|Điền từ để hỏi thích hợp (1 từ).|___ do you go to bed early? – Because I wake up at six.|Tại sao bạn đi ngủ sớm? – Vì tôi thức dậy lúc sáu giờ.|Why|Câu trả lời giải thích lý do bằng Because nên dùng Why.
+F|Điền dạng đúng của động từ trong ngoặc.|Who ___ the school gate at seven o'clock? (open)|Ai mở cổng trường lúc bảy giờ?|opens|Who làm chủ ngữ nên không dùng does và chia động từ số ít là opens.
+F|Điền trợ động từ thích hợp (do / does / is / are).|Where ___ the keys to the front door?|Chìa khóa cửa trước ở đâu?|are|Không có động từ thường và chủ ngữ the keys ở số nhiều nên dùng động từ to be are.
+F|Điền dạng đúng của động từ trong ngoặc.|Who does your sister ___ with in Hanoi? (live)|Chị gái bạn sống cùng ai ở Hà Nội?|live|Câu đã có trợ động từ does nên động từ chính live giữ ở dạng nguyên thể.
+F|Điền trợ động từ thích hợp (do / does / is / are).|Why ___ the children so excited today?|Tại sao bọn trẻ hôm nay phấn khích thế?|are|Câu dùng tính từ excited với chủ ngữ số nhiều the children nên dùng động từ to be are.
+F|Điền trợ động từ thích hợp (do / does / is / are).|What ___ this English word mean?|Từ tiếng Anh này có nghĩa là gì?|does|Mean là động từ thường với chủ ngữ số ít this English word nên dùng trợ động từ does, không dùng is.

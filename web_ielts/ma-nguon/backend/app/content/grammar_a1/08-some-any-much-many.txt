@@ -1,0 +1,85 @@
+[easy]
+C||I have ___ apples in my bag.|Tôi có một vài quả táo trong túi.|some;any;a;an|Câu khẳng định đi với danh từ đếm được số nhiều apples nên dùng some.
+C||She drinks ___ milk before bed.|Cô ấy uống một ít sữa trước khi ngủ.|some;any;many;a|Câu khẳng định đi với danh từ không đếm được milk nên dùng some.
+C||There is ___ water in the bottle.|Có một ít nước trong chai.|some;any;many;a|Water là danh từ không đếm được trong câu khẳng định nên dùng some.
+C||We buy ___ bananas at the market.|Chúng tôi mua một vài quả chuối ở chợ.|some;any;much;an|Câu khẳng định đi với danh từ số nhiều bananas nên dùng some.
+C||I do not have ___ pens today.|Hôm nay tôi không có cây bút nào.|any;some;a;an|Câu phủ định đi với danh từ đếm được số nhiều pens nên dùng any.
+C||There is not ___ sugar in the jar.|Không có chút đường nào trong lọ.|any;some;many;a|Câu phủ định đi với danh từ không đếm được sugar nên dùng any.
+C||Do you have ___ brothers or sisters?|Bạn có anh chị em nào không?|any;some;much;a|Câu hỏi thông thường đi với danh từ số nhiều nên dùng any.
+C||Is there ___ tea in the teapot?|Có chút trà nào trong ấm không?|any;some;many;an|Câu hỏi thông thường đi với danh từ không đếm được tea nên dùng any.
+C||There are not ___ chairs in the room.|Không có nhiều ghế trong phòng.|many;much;a;an|Chairs là danh từ đếm được số nhiều trong câu phủ định nên dùng many.
+C||He does not drink ___ coffee.|Anh ấy không uống nhiều cà phê.|much;many;a;an|Coffee là danh từ không đếm được trong câu phủ định nên dùng much.
+C||How ___ books are on the shelf?|Có bao nhiêu quyển sách trên kệ?|many;much;some;any|Books là danh từ đếm được số nhiều nên dùng How many để hỏi số lượng.
+C||How ___ rice do we need for lunch?|Chúng ta cần bao nhiêu gạo cho bữa trưa?|much;many;some;any|Rice là danh từ không đếm được nên dùng How much để hỏi lượng.
+C||They have ___ friends at school.|Họ có rất nhiều bạn ở trường.|a lot of;much;a little;a|Friends là danh từ đếm được số nhiều trong câu khẳng định nên dùng a lot of.
+C||There is ___ rain in July.|Có rất nhiều mưa vào tháng Bảy.|a lot of;many;a few;an|Rain là danh từ không đếm được nên dùng a lot of, không dùng many hay a few.
+C|Chọn câu đúng.||Cô ấy có một vài quyển vở mới.|She has some new notebooks.;She has any new notebooks.;She has much new notebooks.;She has a new notebooks.|Câu khẳng định đi với danh từ số nhiều notebooks phải dùng some.
+C|Chọn câu đúng.||Không có chút bánh mì nào trên bàn.|There is not any bread on the table.;There is not some bread on the table.;There are not any bread on the table.;There is not many bread on the table.|Bread là danh từ không đếm được nên dùng động từ số ít is not và any trong câu phủ định.
+F|Điền some hoặc any.|There are ___ flowers in the garden.|Có một vài bông hoa trong vườn.|some|Câu khẳng định với danh từ số nhiều flowers nên điền some.
+F|Điền some hoặc any.|We do not need ___ salt for this dish.|Chúng tôi không cần chút muối nào cho món này.|any|Câu phủ định với danh từ không đếm được salt nên điền any.
+F|Điền much hoặc many.|How ___ oranges are in the basket?|Có bao nhiêu quả cam trong giỏ?|many|Oranges là danh từ đếm được số nhiều nên dùng many sau How.
+F|Điền much hoặc many.|She does not eat ___ meat.|Cô ấy không ăn nhiều thịt.|much|Meat là danh từ không đếm được trong câu phủ định nên dùng much.
+
+[medium]
+C||Would you like ___ orange juice?|Bạn có muốn uống một chút nước cam không?|some;an;many;a|Lời mời lịch sự bắt đầu bằng Would you like dùng some.
+C||Can I have ___ water, please?|Làm ơn cho tôi xin một ít nước được không?|some;any;many;an|Lời yêu cầu lịch sự bắt đầu bằng Can I have dùng some thay vì any.
+C||Would you like ___ cookies with your tea?|Bạn có muốn ăn vài chiếc bánh quy với trà không?|some;a little;much;a|Câu mời lịch sự Would you like dùng some dù có dấu chấm hỏi, và cookies đếm được nên không dùng a little hay much.
+C||Can I have ___ more soup, Mom?|Mẹ ơi con xin thêm một ít súp được không?|some;any;many;a|Câu đề nghị lịch sự Can I have dùng some với danh từ không đếm được soup.
+C||I only have ___ eggs in the fridge.|Tôi chỉ có một vài quả trứng trong tủ lạnh.|a few;a little;much;any|Eggs là danh từ đếm được số nhiều và câu mang nghĩa một vài nên dùng a few.
+C||Please put ___ honey in my lemon tea.|Làm ơn cho một ít mật ong vào trà chanh của tôi.|a little;a few;many;any|Honey là danh từ không đếm được và câu mang nghĩa một ít nên dùng a little.
+C||There are ___ students in the library today.|Hôm nay có một vài học sinh trong thư viện.|a few;a little;much;an|Students là danh từ đếm được số nhiều nên dùng a few.
+C||We have ___ butter left for the cake.|Chúng ta còn một ít bơ để làm bánh.|a little;a few;many;a|Butter là danh từ không đếm được nên dùng a little.
+C||Are there ___ supermarkets near your house?|Có siêu thị nào gần nhà bạn không?|any;some;much;a|Câu hỏi thông thường về sự tồn tại với danh từ số nhiều supermarkets dùng any.
+C||Does Mai have ___ pets at home?|Mai có nuôi thú cưng nào ở nhà không?|any;some;much;an|Câu hỏi thông thường dạng Does ... have đi với danh từ số nhiều pets nên dùng any.
+C||My uncle has ___ old cars in his garage.|Chú tôi có rất nhiều xe hơi cũ trong ga ra.|a lot of;much;a little;an|Old cars là danh từ đếm được số nhiều nên dùng a lot of, không dùng much hay a little.
+C||The kids drink ___ cold water after football.|Bọn trẻ uống rất nhiều nước lạnh sau khi đá bóng.|a lot of;many;a few;a|Cold water là danh từ không đếm được nên dùng a lot of, không dùng many hay a few.
+C|Chọn câu đúng.||Bạn có muốn ăn một ít bánh ngọt không?|Would you like some cake?;Would you like a some cake?;Would you like many cake?;Would you like a few cake?|Lời mời lịch sự Would you like dùng some với danh từ không đếm được cake.
+C|Chọn câu đúng.||Anh ấy không có nhiều bạn cùng lớp ở thành phố này.|He does not have many classmates in this city.;He does not have much classmates in this city.;He does not have a little classmates in this city.;He does not have some classmates in this city.|Classmates là danh từ đếm được số nhiều nên dùng many trong câu phủ định.
+F|Điền some hoặc any. Đây là lời mời, bạn mong người nghe đồng ý.|Would you like ___ hot coffee?|Bạn có muốn uống một chút cà phê nóng không?|some|Đây là lời mời lịch sự với Would you like nên dùng some.
+F|Điền some hoặc any.|Can I have ___ bread and jam?|Tôi có thể xin một ít bánh mì và mứt không?|some|Đây là lời đề nghị lịch sự với Can I have nên dùng some.
+F|Điền some hoặc any.|Do they sell ___ fresh vegetables here?|Họ có bán rau tươi nào ở đây không?|any|Đây là câu hỏi thông thường để tìm hiểu thông tin nên dùng any.
+F|Điền some hoặc any.|There are not ___ buses after ten o'clock.|Không có chuyến xe buýt nào sau mười giờ.|any|Câu phủ định với danh từ số nhiều buses nên dùng any.
+F|Điền a few hoặc a little.|There are ___ birds on the roof.|Có một vài con chim trên mái nhà.|a few|Birds là danh từ đếm được số nhiều nên dùng a few.
+F|Điền a few hoặc a little.|She adds ___ milk to her cereal.|Cô ấy cho một ít sữa vào ngũ cốc của mình.|a little|Milk là danh từ không đếm được nên dùng a little.
+F|Điền a few hoặc a little.|We know ___ good restaurants in this town.|Chúng tôi biết một vài nhà hàng ngon ở thị trấn này.|a few|Restaurants là danh từ đếm được số nhiều nên dùng a few.
+F|Điền a few hoặc a little.|He puts ___ pepper on his noodles.|Anh ấy rắc một ít tiêu lên bát mì của mình.|a little|Pepper là danh từ không đếm được nên dùng a little.
+F|Điền much hoặc many.|Do you visit ___ museums in Hanoi?|Bạn có tham quan nhiều bảo tàng ở Hà Nội không?|many|Museums là danh từ đếm được số nhiều nên dùng many.
+F|Điền much hoặc many.|There is not ___ snow on the mountain.|Không có nhiều tuyết trên núi.|much|Snow là danh từ không đếm được trong câu phủ định nên dùng much.
+F|Điền much hoặc many.|Are there ___ parks in your neighborhood?|Có nhiều công viên trong khu phố của bạn không?|many|Parks là danh từ đếm được số nhiều nên dùng many.
+F|Điền much hoặc many.|We do not have ___ juice in the kitchen.|Chúng tôi không có nhiều nước ép trong bếp.|much|Juice là danh từ không đếm được trong câu phủ định nên dùng much.
+F|Điền giới từ thích hợp (1 từ).|The school has a lot ___ big trees.|Ngôi trường có rất nhiều cây lớn.|of|Trước danh từ phải dùng cụm đầy đủ a lot of.
+F|Điền is hoặc are.|There ___ some cheese on the plate.|Có một ít phô mai trên đĩa.|is|Cheese là danh từ không đếm được nên động từ chia ở số ít là is.
+F|Điền is hoặc are.|There ___ not any tomatoes in the soup.|Không có quả cà chua nào trong món súp.|are|Tomatoes là danh từ đếm được số nhiều nên động từ chia là are.
+F|Điền some hoặc any.|I want to buy ___ postcards for my friends.|Tôi muốn mua một vài tấm bưu thiếp cho bạn bè.|some|Câu khẳng định với danh từ đếm được số nhiều postcards nên dùng some.
+
+[hard]
+C||I only have ___ money in my wallet.|Tôi chỉ có một ít tiền trong ví.|a little;a few;many;any|Money là danh từ không đếm được nên phải dùng a little, không dùng a few.
+C||We have ___ time before the train leaves.|Chúng ta có một ít thời gian trước khi tàu chạy.|a little;a few;many;any|Time mang nghĩa thời gian là danh từ không đếm được nên dùng a little.
+C||The teacher gives us ___ homework on Friday.|Giáo viên giao cho chúng tôi một ít bài tập về nhà vào thứ Sáu.|a little;a few;many;an|Homework là danh từ không đếm được nên phải dùng a little, không dùng a few.
+C||My sister gives me ___ helpful advice.|Chị gái cho tôi một chút lời khuyên hữu ích.|some;many;a few;an|Advice là danh từ không đếm được trong câu khẳng định nên dùng some, không dùng a few hay an.
+C||There is not ___ information on this brochure.|Không có nhiều thông tin trên tờ rơi này.|much;many;a few;some|Information là danh từ không đếm được trong câu phủ định nên dùng much.
+C||The small flat does not have ___ furniture.|Căn hộ nhỏ không có nhiều đồ nội thất.|much;many;a few;some|Furniture là danh từ không đếm được trong câu phủ định nên dùng much.
+C||Excuse me, can I have ___ paper to write my name?|Xin lỗi, tôi có thể xin một ít giấy để viết tên không?|some;any;many;a few|Câu yêu cầu lịch sự Can I have luôn dùng some với danh từ không đếm được paper.
+C|Chọn câu đúng.||Cậu bé ăn rất nhiều trái cây mỗi ngày.|The boy eats a lot of fruit every day.;The boy eats a lot fruit every day.;The boy eats many fruit every day.;The boy eats a few fruit every day.|Trước danh từ fruit phải dùng đầy đủ a lot of và fruit không đếm được nên không dùng many hay a few.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về lượng từ.|I have a few homework tonight.;I have a little homework tonight.;I do not have much homework tonight.;Do you have any homework tonight?|Homework là danh từ không đếm được nên không được đi với a few.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về some và any.|Do you have some brothers?;Would you like some tea?;Can I have some water?;There are some apples here.|Câu hỏi thông thường Do you have phải dùng any, chỉ lời mời và yêu cầu lịch sự mới dùng some.
+F|Điền a few hoặc a little.|There is ___ advice in this guidebook.|Có một chút lời khuyên trong cuốn sách hướng dẫn này.|a little|Advice là danh từ không đếm được nên phải điền a little.
+F|Điền a few hoặc a little.|She has ___ coins in her coat pocket.|Cô ấy có một vài đồng xu trong túi áo khoác.|a few|Coins là danh từ đếm được số nhiều nên điền a few.
+F|Điền a few hoặc a little.|We only need ___ minutes to finish the game.|Chúng tôi chỉ cần vài phút để kết thúc trò chơi.|a few|Minutes là danh từ đếm được số nhiều nên điền a few.
+F|Điền a few hoặc a little.|Dad has ___ free time on Sunday morning.|Bố có một ít thời gian rảnh vào sáng Chủ nhật.|a little|Time là danh từ không đếm được nên điền a little.
+F|Điền a few hoặc a little.|There is ___ luggage in the back of the car.|Có một ít hành lý ở phía sau xe hơi.|a little|Luggage là danh từ không đếm được nên điền a little.
+F|Điền a few hoặc a little.|He brings ___ bags for the weekend trip.|Anh ấy mang theo một vài chiếc túi cho chuyến đi cuối tuần.|a few|Bags là danh từ đếm được số nhiều nên điền a few.
+F|Điền a few hoặc a little.|I have ___ math exercises to do tonight.|Tối nay tôi có vài bài tập toán cần làm.|a few|Exercises là danh từ đếm được số nhiều nên điền a few.
+F|Điền a few hoặc a little.|There is ___ news about the school concert.|Có một ít tin tức về buổi hòa nhạc của trường.|a little|News tuy có chữ s ở cuối nhưng là danh từ không đếm được nên điền a little.
+F|Điền much hoặc many.|She does not spend ___ money on clothes.|Cô ấy không tiêu nhiều tiền vào quần áo.|much|Money là danh từ không đếm được nên điền much.
+F|Điền much hoặc many.|How ___ dollars does this jacket cost?|Chiếc áo khoác này giá bao nhiêu đô la?|many|Dollars là đơn vị tiền đếm được số nhiều nên điền many.
+F|Điền much hoặc many.|Is there ___ traffic on this street at night?|Có nhiều xe cộ trên con đường này vào ban đêm không?|much|Traffic là danh từ không đếm được nên điền much.
+F|Điền much hoặc many.|How ___ hours do you sleep every night?|Bạn ngủ bao nhiêu tiếng mỗi đêm?|many|Hours là danh từ đếm được số nhiều nên điền many.
+F|Điền much hoặc many.|We do not have ___ bread left for breakfast.|Chúng ta không còn nhiều bánh mì cho bữa sáng.|much|Bread là danh từ không đếm được nên điền much.
+F|Điền much hoặc many.|How ___ slices of bread do you want?|Bạn muốn bao nhiêu lát bánh mì?|many|Slices là danh từ đơn vị đếm được số nhiều nên điền many.
+F|Điền some hoặc any. Đây là lời mời, bạn mong người nghe đồng ý.|Would you like ___ grapes after dinner?|Bạn có muốn ăn vài quả nho sau bữa tối không?|some|Lời mời Would you like dùng some dù là câu hỏi.
+F|Điền some hoặc any.|Does your city have ___ famous bridges?|Thành phố của bạn có cây cầu nổi tiếng nào không?|any|Câu hỏi thông thường hỏi thông tin phải dùng any.
+F|Điền some hoặc any.|Can I have ___ ice in my lemonade, please?|Làm ơn cho tôi xin một ít đá vào nước chanh được không?|some|Câu yêu cầu lịch sự Can I have luôn dùng some.
+F|Điền some hoặc any.|There is not ___ information about the bus schedule.|Không có chút thông tin nào về lịch xe buýt.|any|Câu phủ định đi với danh từ không đếm được information nên dùng any.
+F|Điền a lot of hoặc a lot.|She reads ___ English stories every month.|Cô ấy đọc rất nhiều truyện tiếng Anh mỗi tháng.|a lot of|Trước danh từ English stories phải dùng đầy đủ a lot of.
+F|Điền a lot of hoặc a lot.|My brother travels ___ for his work.|Anh trai tôi đi công tác rất nhiều vì công việc.|a lot|Khi đứng cuối mệnh đề và không có danh từ theo sau thì chỉ dùng a lot, không có of.

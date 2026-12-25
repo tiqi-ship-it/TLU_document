@@ -1,0 +1,85 @@
+[easy]
+C||___ is my new pen here in my hand.|Đây là cây bút mới của tôi ở trên tay.|This;That;These;Those|Pen là số ít và ở gần (here in my hand) nên dùng This.
+C||___ is a big bird far away in the sky.|Kia là một con chim lớn ở tít trên bầu trời.|That;This;These;Those|A big bird là số ít và ở xa (far away in the sky) nên dùng That.
+C||___ are my books right here on my desk.|Đây là những quyển sách của tôi ngay trên bàn học.|These;Those;This;That|Books là số nhiều và ở gần (right here on my desk) nên dùng These.
+C||___ are tall trees over there on the hill.|Kia là những cái cây cao ở đằng kia trên đồi.|Those;These;This;That|Tall trees là số nhiều và ở xa (over there on the hill) nên dùng Those.
+C||This apple in my hand ___ very sweet.|Quả táo này trên tay tôi rất ngọt.|is;are;am;be|This apple là chủ ngữ số ít nên đi với động từ to be là is.
+C||Those houses across the street ___ very old.|Những ngôi nhà bên kia đường rất cũ.|are;is;am;be|Those houses là chủ ngữ số nhiều nên đi với động từ to be là are.
+C||___ cat next to me is very cute.|Con mèo này bên cạnh tôi rất dễ thương.|This;That;These;Those|Cat là danh từ số ít và ở gần (next to me) nên dùng This.
+C||___ star high up in the sky is very bright.|Ngôi sao kia trên bầu trời cao rất sáng.|That;This;These;Those|Star là danh từ số ít và ở xa (high up in the sky) nên dùng That.
+C||___ pencils here in my box are yellow.|Những cây bút chì này trong hộp của tôi màu vàng.|These;Those;This;That|Pencils là số nhiều và ở gần (here in my box) nên dùng These.
+C||___ boys over there in the yard are my classmates.|Những bạn nam đằng kia ngoài sân là bạn cùng lớp của tôi.|Those;These;This;That|Boys là số nhiều và ở xa (over there in the yard) nên dùng Those.
+C||What is this in my hand? – ___ is a key.|Cái này trên tay tôi là gì? – Nó là một chiếc chìa khóa.|It;They;Those;These|Khi trả lời câu hỏi What is this, ta dùng đại từ số ít It.
+C||What are those over there? – ___ are cows.|Những con đằng kia là gì? – Chúng là những con bò.|They;It;This;That|Khi trả lời câu hỏi What are those, ta dùng đại từ số nhiều They.
+C||Is this your eraser here? – Yes, ___ is.|Đây có phải cục tẩy của bạn không? – Đúng vậy.|it;this;they;that|Trong câu trả lời ngắn cho Is this, ta thay this bằng it.
+C||Are these your notebooks here? – Yes, ___ are.|Đây có phải những quyển vở của bạn không? – Đúng vậy.|they;these;it;those|Trong câu trả lời ngắn cho Are these, ta thay these bằng they.
+C||___ is my friend, Lan. She is right next to me.|Đây là bạn của tôi, Lan. Bạn ấy đang đứng ngay cạnh tôi.|This;That;These;Those|Khi giới thiệu một người đứng ngay bên cạnh, ta dùng cấu trúc This is.
+C|Chọn câu đúng.||Những quả cam ở đây rất tươi.|These oranges here are very fresh.;This oranges here are very fresh.;These orange here are very fresh.;These oranges here is very fresh.|Oranges là số nhiều và ở gần nên dùng These, danh từ giữ s và động từ chia are.
+F|Điền this hoặc that.|___ is my cup right here on the table.|Đây là cái tách của tôi ngay trên bàn.|This|Cup là số ít và ở gần (right here) nên điền This.
+F|Điền this hoặc that.|___ is a red bus far down the road.|Kia là một chiếc xe buýt màu đỏ ở tít cuối đường.|That|A red bus là số ít và ở xa (far down the road) nên điền That.
+F|Điền these hoặc those.|___ are my keys here in my pocket.|Đây là chùm chìa khóa của tôi trong túi quần.|These|Keys là số nhiều và ở gần (here in my pocket) nên điền These.
+F|Điền these hoặc those.|___ are white clouds high up in the sky.|Kia là những đám mây trắng trên bầu trời cao.|Those|White clouds là số nhiều và ở xa (high up in the sky) nên điền Those.
+
+[medium]
+C||___ notebook in my hand is Minh's.|Quyển vở này trên tay tôi là của Minh.|This;That;These;Those|Notebook là số ít và đang cầm trên tay (in my hand) nên dùng This.
+C||Look at ___ mountain far away.|Nhìn ngọn núi kia ở phía xa kìa.|that;this;these;those|Mountain là số ít và ở xa (far away) nên dùng that.
+C||Please take ___ flowers here on my desk.|Xin hãy nhận những bông hoa này trên bàn của tôi.|these;those;this;that|Flowers là số nhiều và ở gần (here on my desk) nên dùng these.
+C||Who are ___ girls over there near the gate?|Những bạn nữ đằng kia gần cổng là ai?|those;these;that;this|Girls là số nhiều và ở xa (over there near the gate) nên dùng those.
+C||Is that your bike over there? – No, ___ isn't.|Chiếc xe đạp đằng kia có phải của bạn không? – Không phải.|it;they;these;those|Trong câu trả lời ngắn cho Is that với đồ vật, ta dùng it.
+C||Are those your shoes over there? – No, ___ aren't.|Đôi giày đằng kia có phải của bạn không? – Không phải.|they;it;this;that|Trong câu trả lời ngắn cho Are those, ta dùng đại từ số nhiều they.
+C||___ my parents right here next to me.|Đây là bố mẹ của tôi ngay bên cạnh tôi.|These are;This is;Those are;That is|My parents là số nhiều và ở gần (right here next to me) nên dùng These are.
+C||___ a plane high up in the sky.|Kia là một chiếc máy bay trên bầu trời cao.|That is;This is;Those are;These are|A plane là số ít và ở xa (high up in the sky) nên dùng That is.
+C||___ sandwiches here on my plate are delicious.|Những chiếc bánh kẹp này trên đĩa của tôi rất ngon.|These;This;Those;That|Sandwiches là số nhiều và ở gần (here on my plate) nên dùng These.
+C||How much is ___ hat over there on the top shelf?|Chiếc mũ đằng kia trên kệ cao nhất giá bao nhiêu?|that;this;those;these|Hat là số ít và ở xa (over there on the top shelf) nên dùng that.
+C||How much are ___ glasses here in front of me?|Những chiếc ly này ngay trước mặt tôi giá bao nhiêu?|these;those;this;that|Glasses là số nhiều và ở gần (here in front of me) nên dùng these.
+C||These ___ here are from my grandmother's garden.|Những quả cà chua này ở đây lấy từ vườn của bà tôi.|tomatoes;tomato;a tomato;tomato's|Sau These phải là danh từ đếm được số nhiều nên tomato thêm es thành tomatoes.
+C|Chọn câu đúng.||Những chiếc cặp đằng kia rất nặng.|Those bags over there are very heavy.;That bags over there are very heavy.;Those bag over there are very heavy.;Those bags over there is very heavy.|Bags là số nhiều và ở xa nên dùng Those, giữ dạng số nhiều bags và chia động từ are.
+C|Chọn câu đúng.||Cái kia ở đằng kia là gì vậy? – Nó là một chiếc đồng hồ.|What is that over there? - It is a clock.;What is that over there? - They are a clock.;What are that over there? - It is a clock.;What is those over there? - It is a clock.|Cái ở xa số ít hỏi bằng What is that và trả lời bằng It is.
+F|Điền this, that, these hoặc those.|___ ruler here in my hand is thirty centimeters long.|Cây thước này trên tay tôi dài ba mươi xăng-ti-mét.|This|Ruler là số ít và ở ngay trên tay nên điền This.
+F|Điền this, that, these hoặc those.|___ bridge over there is very long.|Cây cầu đằng kia rất dài.|That|Bridge là số ít và ở xa (over there) nên điền That.
+F|Điền this, that, these hoặc those.|___ cookies right here on my plate are warm.|Những chiếc bánh quy này ngay trên đĩa của tôi còn ấm.|These|Cookies là số nhiều và ở gần (right here on my plate) nên điền These.
+F|Điền this, that, these hoặc those.|___ birds over there on the roof are black.|Những con chim đằng kia trên mái nhà có màu đen.|Those|Birds là số nhiều và ở xa (over there on the roof) nên điền Those.
+F|Điền is hoặc are.|That building across the street ___ a hospital.|Tòa nhà bên kia đường là một bệnh viện.|is|That building là danh từ số ít nên động từ to be chia là is.
+F|Điền is hoặc are.|These photos here in my album ___ from Da Lat.|Những bức ảnh này trong quyển an-bum của tôi chụp ở Đà Lạt.|are|These photos là chủ ngữ số nhiều nên động từ to be chia là are.
+F|Điền is hoặc are.|Those apples on the high branch ___ still green.|Những quả táo trên cành cao kia vẫn còn xanh.|are|Those apples là chủ ngữ số nhiều nên động từ to be chia là are.
+F|Điền is hoặc are.|This tea here in my cup ___ very hot.|Trà này trong tách của tôi rất nóng.|is|This tea là danh từ không đếm được số ít nên động từ chia là is.
+F|Điền it hoặc they.|What is this in the box? – ___ is a toy car.|Cái này trong hộp là gì? – Nó là một chiếc ô tô đồ chơi.|It|Câu hỏi số ít What is this được trả lời bằng đại từ It.
+F|Điền it hoặc they.|What are these in the basket? – ___ are fresh eggs.|Những thứ này trong giỏ là gì? – Chúng là trứng tươi.|They|Câu hỏi số nhiều What are these được trả lời bằng đại từ They.
+F|Điền it hoặc they.|Is that a new shop across the street? – Yes, ___ is.|Bên kia đường có phải một cửa hàng mới không? – Đúng vậy.|it|Câu trả lời ngắn cho Is that với sự vật dùng đại từ it.
+F|Điền it hoặc they.|Are those your cousins at the gate? – Yes, ___ are.|Những người ở cổng kia có phải anh chị em họ của bạn không? – Đúng vậy.|they|Câu trả lời ngắn cho Are those dùng đại từ số nhiều they.
+F|Điền this, that, these hoặc those.|Look! ___ is my school at the end of the road.|Nhìn kìa! Kia là trường của tôi ở cuối con đường.|That|My school là số ít và ở xa (at the end of the road) nên điền That.
+F|Điền this, that, these hoặc those.|Here, try ___ cake on my plate.|Này, hãy thử chiếc bánh này trên đĩa của tôi đi.|this|Cake là số ít và ở ngay gần (Here, on my plate) nên điền this.
+F|Điền this, that, these hoặc those.|Whose gloves are ___ over there on the bench?|Đôi găng tay đằng kia trên ghế băng là của ai?|those|Gloves là số nhiều và ở xa (over there on the bench) nên điền those.
+F|Điền this, that, these hoặc those.|Whose keys are ___ right here on my desk?|Chùm chìa khóa ngay đây trên bàn của tôi là của ai?|these|Keys là số nhiều và ở gần (right here on my desk) nên điền these.
+
+[hard]
+C||___ water here in my glass is very cold.|Nước này trong ly của tôi rất lạnh.|This;These;Those;That|Water là danh từ không đếm được nên luôn đi với dạng số ít, và ở gần (here) nên dùng This.
+C||___ rice over there in the big bag is from Thailand.|Gạo đằng kia trong bao lớn có xuất xứ từ Thái Lan.|That;Those;These;This|Rice là danh từ không đếm được nên dùng dạng số ít, và ở xa (over there) nên dùng That.
+C||___ children right here next to me are my students.|Những đứa trẻ ngay đây bên cạnh tôi là học sinh của tôi.|These;This;Those;That|Children là danh từ số nhiều bất quy tắc và ở gần (right here) nên dùng These.
+C||___ men over there by the red car are police officers.|Những người đàn ông đằng kia cạnh chiếc xe đỏ là cảnh sát.|Those;That;These;This|Men là danh từ số nhiều bất quy tắc và ở xa (over there) nên dùng Those.
+C||Are these your socks here? – Yes, ___.|Đây có phải đôi tất của bạn không? – Đúng vậy.|they are;these are;they're;it is|Câu trả lời ngắn khẳng định cho Are these dùng they are, không viết tắt thành they're và không lặp lại these.
+C||Is that your umbrella over there? – Yes, ___.|Kia có phải chiếc ô của bạn không? – Đúng vậy.|it is;that is;it's;they are|Câu trả lời ngắn khẳng định cho Is that dùng it is, không viết tắt thành it's và không lặp lại that.
+C||___ bread here on the table smells wonderful.|Bánh mì này trên bàn có mùi rất thơm.|This;These;Those;That|Bread là danh từ không đếm được nên luôn đi với dạng số ít và ở gần (here) là This.
+C||___ people across the street are from Japan.|Những người bên kia đường đến từ Nhật Bản.|Those;That;These;This|People luôn là danh từ số nhiều và ở xa (across the street) nên dùng Those.
+C|Chọn câu đúng.||Những chiếc hộp ở đây chứa đầy sách.|These boxes here are full of books.;This boxes here are full of books.;These box here are full of books.;These boxes here is full of books.|Boxes là số nhiều ở gần nên đi với These và động từ chia số nhiều are.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về this, that, these, those.|These milk here is fresh.;This milk here is fresh.;Those bottles over there are empty.;Are those your books over there?|Milk là danh từ không đếm được nên không thể đi với These, phải sửa thành This milk.
+F|Điền this, that, these hoặc those.|___ milk here in my bottle is warm.|Sữa này trong chai của tôi còn ấm.|This|Milk là danh từ không đếm được và ở gần (here in my bottle) nên điền This.
+F|Điền this, that, these hoặc those.|___ furniture over there in the corner is expensive.|Đồ nội thất đằng kia trong góc rất đắt tiền.|That|Furniture là danh từ không đếm được và ở xa (over there in the corner) nên điền That.
+F|Điền this, that, these hoặc those.|___ mice right here in the cage are white.|Những con chuột ngay đây trong lồng có màu trắng.|These|Mice là số nhiều bất quy tắc của mouse và ở gần (right here) nên điền These.
+F|Điền this, that, these hoặc those.|___ women over there near the bus stop are teachers.|Những người phụ nữ đằng kia gần trạm xe buýt là giáo viên.|Those|Women là số nhiều bất quy tắc của woman và ở xa (over there) nên điền Those.
+F|Điền this, that, these hoặc those.|___ homework here in my notebook is very easy.|Bài tập về nhà này trong vở của tôi rất dễ.|This|Homework là danh từ không đếm được và ở gần (here in my notebook) nên điền This.
+F|Điền this, that, these hoặc those.|___ sheep far away on the green hill are fat.|Những con cừu ở tít đằng xa trên ngọn đồi xanh rất béo.|Those|Động từ are cho biết sheep là số nhiều và ở xa (far away) nên điền Those.
+F|Điền this, that, these hoặc those.|___ sheep far away near the fence is very small.|Con cừu ở đằng xa gần hàng rào rất nhỏ.|That|Động từ is cho biết sheep là số ít và ở xa (far away) nên điền That.
+F|Điền dạng đúng của từ trong ngoặc.|These ___ here are very sharp. (knife)|Những con dao ở đây rất sắc.|knives|Sau These cần danh từ số nhiều, knife tận cùng bằng fe đổi thành knives.
+F|Điền dạng đúng của từ trong ngoặc.|Those ___ over there are very heavy. (box)|Những chiếc hộp đằng kia rất nặng.|boxes|Sau Those cần danh từ số nhiều, box tận cùng bằng x thêm es thành boxes.
+F|Điền dạng đúng của từ trong ngoặc.|This ___ in my hand is broken. (watch)|Chiếc đồng hồ trên tay tôi bị hỏng.|watch|Sau This phải là danh từ số ít nên giữ nguyên watch.
+F|Điền dạng đúng của từ trong ngoặc.|Those ___ in the park over there are very happy. (child)|Những đứa trẻ đằng kia trong công viên rất vui vẻ.|children|Sau Those cần danh từ số nhiều, dạng số nhiều bất quy tắc của child là children.
+F|Điền dạng đúng của từ trong ngoặc.|That ___ across the river is very tall. (tree)|Cái cây bên kia sông rất cao.|tree|Sau That phải là danh từ số ít nên giữ nguyên tree.
+F|Điền is hoặc are.|This information here on the page ___ very useful.|Thông tin này trên trang giấy rất hữu ích.|is|Information là danh từ không đếm được nên đi với This và động từ số ít is.
+F|Điền is hoặc are.|Those people over there near the door ___ my neighbors.|Những người đằng kia gần cửa là hàng xóm của tôi.|are|People luôn là danh từ số nhiều nên đi với Those và động từ are.
+F|Điền is hoặc are.|That orange juice over there in the fridge ___ cold.|Nước cam đằng kia trong tủ lạnh thì lạnh.|is|Orange juice là danh từ không đếm được nên chia động từ số ít is.
+F|Điền is hoặc are.|These teeth here in the picture ___ very clean.|Những chiếc răng này trong bức tranh rất sạch.|are|Teeth là số nhiều bất quy tắc của tooth nên chia động từ số nhiều are.
+F|Điền it hoặc they.|What are those far away on the lake? – ___ are white ducks.|Những con ở tít đằng xa trên hồ là gì? – Chúng là vịt trắng.|They|Trả lời cho câu hỏi số nhiều What are those phải dùng đại từ They.
+F|Điền it hoặc they.|Is this your father's watch here? – No, ___ isn't.|Đây có phải đồng hồ của bố bạn không? – Không phải.|it|Trả lời ngắn cho câu hỏi số ít Is this dùng đại từ it.
+F|Điền it hoặc they.|Are these your sister's dresses here? – No, ___ aren't.|Đây có phải những chiếc váy của chị bạn không? – Không phải.|they|Trả lời ngắn cho câu hỏi số nhiều Are these dùng đại từ they.
+F|Điền is hoặc are.|This pair of shoes here ___ too small for me.|Đôi giày này ở đây quá nhỏ so với tôi.|is|Chủ ngữ chính là This pair ở dạng số ít nên động từ chia là is, không chia theo shoes.

@@ -1,0 +1,85 @@
+[easy]
+C||I ___ a teacher. I am a student.|Tôi không phải là giáo viên. Tôi là học sinh.|am not;isn't;aren't;don't|Phủ định của động từ to be với chủ ngữ I là am not.
+C||She ___ at home right now.|Ngay lúc này cô ấy không ở nhà.|isn't;aren't;am not;doesn't|Chủ ngữ số ít she đi với to be dạng phủ định là isn't.
+C||They ___ my classmates.|Họ không phải là bạn cùng lớp của tôi.|aren't;isn't;am not;don't|Chủ ngữ số nhiều they đi với to be dạng phủ định là aren't.
+C||___ you from Vietnam?|Bạn đến từ Việt Nam phải không?|Are;Is;Am;Do|Câu hỏi Yes/No với tính từ hoặc cụm giới từ dùng to be đảo lên đầu câu là Are you.
+C||___ he your older brother?|Anh ấy là anh trai của bạn phải không?|Is;Are;Does;Do|Hỏi về danh tính với danh từ your older brother phải dùng to be là Is.
+C||I ___ swim, so I stay near the pool.|Tôi không biết bơi nên tôi đứng gần hồ bơi.|can't;don't can;am not;doesn't|Phủ định của động từ khuyết thiếu can là can't, không dùng thêm don't.
+C||___ you speak English?|Bạn có thể nói tiếng Anh không?|Can;Do can;Are;Is|Câu hỏi khả năng với động từ khuyết thiếu đảo trực tiếp Can lên đầu câu.
+C||We ___ like fast food.|Chúng tôi không thích đồ ăn nhanh.|don't;doesn't;aren't;isn't|Phủ định thì hiện tại đơn với động từ thường like và chủ ngữ we dùng don't.
+C||He ___ play video games on weekdays.|Anh ấy không chơi trò chơi điện tử vào các ngày trong tuần.|doesn't;don't;isn't;aren't|Phủ định hiện tại đơn với chủ ngữ số ít he và động từ thường play dùng doesn't.
+C||___ they live near the school?|Họ có sống gần trường học không?|Do;Does;Are;Is|Câu hỏi Yes/No hiện tại đơn với chủ ngữ they và động từ thường live dùng Do.
+C||___ your sister like cats?|Em gái bạn có thích mèo không?|Does;Do;Is;Are|Câu hỏi hiện tại đơn với chủ ngữ số ít your sister và động từ thường like dùng Does.
+C||The baby ___ sleeping now.|Bây giờ em bé không đang ngủ.|isn't;doesn't;aren't;don't|Phủ định thì hiện tại tiếp diễn với chủ ngữ số ít the baby dùng isn't trước sleeping.
+C||___ you watching TV right now?|Ngay lúc này bạn đang xem tivi phải không?|Are;Do;Is;Can|Trong câu có động từ watching nên câu hỏi hiện tại tiếp diễn với you phải dùng Are.
+C||Is Lan happy today? – Yes, ___.|Hôm nay Lan có vui không? – Vâng, cô ấy vui.|she is;she's;she does;she can|Trả lời ngắn khẳng định với to be không viết tắt nên phải dùng Yes, she is.
+C||Can Tom ride a bike? – No, ___.|Tom có biết đi xe đạp không? – Không, cậu ấy không biết.|he can't;he doesn't;he isn't;he don't|Câu hỏi bắt đầu bằng Can nên câu trả lời ngắn phủ định dùng can't là No, he can't.
+C|Chọn câu đúng.||Bạn có mệt không?|Are you tired?;Do you tired?;Do you are tired?;Is you tired?|Tired là tính từ nên phải đặt câu hỏi bằng động từ to be Are you, không dùng Do.
+F|Điền trợ động từ thích hợp (Am / Is / Are).|___ your parents at work today?|Hôm nay bố mẹ bạn có đi làm không?|Are|Chủ ngữ your parents ở số nhiều và đi với cụm giới từ at work nên dùng Are.
+F|Điền dạng phủ định thích hợp (don't hoặc doesn't).|My cat ___ eat vegetables.|Con mèo của tôi không ăn rau.|doesn't;does not|Chủ ngữ my cat là số ít và eat là động từ thường nên dùng doesn't.
+F|Điền trợ động từ thích hợp (Do hoặc Does).|___ you drink coffee in the morning?|Bạn có uống cà phê vào buổi sáng không?|Do|Chủ ngữ you với động từ thường drink ở hiện tại đơn dùng trợ động từ Do.
+F|Điền dạng phủ định của can.|My little brother ___ drive a car.|Em trai nhỏ của tôi không thể lái xe ô tô.|can't;cannot;can not|Phủ định của can là can't hoặc cannot.
+
+[medium]
+C||___ your father work in a hospital?|Bố bạn có làm việc trong bệnh viện không?|Does;Is;Do;Are|Work là động từ thường ở hiện tại đơn với chủ ngữ số ít your father nên dùng Does.
+C||___ your father working right now?|Ngay lúc này bố bạn đang làm việc phải không?|Is;Does;Are;Do|Working là động từ thêm ing nên câu hỏi hiện tại tiếp diễn với chủ ngữ số ít dùng Is.
+C||She ___ go to school on Sundays.|Cô ấy không đi học vào các ngày Chủ nhật.|doesn't;isn't;don't;aren't|Go là động từ nguyên mẫu chỉ thói quen hằng tuần nên dùng phủ định hiện tại đơn doesn't.
+C||She ___ going to the market now.|Bây giờ cô ấy không đang đi chợ.|isn't;doesn't;aren't;don't|Going ở dạng V-ing nên câu phủ định hiện tại tiếp diễn dùng isn't.
+C||___ your friends ready for the test?|Bạn bè của bạn đã sẵn sàng cho bài kiểm tra chưa?|Are;Do;Is;Does|Ready là tính từ và your friends là số nhiều nên dùng động từ to be Are.
+C||___ she play the piano well?|Cô ấy có thể chơi đàn piano giỏi không?|Can;Is;Does can;Are|Câu hỏi về khả năng dùng động từ khuyết thiếu Can đứng đầu câu trước chủ ngữ she.
+C||Do you have a bike? – Yes, ___.|Bạn có xe đạp không? – Vâng, tôi có.|I do;I am;I have;I can|Câu hỏi dùng trợ động từ Do nên câu trả lời ngắn dùng đúng trợ động từ đó là Yes, I do.
+C||Does Minh live in Hue? – No, ___.|Minh có sống ở Huế không? – Không, anh ấy không sống ở đó.|he doesn't;he isn't;he don't;he can't|Câu hỏi bắt đầu bằng Does Minh nên câu trả lời ngắn phủ định là No, he doesn't.
+C||Are we late for the bus? – No, ___.|Chúng ta có bị trễ xe buýt không? – Không, chúng ta không trễ.|we aren't;we don't;we isn't;we am not|Câu hỏi bắt đầu bằng Are we nên câu trả lời ngắn phủ định là No, we aren't.
+C||Is your brother cooking dinner? – Yes, ___.|Anh trai bạn đang nấu bữa tối phải không? – Vâng, đúng vậy.|he is;he's;he does;he cooking|Câu trả lời ngắn khẳng định với to be không được viết tắt nên dùng Yes, he is.
+C||My grandmother ___ use a computer.|Bà tôi không biết sử dụng máy tính.|can't;doesn't can;isn't;don't can|Phủ định khả năng chỉ dùng can't trước động từ nguyên mẫu use, không thêm trợ động từ doesn't.
+C||The shops ___ busy on Sunday mornings.|Các cửa hàng không đông khách vào các sáng Chủ nhật.|aren't;don't;isn't;doesn't|Busy là tính từ và chủ ngữ the shops số nhiều nên dùng phủ định to be aren't.
+C|Chọn câu đúng.||Anh ấy không thích uống trà nóng.|He doesn't like hot tea.;He doesn't likes hot tea.;He isn't like hot tea.;He don't like hot tea.|Sau doesn't động từ chính phải ở dạng nguyên mẫu like, không thêm s và không dùng isn't.
+C|Chọn câu đúng.||Họ có đang học tiếng Anh trong phòng không?|Are they studying English in the room?;Do they studying English in the room?;Are they study English in the room?;Is they studying English in the room?|Câu hỏi hiện tại tiếp diễn với chủ ngữ they dùng Are kết hợp với động từ thêm ing studying.
+F|Điền Do, Does, Is hoặc Are.|___ the soup hot enough?|Món súp đã đủ nóng chưa?|Is|Hot là tính từ và the soup là danh từ không đếm được số ít nên dùng Is.
+F|Điền Do, Does, Is hoặc Are.|___ Nam have a new backpack?|Nam có một chiếc ba lô mới không?|Does|Have là động từ thường ở dạng nguyên mẫu với chủ ngữ số ít Nam nên dùng Does.
+F|Điền Do, Does, Is hoặc Are.|___ the girls listening to the teacher now?|Bây giờ các bạn nữ đang nghe giáo viên giảng bài phải không?|Are|Listening ở dạng V-ing và chủ ngữ the girls số nhiều nên dùng Are.
+F|Điền Do, Does, Is hoặc Are.|___ your cousins live in Da Nang?|Anh chị em họ của bạn có sống ở Đà Nẵng không?|Do|Live là động từ thường với chủ ngữ số nhiều your cousins nên dùng trợ động từ Do.
+F|Điền dạng phủ định thích hợp của từ trong ngoặc.|I ___ hungry right now. (be)|Ngay lúc này tôi không đói.|am not;'m not|Hungry là tính từ nên phủ định với chủ ngữ I là am not hoặc 'm not.
+F|Điền dạng phủ định thích hợp của từ trong ngoặc.|We ___ working today. (be)|Hôm nay chúng tôi không đang làm việc.|aren't;are not;'re not|Working ở thì hiện tại tiếp diễn và chủ ngữ we nên dùng aren't hoặc are not.
+F|Điền dạng phủ định thích hợp của từ trong ngoặc.|She ___ eat meat. (do)|Cô ấy không ăn thịt.|doesn't;does not|Eat là động từ thường ở hiện tại đơn với chủ ngữ she nên phủ định là doesn't.
+F|Điền dạng phủ định thích hợp của từ trong ngoặc.|They ___ speak Japanese. (can)|Họ không thể nói tiếng Nhật.|can't;cannot;can not|Phủ định của can là can't hoặc cannot.
+F|Điền câu trả lời ngắn phù hợp.|Are you a student? – Yes, ___.|Bạn là học sinh phải không? – Vâng, đúng vậy.|I am|Trả lời ngắn khẳng định với to be không viết tắt nên phải điền I am.
+F|Điền câu trả lời ngắn phù hợp.|Can your mom cook pho? – Yes, ___.|Mẹ bạn có biết nấu phở không? – Vâng, mẹ tôi biết.|she can|Câu hỏi dùng Can và chủ ngữ your mom đổi thành she nên trả lời là she can.
+F|Điền câu trả lời ngắn phù hợp.|Do the boys play chess after school? – No, ___.|Mấy cậu bé có chơi cờ sau giờ học không? – Không, chúng không chơi.|they don't;they do not|Câu hỏi dùng Do và chủ ngữ số nhiều the boys đổi thành they nên trả lời là they don't.
+F|Điền câu trả lời ngắn phù hợp.|Is it cold outside today? – No, ___.|Hôm nay ngoài trời có lạnh không? – Không, không lạnh.|it isn't;it is not;it's not|Câu hỏi bắt đầu bằng Is it nên trả lời phủ định là it isn't hoặc it is not.
+F|Chia dạng đúng của động từ trong ngoặc.|Does your brother ___ football every weekend? (play)|Anh trai bạn có chơi bóng đá mỗi cuối tuần không?|play|Sau trợ động từ Does động từ chính luôn ở dạng nguyên mẫu không thêm s là play.
+F|Chia dạng đúng của động từ trong ngoặc.|Can she ___ very fast? (run)|Cô ấy có thể chạy rất nhanh không?|run|Sau động từ khuyết thiếu Can động từ chính giữ nguyên mẫu là run.
+F|Chia dạng đúng của động từ trong ngoặc.|Is he ___ his homework at the moment? (do)|Lúc này anh ấy đang làm bài tập về nhà phải không?|doing|Câu hỏi hiện tại tiếp diễn bắt đầu bằng Is kết hợp với động từ thêm ing thành doing.
+F|Điền dạng phủ định thích hợp (isn't / aren't / don't / doesn't).|My parents ___ drink coffee at night.|Bố mẹ tôi không uống cà phê vào ban đêm.|don't;do not|Drink là động từ thường và chủ ngữ my parents ở số nhiều nên dùng don't.
+
+[hard]
+C||___ you a doctor or a nurse?|Bạn là bác sĩ hay y tá vậy?|Are;Do;Do are;Is|Hỏi nghề nghiệp với danh từ dùng trực tiếp động từ to be Are, tuyệt đối không trộn Do với are.
+C||___ he speak French well?|Anh ấy có nói tiếng Pháp giỏi không?|Does;Is;Does is;Can does|Speak là động từ thường ở dạng nguyên mẫu nên dùng trợ động từ Does, không dùng Is.
+C||My little sister ___ read English books yet.|Em gái nhỏ của tôi chưa biết đọc sách tiếng Anh.|can't;doesn't can;isn't can;don't can|Không bao giờ dùng don't hay doesn't trước can mà chỉ dùng phủ định trực tiếp can't.
+C||___ the children playing in the rain right now?|Ngay lúc này bọn trẻ đang chơi dưới mưa phải không?|Are;Do;Is;Does|Playing ở dạng V-ing với chủ ngữ số nhiều the children nên phải dùng Are, không dùng Do.
+C||Are your parents at home? – Yes, ___.|Bố mẹ bạn có ở nhà không? – Vâng, họ đang ở nhà.|they are;they're;they do;are they|Trả lời ngắn khẳng định với to be không được viết tắt nên dùng Yes, they are.
+C||He ___ watching the movie because he is tired.|Anh ấy không đang xem phim vì anh ấy mệt.|isn't;doesn't;aren't;don't|Watching ở thì hiện tại tiếp diễn nên phải dùng phủ định to be isn't, không dùng doesn't.
+C||Does Lan ___ to school by bike?|Lan có đi học bằng xe đạp không?|go;goes;going;is go|Trong câu hỏi đã có trợ động từ Does nên động từ chính go phải giữ nguyên mẫu không thêm es.
+C||I ___ know his phone number.|Tôi không biết số điện thoại của anh ấy.|don't;am not;isn't;not|Know là động từ thường ở hiện tại đơn với chủ ngữ I nên dùng trợ động từ phủ định don't, không dùng am not.
+C|Chọn câu đúng.||Cô ấy có thích ăn sô cô la không?|Does she like chocolate?;Is she likes chocolate?;Does she likes chocolate?;Is she like chocolate?|Câu hỏi hiện tại đơn với động từ thường like dùng Does và giữ nguyên mẫu like, không dùng Is.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về câu hỏi hoặc phủ định.|Do you are ready for dinner?;Are you ready for dinner?;Do you want some dinner?;Are you cooking dinner now?|Ready là tính từ dùng với to be Are you, tuyệt đối không kết hợp Do với are.
+F|Điền từ đúng để sửa lỗi sai trong ngoặc.|___ your brother at school today? (Sửa: Does -> ?)|Hôm nay anh trai bạn có ở trường không?|Is|At school là cụm nơi chốn không có động từ thường nên phải dùng Is thay vì Does.
+F|Điền một từ đúng (Am / Is / Are / Do / Does / Can).|___ you help me carry this heavy bag, please?|Làm ơn bạn có thể giúp tôi xách chiếc túi nặng này không?|Can|Trong các lựa chọn đã cho, dùng động từ khuyết thiếu Can để đưa ra lời nhờ vả lịch sự.
+F|Điền một từ mang nghĩa không thể (isn't / aren't / don't / doesn't / can't).|She ___ swim because she is afraid of water.|Cô ấy không thể bơi vì cô ấy sợ nước.|can't;cannot;can not|Diễn tả sự không có khả năng làm việc gì dùng can't.
+F|Điền một từ đúng (isn't / aren't / don't / doesn't / can't).|Nam ___ a good singer, but he dances well.|Nam không phải là ca sĩ giỏi, nhưng anh ấy nhảy đẹp.|isn't;is not|Trước cụm danh từ a good singer phải dùng phủ định của to be là isn't.
+F|Điền một từ đúng (isn't / aren't / don't / doesn't / can't).|They ___ like getting up early on Sundays.|Họ không thích thức dậy sớm vào các ngày Chủ nhật.|don't;do not|Like là động từ thường ở hiện tại đơn với chủ ngữ they nên phủ định dùng don't.
+F|Điền một từ đúng (isn't / aren't / don't / doesn't / can't).|The baby ___ crying now because she is asleep.|Bây giờ em bé không đang khóc vì bé đã ngủ rồi.|isn't;is not|Crying ở dạng V-ing với chủ ngữ số ít the baby nên phủ định dùng isn't.
+F|Điền một từ đúng (isn't / aren't / don't / doesn't / can't).|My dad ___ work on Saturdays.|Bố tôi không làm việc vào các ngày thứ Bảy.|doesn't;does not|Work là động từ thường ở hiện tại đơn với chủ ngữ số ít my dad nên phủ định dùng doesn't.
+F|Điền một từ đúng (Am / Is / Are / Do / Does / Can).|___ I right about the answer?|Tôi có đúng về câu trả lời không?|Am|Right là tính từ và chủ ngữ là I nên câu hỏi phải đảo Am lên đầu câu.
+F|Điền một từ đúng (Am / Is / Are / Do / Does).|___ your dog sleep in your bedroom?|Con chó của bạn có ngủ trong phòng ngủ của bạn không?|Does|Sleep là động từ thường nguyên mẫu và chủ ngữ your dog số ít nên dùng trợ động từ Does.
+F|Điền một từ đúng (Am / Is / Are / Do / Does / Can).|___ the students writing a story right now?|Ngay lúc này các học sinh đang viết một câu chuyện phải không?|Are|Writing là V-ing và chủ ngữ the students số nhiều nên dùng Are.
+F|Điền câu trả lời ngắn phù hợp.|Is your sister a nurse? – Yes, ___.|Chị gái bạn là y tá phải không? – Vâng, chị ấy đúng là y tá.|she is|Câu trả lời ngắn khẳng định với to be không viết tắt nên phải viết đầy đủ she is.
+F|Điền câu trả lời ngắn phù hợp.|Are you busy right now? – No, ___.|Ngay lúc này bạn có bận không? – Không, tôi không bận.|I'm not;I am not|Câu hỏi Are you hỏi một người nên câu trả lời ngắn phủ định là I'm not hoặc I am not.
+F|Điền câu trả lời ngắn phù hợp.|Does your mom drive to work? – Yes, ___.|Mẹ bạn có lái xe đi làm không? – Vâng, mẹ tôi có.|she does|Câu hỏi bắt đầu bằng Does your mom nên câu trả lời ngắn khẳng định là she does.
+F|Điền câu trả lời ngắn phù hợp.|Can your friends play badminton? – No, ___.|Bạn bè của bạn có biết chơi cầu lông không? – Không, họ không biết.|they can't;they cannot;they can not|Câu hỏi bắt đầu bằng Can và chủ ngữ your friends đổi thành they nên trả lời là they can't.
+F|Điền câu trả lời ngắn phù hợp.|Is the cat eating its food now? – No, ___.|Bây giờ con mèo đang ăn thức ăn của nó phải không? – Không, nó không đang ăn.|it isn't;it is not;it's not|Chủ ngữ the cat đổi thành it và câu hỏi dùng Is nên trả lời phủ định là it isn't.
+F|Điền câu trả lời ngắn phù hợp.|Do you and your sister walk to school? – Yes, ___.|Bạn và em gái bạn có đi bộ đến trường không? – Vâng, chúng tôi có.|we do|Chủ ngữ you and your sister đổi thành we và câu hỏi dùng Do nên trả lời là we do.
+F|Chia dạng đúng của động từ trong ngoặc.|He doesn't ___ milk in his tea. (want)|Anh ấy không muốn cho sữa vào trà.|want|Sau trợ động từ phủ định doesn't động từ chính luôn ở dạng nguyên mẫu không thêm s là want.
+F|Chia dạng đúng của động từ trong ngoặc.|We aren't ___ TV at the moment. (watch)|Lúc này chúng tôi không đang xem tivi.|watching|Sau aren't trong thì hiện tại tiếp diễn phải dùng động từ thêm ing thành watching.
+F|Chia dạng đúng của động từ trong ngoặc.|Can your little sister ___ her own name? (write)|Em gái nhỏ của bạn có thể tự viết tên mình không?|write|Sau động từ khuyết thiếu Can động từ chính luôn ở dạng nguyên mẫu write.
+F|Điền dạng phủ định phù hợp của động từ trong ngoặc.|I ___ a fan of loud music. (not / be)|Tôi không phải là người thích nhạc ồn ào.|am not;'m not|Trước cụm danh từ a fan of loud music với chủ ngữ I phải dùng am not hoặc 'm not.

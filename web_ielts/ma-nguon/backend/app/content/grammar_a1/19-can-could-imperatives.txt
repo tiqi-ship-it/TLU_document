@@ -1,0 +1,85 @@
+[easy]
+C||I ___ swim very well.|Tôi có thể bơi rất giỏi.|can;cans;can to;am can|Động từ khuyết thiếu can không chia và đi trực tiếp với động từ nguyên thể swim.
+C||She ___ the piano.|Cô ấy có thể chơi đàn piano.|can play;can plays;cans play;can to play|Sau can luôn dùng động từ nguyên thể không to và không thêm s dù chủ ngữ là she.
+C||My little brother ___ ride a bike yet.|Em trai tôi vẫn chưa thể đi xe đạp.|can't;doesn't can;not can;isn't can|Dạng phủ định của can là can't, không mượn trợ động từ doesn't hay isn't.
+C||___ you speak English?|Bạn có thể nói tiếng Anh không?|Can;Do can;Are can;Does|Câu hỏi với can chỉ cần đảo Can lên đầu câu, không dùng do hay are.
+C||Can Lan cook rice? – Yes, ___.|Lan có biết nấu cơm không? – Có.|she can;she cans;she does;she is|Câu hỏi bắt đầu bằng Can nên trả lời ngắn khẳng định dùng she can.
+C||Can they drive a car? – No, ___.|Họ có biết lái ô tô không? – Không.|they can't;they don't;they aren't;they not can|Câu hỏi với Can trả lời ngắn phủ định là No, they can't.
+C||___ borrow your ruler, please?|Tôi có thể mượn thước kẻ của bạn được không?|Can I;I can;Do I can;Am I can|Câu xin phép bắt đầu bằng Can I đứng ở đầu câu hỏi.
+C||___ open the door, please?|Bạn có thể mở cửa giúp tôi được không?|Could you;You could;Do you could;Are you could|Câu nhờ vả lịch sự đảo Could lên trước chủ ngữ you thành Could you.
+C||___ your books to page ten.|Hãy mở sách của các em ra trang mười.|Open;Opens;Opening;To open|Câu mệnh lệnh khẳng định bắt đầu bằng động từ nguyên thể không to là Open.
+C||___ talk in the library!|Đừng nói chuyện trong thư viện!|Don't;Not;No;Doesn't|Câu mệnh lệnh phủ định dùng Don't trước động từ nguyên thể talk.
+C||___ sit down and listen to me.|Xin hãy ngồi xuống và lắng nghe tôi.|Please;Pleased;Pleasing;To please|Dùng Please ở đầu câu mệnh lệnh để thể hiện sự lịch sự.
+C||___ go to the zoo this Sunday!|Chủ nhật này chúng ta đi sở thú nhé!|Let's;Let;We let;Let's to|Câu rủ rê cùng làm gì dùng cấu trúc Let's cộng động từ nguyên thể không to.
+C||My grandfather ___ run fast when he was young.|Ông tôi có thể chạy nhanh khi ông còn trẻ.|could;can;cans;is|Mệnh đề when he was young chỉ quá khứ nên dùng dạng quá khứ của can là could.
+C||I ___ read when I was three years old.|Tôi không thể đọc khi tôi ba tuổi.|couldn't;can't;didn't can;not could|Khả năng phủ định trong quá khứ dùng couldn't, không dùng didn't can.
+C|Chọn câu đúng.||Nam có thể vẽ rất đẹp.|Nam can draw very well.;Nam can draws very well.;Nam cans draw very well.;Nam can to draw very well.|Can không thêm s ở ngôi ba số ít và đi với động từ nguyên thể không to là draw.
+C|Chọn câu đúng.||Đừng chạy trong lớp học!|Don't run in the classroom!;Not run in the classroom!;Don't running in the classroom!;Doesn't run in the classroom!|Câu mệnh lệnh phủ định dùng cấu trúc Don't cộng động từ nguyên thể run.
+F|Điền can hoặc can't.|Birds ___ fly in the sky.|Chim có thể bay trên bầu trời.|can|Dùng can để nói khả năng tự nhiên của loài chim.
+F|Điền can hoặc can't.|Fish ___ walk on land.|Cá không thể đi bộ trên cạn.|can't;cannot|Dùng can't hoặc cannot để nói điều không thể làm được.
+F|Điền dạng đúng của động từ trong ngoặc.|___ the window, please. It is hot here. (open)|Làm ơn mở cửa sổ ra. Ở đây nóng quá.|Open|Câu mệnh lệnh khẳng định dùng động từ nguyên thể không to ở đầu câu là Open.
+F|Điền Don't hoặc Let's.|___ go to the beach! It is sunny today.|Chúng ta đi biển thôi! Hôm nay trời nắng đẹp.|Let's;Let us|Câu rủ rê ai đó cùng đi biển dùng Let's cộng động từ nguyên thể go.
+
+[medium]
+C||___ you help me carry this heavy box, please?|Bạn có thể giúp tôi bê chiếc hộp nặng này được không?|Could;Does;Are;Is|Dùng Could you cộng động từ nguyên thể help để nhờ vả một cách lịch sự.
+C||___ quiet! The baby is sleeping.|Hãy giữ im lặng! Em bé đang ngủ.|Be;Is;Are;To be|Quiet là tính từ nên câu mệnh lệnh phải dùng động từ nguyên thể Be đứng đầu câu.
+C||___ late for the bus tomorrow!|Đừng trễ xe buýt vào ngày mai nhé!|Don't be;Not be;Don't is;No be|Câu mệnh lệnh phủ định trước tính từ late dùng cấu trúc Don't be.
+C||___ eat too much candy before dinner.|Chúng ta đừng ăn quá nhiều kẹo trước bữa tối.|Let's not;Not let's;Let's no;Let not|Dạng phủ định của câu rủ rê là Let's not cộng động từ nguyên thể.
+C||When I was six, I ___ count to one hundred.|Khi sáu tuổi, tôi có thể đếm đến một trăm.|could;can;am;do|Cụm When I was six chỉ thời điểm quá khứ nên dùng could để nói khả năng trong quá khứ.
+C||Yesterday I ___ find my house keys.|Hôm qua tôi không thể tìm thấy chìa khóa nhà.|couldn't;can't;don't;am not|Trạng từ Yesterday chỉ quá khứ nên dùng couldn't để diễn tả việc không thể làm được.
+C||My mom ___ delicious noodles.|Mẹ tôi có thể nấu món mì rất ngon.|can make;can makes;can to make;is can make|Sau can dùng động từ nguyên thể không to là make dù chủ ngữ là ngôi ba số ít.
+C||___ your dog catch a ball?|Con chó của bạn có thể bắt bóng không?|Can;Does;Is;Are|Câu hỏi về khả năng với động từ nguyên thể catch dùng Can đảo lên đầu câu.
+C||___ left at the traffic light.|Hãy rẽ trái ở đèn giao thông.|Turn;Turns;Turning;To turn|Câu chỉ đường là câu mệnh lệnh nên bắt đầu bằng động từ nguyên thể Turn.
+C||___ your umbrella! It is raining.|Đừng quên ô của bạn nhé! Trời đang mưa.|Don't forget;Not forget;Doesn't forget;Don't forgetting|Câu mệnh lệnh phủ định dùng Don't cộng động từ nguyên thể forget.
+C||___ badminton after school!|Chúng ta hãy chơi cầu lông sau giờ học nhé!|Let's play;Let's playing;Let's to play;Let's plays|Sau Let's luôn là động từ nguyên thể không to là play.
+C||Can I open the window? – Yes, ___.|Tôi có thể mở cửa sổ không? – Được chứ.|you can;I can;you do;you are|Người nghe đồng ý cho phép dùng Yes, you can và đổi đại từ I thành you.
+C|Chọn câu đúng.||Chúng ta đừng xem tivi tối nay nhé.|Let's not watch TV tonight.;Let's don't watch TV tonight.;Not let's watch TV tonight.;Let's not watching TV tonight.|Cấu trúc rủ rê phủ định đúng là Let's not cộng động từ nguyên thể watch.
+C|Chọn câu đúng.||Khi còn nhỏ, bố tôi có thể bơi qua sông.|When he was young, my dad could swim across the river.;When he was young, my dad can swim across the river.;When he was young, my dad could swam across the river.;When he was young, my dad could to swim across the river.|Khả năng trong quá khứ dùng could cộng động từ nguyên thể swim, không chia quá khứ swam hay thêm to.
+F|Điền dạng đúng của động từ trong ngoặc.|She can ___ three languages. (speak)|Cô ấy có thể nói ba thứ tiếng.|speak|Sau can luôn là động từ nguyên thể speak, không thêm s.
+F|Điền can hoặc could.|Ten years ago, Grandma ___ walk five kilometers every day.|Mười năm trước, bà có thể đi bộ năm ki lô mét mỗi ngày.|could|Cụm Ten years ago chỉ quá khứ nên dùng could.
+F|Điền can't hoặc couldn't.|Last night, I ___ sleep because of the loud music.|Tối qua tôi không thể ngủ vì tiếng nhạc ồn ào.|couldn't;could not|Cụm Last night chỉ quá khứ nên dùng couldn't.
+F|Điền can't hoặc couldn't.|Sorry, I ___ come to your party tonight.|Xin lỗi, tối nay tôi không thể đến bữa tiệc của bạn.|can't;cannot|Tonight nói về tối nay ở hiện tại và tương lai gần nên dùng can't.
+F|Điền dạng đúng của động từ trong ngoặc.|Please ___ your hands before meals. (wash)|Làm ơn rửa tay trước bữa ăn.|wash|Sau Please trong câu mệnh lệnh dùng động từ nguyên thể wash.
+F|Điền dạng đúng của động từ trong ngoặc.|Don't ___ the hot pan! (touch)|Đừng chạm vào cái chảo nóng!|touch|Sau Don't trong câu mệnh lệnh phủ định dùng động từ nguyên thể touch.
+F|Điền Don't hoặc Please.|___ eat in the computer room!|Đừng ăn uống trong phòng máy tính!|Don't;Do not|Câu cấm đoán dùng mệnh lệnh phủ định Don't trước động từ nguyên thể eat.
+F|Điền Let's hoặc Let's not.|It is raining heavily. ___ go out now.|Trời đang mưa to. Chúng ta đừng ra ngoài lúc này.|Let's not;Let us not|Dùng Let's not để rủ nhau không làm việc gì đó.
+F|Điền Let's hoặc Let's not.|I am hungry. ___ make some sandwiches!|Tôi đói rồi. Chúng ta làm vài cái bánh mì kẹp nhé!|Let's;Let us|Dùng Let's cộng động từ nguyên thể make để đề nghị cùng làm gì.
+F|Điền Can hoặc Could để nhờ vả lịch sự.|___ you spell your name slowly, please?|Bạn có thể đánh vần tên mình chậm rãi giúp tôi không?|Could;Can|Cả Could you và Can you đều dùng để nhờ vả lịch sự, trong đó Could lịch sự hơn.
+F|Điền Can hoặc Could để xin phép.|___ I go out for a minute, teacher?|Em có thể ra ngoài một phút được không ạ, thưa thầy?|Can;Could|Cả Can I và Could I đều dùng để xin phép một cách lịch sự.
+F|Điền câu trả lời ngắn (2 từ).|Can your brother drive a motorbike? – No, ___.|Anh trai bạn có biết lái xe máy không? – Không.|he can't|Chủ ngữ your brother đổi thành he và trả lời phủ định cho câu hỏi Can là he can't.
+F|Điền câu trả lời ngắn (2 từ).|Can you play chess? – Yes, ___.|Bạn có biết chơi cờ vua không? – Có.|I can|Câu hỏi Can you trả lời khẳng định ngắn là Yes, I can.
+F|Điền dạng đúng của động từ trong ngoặc.|Let's ___ a taxi to the airport. (take)|Chúng ta hãy bắt taxi ra sân bay đi.|take|Sau Let's luôn dùng động từ nguyên thể không to là take.
+F|Điền dạng đúng của động từ trong ngoặc.|Could you ___ me the menu, please? (bring)|Bạn có thể mang thực đơn cho tôi được không?|bring|Sau Could trong câu nhờ vả dùng động từ nguyên thể bring.
+F|Điền can hoặc could.|Minh ___ ride a bike now, so he goes to school by bike.|Bây giờ Minh đã biết đi xe đạp nên cậu ấy đi học bằng xe đạp.|can|Từ now chỉ hiện tại nên dùng can để nói khả năng hiện nay.
+
+[hard]
+C||When she was five, Mai ___ her shoes.|Khi lên năm tuổi, Mai chưa thể tự buộc dây giày.|couldn't tie;couldn't tied;didn't can tie;can't tie|Khả năng phủ định trong quá khứ dùng couldn't cộng động từ nguyên thể tie.
+C||He ___ come to school yesterday because he was sick.|Hôm qua anh ấy không thể đến trường vì bị ốm.|couldn't;can't;didn't could;couldn't to|Yesterday chỉ quá khứ nên dùng couldn't, không dùng didn't could hay thêm to.
+C||___ make noise in the hospital!|Đừng làm ồn trong bệnh viện!|Don't;No;Not;Doesn't|Câu mệnh lệnh phủ định với động từ thường make luôn dùng Don't.
+C||___ careful when you cross the busy street!|Hãy cẩn thận khi bạn sang con đường đông đúc nhé!|Be;Are;Is;You be|Careful là tính từ nên câu mệnh lệnh khẳng định phải bắt đầu bằng động từ nguyên thể Be.
+C||Can your sister ___ the guitar well?|Chị gái bạn có thể chơi đàn ghi ta giỏi không?|play;plays;to play;playing|Trong câu hỏi với Can, động từ chính luôn giữ ở dạng nguyên thể không to là play.
+C||___ take the bus because it is too slow.|Chúng ta đừng đi xe buýt vì nó quá chậm.|Let's not;Don't let;Not let's;Let's no|Cấu trúc phủ định của Let's là Let's not đứng trước động từ nguyên thể take.
+C||Could I borrow your dictionary? – Yes, you ___.|Tôi có thể mượn từ điển của bạn không? – Được chứ.|can;could;do;are|Khi trả lời đồng ý cho câu xin phép bằng Could I, ta dùng Yes, you can chứ không dùng could.
+C||My cousin ___ swim, so he stays near the pool edge.|Anh họ tôi không biết bơi nên anh ấy ở gần thành bể.|can't;doesn't can;isn't can;can't to|Dạng phủ định của can là can't và đi trực tiếp với động từ nguyên thể swim.
+C|Chọn câu đúng.||Anh ấy có thể sửa máy tính của tôi không?|Can he fix my computer?;Does he can fix my computer?;Can he fixes my computer?;Can he to fix my computer?|Câu hỏi với Can đảo thẳng Can lên đầu câu và giữ động từ nguyên thể fix.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về can, could hoặc câu mệnh lệnh.|She can plays tennis very well.;She can play tennis very well.;Could you help me, please?;Don't be late for class!|Sau động từ khuyết thiếu can phải dùng động từ nguyên thể play, không được thêm s thành plays.
+F|Điền dạng đúng của động từ trong ngoặc.|My uncle could ___ tall trees when he was a boy. (climb)|Chú tôi có thể trèo cây cao khi chú còn nhỏ.|climb|Sau could luôn dùng động từ nguyên thể climb, không thêm ed.
+F|Điền dạng đúng của động từ trong ngoặc.|Can your mom ___ bread at home? (bake)|Mẹ bạn có thể nướng bánh mì ở nhà không?|bake|Sau Can động từ chính luôn ở dạng nguyên thể bake, không thêm s.
+F|Điền dạng đúng của động từ trong ngoặc.|___ polite to older people! (be)|Hãy lịch sự với người lớn tuổi nhé!|Be|Câu mệnh lệnh khẳng định với tính từ polite cần động từ nguyên thể Be ở đầu câu.
+F|Điền dạng phủ định mệnh lệnh với động từ trong ngoặc.|___ nervous before the test! (be)|Đừng lo lắng trước bài kiểm tra nhé!|Don't be;Do not be|Câu mệnh lệnh phủ định với tính từ nervous dùng cấu trúc Don't be.
+F|Điền can, can't, could hoặc couldn't.|I ___ hear the teacher yesterday because the room was noisy.|Hôm qua tôi không thể nghe thấy cô giáo vì phòng quá ồn.|couldn't;could not|Trạng từ yesterday chỉ quá khứ và ngữ cảnh phòng ồn nên dùng couldn't.
+F|Điền can, can't, could hoặc couldn't.|My sister ___ read when she was four, and she still loves books.|Chị gái tôi đã biết đọc từ năm bốn tuổi và giờ chị vẫn yêu sách.|could|Mệnh đề when she was four chỉ khả năng trong quá khứ nên dùng could.
+F|Điền can, can't, could hoặc couldn't.|I ___ lift this box now because it is too heavy for me.|Bây giờ tôi không thể nhấc cái hộp này lên vì nó quá nặng với tôi.|can't;cannot|Từ now chỉ hiện tại và hộp quá nặng nên dùng can't.
+F|Điền can, can't, could hoặc couldn't.|Look! We ___ see the mountains from our hotel window.|Nhìn kìa! Chúng ta có thể thấy những ngọn núi từ cửa sổ khách sạn.|can|Lời gọi Look chỉ thời điểm hiện tại nên dùng can.
+F|Điền dạng đúng của động từ trong ngoặc.|Let's not ___ late for the movie. (arrive)|Chúng ta đừng đến muộn buổi chiếu phim nhé.|arrive|Sau Let's not luôn là động từ nguyên thể không to arrive.
+F|Điền dạng đúng của động từ trong ngoặc.|Please don't ___ photos inside the museum. (take)|Xin đừng chụp ảnh bên trong bảo tàng.|take|Sau Please don't luôn dùng động từ nguyên thể take.
+F|Điền dạng đúng của động từ trong ngoặc.|He couldn't ___ the math question last week. (answer)|Tuần trước cậu ấy không thể trả lời câu hỏi toán.|answer|Sau couldn't động từ chính luôn giữ nguyên thể answer, không thêm ed.
+F|Điền dạng đúng của động từ trong ngoặc.|Could you please ___ the music down? (turn)|Bạn làm ơn vặn nhỏ nhạc xuống được không?|turn|Sau Could you please luôn dùng động từ nguyên thể turn.
+F|Điền can hoặc could.|Could I sit by the window? – Yes, you ___.|Tôi có thể ngồi cạnh cửa sổ không? – Được chứ.|can|Khi đáp lại câu xin phép Could I, ta dùng Yes, you can chứ không dùng could.
+F|Điền dạng phủ định mệnh lệnh với động từ trong ngoặc.|___ on the grass in the park! (walk)|Đừng giẫm lên cỏ trong công viên!|Don't walk;Do not walk|Câu mệnh lệnh phủ định dùng Don't cộng động từ nguyên thể walk.
+F|Điền dạng đúng của động từ trong ngoặc.|Let's ___ our grandparents this weekend. (visit)|Cuối tuần này chúng ta hãy đi thăm ông bà nhé.|visit|Sau Let's luôn dùng động từ nguyên thể visit.
+F|Điền câu trả lời ngắn (2 từ).|Could you swim when you were seven? – Yes, ___.|Bạn có biết bơi khi bảy tuổi không? – Có.|I could|Câu hỏi khả năng quá khứ Could you trả lời khẳng định ngắn là Yes, I could.
+F|Điền câu trả lời ngắn (2 từ).|Could Nam speak English last year? – No, ___.|Năm ngoái Nam có nói được tiếng Anh không? – Không.|he couldn't|Chủ ngữ Nam đổi thành he và trả lời phủ định ngắn cho câu hỏi Could là he couldn't.
+F|Điền dạng đúng của động từ trong ngoặc.|Never ___ the street without looking both ways. (cross)|Đừng bao giờ băng qua đường mà không nhìn cả hai bên.|cross|Câu mệnh lệnh với Never vẫn dùng động từ nguyên thể cross.
+F|Điền dạng phủ định với Let's.|We have an exam tomorrow. ___ stay up late tonight.|Ngày mai chúng ta có bài kiểm tra. Chúng ta đừng thức khuya tối nay nhé.|Let's not;Let us not|Dùng Let's not đứng trước động từ nguyên thể stay để khuyên cùng nhau không làm gì.
+F|Điền dạng đúng của động từ trong ngoặc.|Please ___ ready by seven o'clock tomorrow morning. (be)|Xin hãy sẵn sàng trước bảy giờ sáng mai nhé.|be|Ready là tính từ nên câu mệnh lệnh sau Please cần động từ nguyên thể be.

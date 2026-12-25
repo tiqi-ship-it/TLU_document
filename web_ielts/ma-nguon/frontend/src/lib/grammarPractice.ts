@@ -46,6 +46,7 @@ export function normalizeAnswer(text: string): string {
   return text
     .toLowerCase()
     .replace(/[\u2018\u2019\u02bc`´]/g, "'")
+    .replace(/[\u2013\u2014]/g, '-')
     .replace(/[.,!?;/]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
@@ -59,6 +60,8 @@ export function normalizeAnswer(text: string): string {
 
 export function isCorrectAnswer(question: GrammarExercise, given: string): boolean {
   if (question.type === 'choice') return given === question.options?.[0];
+  // "Yes, I'm." là lỗi mà bài học dạy phải tránh, nên không coi như "Yes, I am."
+  if (/\bYes, ___\.$/.test(question.sentence) && /['\u2018\u2019\u02bc`´]/.test(given)) return false;
   const value = normalizeAnswer(given);
   return (question.answers ?? []).some((a) => normalizeAnswer(a) === value);
 }

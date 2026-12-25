@@ -1,0 +1,85 @@
+[easy]
+C||I want ___ apple.|Tôi muốn một quả táo.|an;a;two;many|Apple là danh từ đếm được số ít và bắt đầu bằng nguyên âm nên dùng an.
+C||She drinks ___ every morning.|Cô ấy uống nước mỗi sáng.|water;a water;waters;an water|Water là danh từ không đếm được nên không dùng a hay an và không thêm s.
+C||We need three ___ for the soup.|Chúng tôi cần ba củ cà rốt cho món súp.|carrots;carrot;a carrot;carrotes|Carrot là danh từ đếm được đi với số ba nên thêm s thành carrots.
+C||Milk ___ good for children.|Sữa tốt cho trẻ em.|is;are;am;be|Milk là danh từ không đếm được nên luôn chia động từ số ít is.
+C||___ books are on the desk?|Có bao nhiêu quyển sách trên bàn?|How many;How much;What many;How old|Books là danh từ đếm được số nhiều nên dùng How many để hỏi số lượng.
+C||___ rice do you want?|Bạn muốn bao nhiêu cơm?|How much;How many;How long;What much|Rice là danh từ không đếm được nên dùng How much để hỏi lượng.
+C||Dad drinks a ___ of coffee.|Bố uống một tách cà phê.|cup;slice;loaf;bar|Cà phê nóng đựng trong tách nên dùng cụm a cup of coffee.
+C||Please give me a ___ of water.|Làm ơn cho tôi một ly nước.|glass;piece;loaf;bar|Nước uống đựng trong ly nên dùng cụm a glass of water.
+C||He buys a ___ of milk at the shop.|Anh ấy mua một chai sữa ở cửa hàng.|bottle;slice;bowl;piece|Sữa đóng chai dùng đơn vị a bottle of milk.
+C||I eat a ___ of cake after dinner.|Tôi ăn một miếng bánh ngọt sau bữa tối.|piece;bottle;cup;can|Bánh ngọt cắt miếng dùng đơn vị a piece of cake.
+C||She eats a ___ of noodles for breakfast.|Cô ấy ăn một bát mì vào bữa sáng.|bowl;glass;bottle;bar|Mì đựng trong bát nên dùng cụm a bowl of noodles.
+C||Five ___ are in the basket.|Năm quả cam ở trong giỏ.|oranges;orange;an orange;orange's|Orange là danh từ đếm được đi với số năm nên thêm s thành oranges.
+C||Sugar ___ very sweet.|Đường rất ngọt.|is;are;am;be|Sugar là danh từ không đếm được nên đi với động từ số ít is.
+C|Chọn danh từ KHÔNG đếm được.||Chọn một danh từ không đếm được.|tea;banana;chair;pencil|Tea là chất lỏng không đếm được, còn banana, chair và pencil đều đếm được.
+C|Chọn danh từ ĐẾM ĐƯỢC.||Chọn một danh từ đếm được.|egg;salt;oil;rice|Egg có thể đếm theo quả, còn salt, oil và rice đều là danh từ không đếm được.
+C|Chọn câu đúng.||Tôi thích cơm.|I like rice.;I like a rice.;I like rices.;I like an rice.|Rice là danh từ không đếm được nên không dùng a hay an và không thêm s.
+F|Điền How much hoặc How many.|___ pens are in the box?|Có bao nhiêu cây bút trong hộp?|How many|Pens là danh từ đếm được số nhiều nên dùng How many.
+F|Điền How much hoặc How many.|___ water do you drink every day?|Bạn uống bao nhiêu nước mỗi ngày?|How much|Water là danh từ không đếm được nên dùng How much.
+F|Điền is hoặc are.|The coffee ___ hot.|Cà phê đang nóng.|is|Coffee là danh từ không đếm được nên chia động từ số ít is.
+F|Điền một từ chỉ đơn vị (cup / bottle / piece).|I want a ___ of tea.|Tôi muốn một tách trà.|cup|Trà nóng đựng trong tách nên dùng cụm a cup of tea.
+
+[medium]
+C||I want a ___ of bread with jam.|Tôi muốn một lát bánh mì với mứt.|slice;cup;bottle;can|Một lát bánh mì cắt mỏng dùng cụm a slice of bread.
+C||Lan buys a ___ of chocolate at the store.|Lan mua một thanh sô cô la ở cửa hàng.|bar;glass;bowl;loaf|Sô cô la dạng thanh dùng đơn vị a bar of chocolate.
+C||We need a ___ of cola for the picnic.|Chúng tôi cần một lon nước ngọt cho buổi dã ngoại.|can;loaf;piece;bowl|Nước ngọt đóng lon dùng cụm a can of cola.
+C||She carries a heavy ___ of rice home.|Cô ấy xách một túi gạo nặng về nhà.|bag;cup;slice;bar|Gạo đóng gói trong túi dùng cụm a bag of rice.
+C||A ___ of milk is in the fridge.|Một hộp sữa giấy ở trong tủ lạnh.|carton;slice;loaf;bar|Sữa đựng trong hộp giấy dùng đơn vị a carton of milk.
+C||Two cups of coffee ___ on the table.|Hai tách cà phê ở trên bàn.|are;is;am;be|Chủ ngữ là two cups ở dạng số nhiều nên động từ chia là are.
+C||A glass of orange juice ___ on the desk.|Một ly nước cam ở trên bàn học.|is;are;am;be|Chủ ngữ là a glass ở dạng số ít nên động từ chia là is.
+C||___ bottles of water do we need for the trip?|Chúng ta cần bao nhiêu chai nước cho chuyến đi?|How many;How much;What many;How often|Bottles là danh từ đơn vị đếm được số nhiều nên dùng How many.
+C||___ money is in the bag?|Có bao nhiêu tiền trong túi?|How much;How many;How big;How tall|Money là danh từ không đếm được nên dùng How much.
+C||Nam eats two ___ of pizza for lunch.|Nam ăn hai miếng pizza cho bữa trưa.|slices;slice;a slice;slicing|Sau số hai cần danh từ số nhiều nên slice thêm s thành slices.
+C||The bakery sells fresh ___ every day.|Tiệm bánh bán bánh mì tươi mỗi ngày.|bread;a bread;breads;an bread|Bread là danh từ không đếm được nên không dùng a và không thêm s.
+C||I have ___ tonight.|Tối nay tôi có bài tập về nhà.|homework;homeworks;a homework;an homework|Homework là danh từ không đếm được nên không dùng a và không thêm s.
+C|Chọn câu đúng.||Cô ấy muốn hai ly nước ép táo.|She wants two glasses of apple juice.;She wants two glass of apple juice.;She wants two glasses of apple juices.;She wants two apple juice.|Glass ở số nhiều là glasses, còn apple juice không đếm được nên không thêm s.
+C|Chọn câu đúng.||Bát súp rất ngon.|The bowl of soup is delicious.;The bowl of soup are delicious.;The bowls of soup is delicious.;The bowl of soups is delicious.|The bowl là số ít nên đi với is và soup không đếm được nên không thêm s.
+F|Điền How much hoặc How many.|___ cheese do you put on the pasta?|Bạn cho bao nhiêu phô mai lên mì Ý?|How much|Cheese là danh từ không đếm được nên dùng How much.
+F|Điền How much hoặc How many.|___ eggs are in the basket?|Có bao nhiêu quả trứng trong giỏ?|How many|Eggs là danh từ đếm được số nhiều nên dùng How many.
+F|Điền dạng đúng của từ trong ngoặc.|Please bring me two ___ of tea. (cup)|Làm ơn mang cho tôi hai tách trà.|cups|Cup là danh từ đếm được đi sau số hai nên thêm s thành cups.
+F|Điền dạng đúng của từ trong ngoặc.|We buy three ___ of water. (bottle)|Chúng tôi mua ba chai nước.|bottles|Bottle là danh từ đơn vị đếm được đi sau số ba nên thêm s thành bottles.
+F|Điền dạng đúng của từ trong ngoặc.|She drinks two ___ of milk every day. (glass)|Cô ấy uống hai ly sữa mỗi ngày.|glasses|Glass tận cùng bằng ss nên khi đổi sang số nhiều phải thêm es thành glasses.
+F|Điền dạng đúng của từ trong ngoặc.|Nam eats a bowl of ___ for lunch. (rice)|Nam ăn một bát cơm cho bữa trưa.|rice|Rice là danh từ không đếm được nên giữ nguyên và không thêm s.
+F|Điền dạng đúng của từ trong ngoặc.|I need a piece of ___ to draw a house. (paper)|Tôi cần một tờ giấy để vẽ ngôi nhà.|paper|Paper trong cụm a piece of paper không đếm được nên giữ nguyên dạng.
+F|Điền is hoặc are.|The music in the room ___ very nice.|Âm nhạc trong căn phòng rất hay.|is|Music là danh từ không đếm được nên luôn chia động từ số ít is.
+F|Điền is hoặc are.|Three bags of sugar ___ in the kitchen.|Ba túi đường ở trong bếp.|are|Chủ ngữ là three bags ở dạng số nhiều nên dùng động từ are.
+F|Điền is hoặc are.|The weather today ___ sunny and warm.|Thời tiết hôm nay nắng và ấm.|is|Weather là danh từ không đếm được nên luôn chia động từ số ít is.
+F|Điền một từ chỉ đơn vị (loaf / bottle / cup).|He buys a ___ of bread at the supermarket.|Anh ấy mua một ổ bánh mì ở siêu thị.|loaf|Cả ổ bánh mì dùng đơn vị a loaf of bread.
+F|Điền một từ chỉ đơn vị (box / glass / bar).|Grandma gives me a ___ of cookies.|Bà tặng tôi một hộp bánh quy.|box|Bánh quy đựng trong hộp dùng cụm a box of cookies.
+F|Điền giới từ thích hợp (1 từ).|I want a cup ___ hot chocolate.|Tôi muốn một tách sô cô la nóng.|of|Cụm từ chỉ lượng luôn dùng giới từ of giữa đơn vị đo và danh từ.
+F|Điền một từ chỉ đơn vị (kilo / slice / cup).|Mom buys a ___ of pork at the market.|Mẹ mua một cân thịt lợn ở chợ.|kilo|Thịt lợn tính theo cân nặng dùng cụm a kilo of pork.
+F|Điền dạng đúng của từ trong ngoặc.|How many ___ of juice are in the fridge? (carton)|Có bao nhiêu hộp nước ép trong tủ lạnh?|cartons|Sau How many phải dùng danh từ đếm được số nhiều nên carton thêm s thành cartons.
+F|Điền How much hoặc How many.|___ sugar is in the tea?|Có bao nhiêu đường trong trà?|How much|Sugar là danh từ không đếm được nên dùng How much.
+
+[hard]
+C||The news on TV ___ very good today.|Tin tức trên tivi hôm nay rất tốt.|is;are;am;be|News tuy kết thúc bằng s nhưng là danh từ không đếm được nên chia động từ số ít is.
+C||A box of red apples ___ on the floor.|Một hộp táo đỏ ở trên sàn nhà.|is;are;am;be|Chủ ngữ chính là a box (số ít) chứ không phải apples nên dùng is.
+C||She needs ___ about the train.|Cô ấy cần thông tin về chuyến tàu.|information;an information;informations;two informations|Information là danh từ không đếm được nên không dùng an và không thêm s.
+C||The teacher gives good ___ to students.|Giáo viên đưa ra lời khuyên tốt cho học sinh.|advice;an advice;advices;many advices|Advice là danh từ không đếm được nên không đi với an và không thêm s.
+C||The new ___ in the living room is expensive.|Đồ nội thất mới trong phòng khách rất đắt.|furniture;furnitures;a furniture;an furniture|Furniture là danh từ không đếm được nên không thêm s và không dùng a.
+C||___ time do you have today?|Hôm nay bạn có bao nhiêu thời gian?|How much;How many;What many;How old|Time mang nghĩa thời gian là danh từ không đếm được nên dùng How much.
+C||___ dollars do you need for the ticket?|Bạn cần bao nhiêu đô la cho chiếc vé?|How many;How much;What much;How old|Money không đếm được nhưng dollar là đơn vị tiền đếm được số nhiều nên dùng How many.
+C||Lan has long black ___.|Lan có mái tóc đen dài.|hair;a hair;hairs;an hair|Hair khi chỉ cả mái tóc là danh từ không đếm được nên không dùng a và không thêm s.
+C|Chọn câu đúng.||Bố mua hai ổ bánh mì ở tiệm bánh.|Dad buys two loaves of bread at the bakery.;Dad buys two loafs of bread at the bakery.;Dad buys two loaves of breads at the bakery.;Dad buys two breads at the bakery.|Số nhiều của loaf là loaves, còn bread không đếm được nên không thêm s.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về danh từ không đếm được.|I have two homeworks today.;I have homework today.;The homework is very easy.;How much homework do you have?|Homework là danh từ không đếm được nên không đếm bằng two và không thêm s.
+F|Điền dạng đúng của từ trong ngoặc.|Two ___ of bread are on the table. (loaf)|Hai ổ bánh mì ở trên bàn.|loaves|Loaf tận cùng bằng f nên khi chuyển sang số nhiều đổi thành loaves.
+F|Điền dạng đúng của từ trong ngoặc.|We need three ___ of tea for the party. (box)|Chúng tôi cần ba hộp trà cho bữa tiệc.|boxes|Box tận cùng bằng x nên dạng số nhiều phải thêm es thành boxes.
+F|Điền is hoặc are.|The news about the school trip ___ exciting.|Tin tức về chuyến đi của trường thật thú vị.|is|News là danh từ không đếm được nên luôn chia động từ số ít is.
+F|Điền is hoặc are.|A bag of sweet oranges ___ on the kitchen table.|Một túi cam ngọt ở trên bàn bếp.|is|Chủ ngữ chính là a bag (số ít) nên động từ chia là is, không chia theo oranges.
+F|Điền is hoặc are.|Four glasses of cold water ___ ready.|Bốn ly nước lạnh đã sẵn sàng.|are|Chủ ngữ chính là four glasses (số nhiều) nên động từ chia là are.
+F|Điền How much hoặc How many.|___ minutes are in an hour?|Có bao nhiêu phút trong một giờ?|How many|Minutes là danh từ đếm được số nhiều nên dùng How many.
+F|Điền How much hoặc How many.|___ furniture is in the bedroom?|Có bao nhiêu đồ nội thất trong phòng ngủ?|How much|Furniture là danh từ không đếm được nên dùng How much.
+F|Điền How much hoặc How many.|___ slices of cheese do you want?|Bạn muốn bao nhiêu lát phô mai?|How many|Slices là danh từ chỉ đơn vị đếm được số nhiều nên dùng How many.
+F|Điền How much hoặc How many.|___ traffic is on the road today?|Hôm nay có bao nhiêu lưu lượng xe cộ trên đường?|How much|Traffic là danh từ không đếm được nên dùng How much.
+F|Điền How much hoặc How many.|___ coins are in the small jar?|Có bao nhiêu đồng xu trong chiếc lọ nhỏ?|How many|Coins là danh từ đếm được số nhiều nên dùng How many.
+F|Điền một từ chỉ đơn vị (piece / cup / bottle).|She gives me a ___ of advice.|Cô ấy cho tôi một lời khuyên.|piece|Advice không đếm được nên một lời khuyên dùng cụm a piece of advice.
+F|Điền một từ chỉ đơn vị (piece / loaf / glass).|The website has a useful ___ of information.|Trang web có một mẩu thông tin hữu ích.|piece|Information không đếm được nên một mẩu thông tin dùng a piece of information.
+F|Điền dạng đúng của từ trong ngoặc.|The hotel room has two ___ of furniture. (piece)|Phòng khách sạn có hai món đồ nội thất.|pieces|Furniture không đếm được nhưng đơn vị piece đếm được nên sau số hai thêm s thành pieces.
+F|Điền dạng đúng của từ trong ngoặc.|She eats fresh ___ every afternoon. (fruit)|Cô ấy ăn trái cây tươi mỗi buổi chiều.|fruit|Fruit khi nói chung về trái cây là danh từ không đếm được nên giữ nguyên không thêm s.
+F|Điền dạng đúng của từ trong ngoặc.|We want two ___ of soup, please. (bowl)|Làm ơn cho chúng tôi hai bát súp.|bowls|Soup không đếm được nhưng đơn vị bowl đếm được nên sau số hai thêm s thành bowls.
+F|Điền dạng đúng của từ trong ngoặc.|I have heavy ___ at the airport. (luggage)|Tôi có hành lý nặng ở sân bay.|luggage|Luggage là danh từ không đếm được nên không thêm s.
+F|Điền is hoặc are.|The housework on Sunday ___ very hard.|Việc nhà vào ngày Chủ nhật rất vất vả.|is|Housework là danh từ không đếm được nên luôn chia động từ số ít is.
+F|Điền dạng đúng của từ trong ngoặc.|We eat grilled ___ with rice for dinner. (chicken)|Chúng tôi ăn thịt gà nướng với cơm vào bữa tối.|chicken|Chicken khi chỉ món thịt gà là danh từ không đếm được nên không thêm s.
+F|Điền dạng đúng của từ trong ngoặc.|Six ___ are on the farm. (chicken)|Sáu con gà ở nông trại.|chickens|Chicken khi chỉ con gà là danh từ đếm được nên sau số sáu thêm s thành chickens.
+F|Điền is hoặc are.|The money for the books ___ on the table.|Số tiền mua sách ở trên bàn.|is|Chủ ngữ chính là the money (không đếm được) nên dùng động từ số ít is, không chia theo books.

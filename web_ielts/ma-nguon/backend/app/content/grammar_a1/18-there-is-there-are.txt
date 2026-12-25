@@ -1,0 +1,85 @@
+[easy]
+C||___ a big tree in the garden.|Có một cái cây lớn trong vườn.|There is;There are;There be;There am|A big tree là danh từ số ít nên dùng There is.
+C||___ three chairs in the kitchen.|Có ba cái ghế trong nhà bếp.|There are;There is;There be;There am|Three chairs là danh từ số nhiều nên dùng There are.
+C||___ a clock on the wall.|Có một chiếc đồng hồ trên tường.|There is;There are;Are there;Is there|Câu khẳng định với danh từ số ít a clock nên dùng There is.
+C||___ five apples in the basket.|Có năm quả táo trong giỏ.|There are;There is;Is there;There's|Five apples là danh từ số nhiều nên dùng There are.
+C||___ some milk in the fridge.|Có một ít sữa trong tủ lạnh.|There is;There are;Are there;There aren't|Milk là danh từ không đếm được nên luôn dùng There is.
+C||___ a TV in my bedroom.|Không có tivi trong phòng ngủ của tôi.|There isn't;There aren't;There not;Is there not|Câu phủ định với danh từ số ít a TV dùng There isn't.
+C||___ any buses at midnight.|Không có chuyến xe buýt nào vào nửa đêm.|There aren't;There isn't;There not;There is|Buses là danh từ số nhiều đi với any trong câu phủ định nên dùng There aren't.
+C||___ a bank near your house?|Có ngân hàng nào gần nhà bạn không?|Is there;Are there;There is;There are|Câu hỏi với danh từ số ít a bank phải đảo Is lên trước thành Is there.
+C||___ any eggs in the kitchen?|Có quả trứng nào trong bếp không?|Are there;Is there;There are;There is|Câu hỏi với danh từ số nhiều eggs phải đảo Are lên trước thành Are there.
+C||Is there a park near here? – Yes, ___.|Có công viên nào gần đây không? – Có.|there is;there are;it is;there isn't|Câu hỏi bắt đầu bằng Is there nên câu trả lời ngắn khẳng định là Yes, there is.
+C||Are there two beds in the room? – No, ___.|Có hai cái giường trong phòng không? – Không.|there aren't;there isn't;they aren't;there are|Câu hỏi bắt đầu bằng Are there nên câu trả lời ngắn phủ định là No, there aren't.
+C||___ a new student in our class today.|Hôm nay có một học sinh mới trong lớp chúng ta.|There's;There are;Are there;Is there|There's là dạng viết tắt của There is, dùng với danh từ số ít a new student.
+C||___ twenty desks in this classroom.|Có hai mươi cái bàn học trong lớp học này.|There are;There is;There's;Is there|Twenty desks là danh từ số nhiều nên dùng There are.
+C||___ any sugar in the jar.|Không có chút đường nào trong lọ.|There isn't;There aren't;There are;Are there|Sugar là danh từ không đếm được nên phủ định dùng There isn't.
+C|Chọn câu đúng.||Có một con mèo dưới gầm bàn.|There is a cat under the table.;There are a cat under the table.;Under the table has a cat.;Is there a cat under the table.|Để nói sự tồn tại ở một địa điểm ta dùng There is với danh từ số ít a cat, không dùng cụm giới từ cộng has.
+C|Chọn câu đúng.||Có hai quyển vở trong cặp của tôi.|There are two notebooks in my bag.;There is two notebooks in my bag.;In my bag have two notebooks.;There are a notebook in my bag.|Two notebooks là số nhiều nên dùng There are, không dịch trực tiếp từ tiếng Việt sang In my bag have.
+F|Điền There is hoặc There are.|___ a red bike outside the house.|Có một chiếc xe đạp màu đỏ bên ngoài ngôi nhà.|There is;There's|A red bike là danh từ số ít nên dùng There is hoặc There's.
+F|Điền There is hoặc There are.|___ four windows in the living room.|Có bốn cửa sổ trong phòng khách.|There are|Four windows là danh từ số nhiều nên dùng There are.
+F|Điền Is there hoặc Are there.|___ a hospital in this town?|Có bệnh viện nào ở thị trấn này không?|Is there|A hospital là danh từ số ít nên câu hỏi dùng Is there.
+F|Điền Is there hoặc Are there.|___ any bananas on the plate?|Có quả chuối nào trên đĩa không?|Are there|Bananas là danh từ số nhiều nên câu hỏi dùng Are there.
+
+[medium]
+C||___ a pen and two pencils in the box.|Có một cây bút mực và hai cây bút chì trong hộp.|There is;There are;Have;Has|Trong chuỗi liệt kê, động từ chia theo danh từ đứng đầu tiên là a pen (số ít) nên dùng There is.
+C||___ two dogs and a cat in the yard.|Có hai con chó và một con mèo trong sân.|There are;There is;There's;Has|Danh từ đầu tiên trong chuỗi liệt kê là two dogs (số nhiều) nên dùng There are.
+C||There is a bakery on this street. ___ very famous.|Có một tiệm bánh trên con phố này. Nó rất nổi tiếng.|It is;There is;They are;There are|Tiệm bánh đã được nhắc ở câu trước nên câu sau dùng It is để mô tả đặc điểm của nó.
+C||There are six cups on the shelf. ___ clean.|Có sáu cái cốc trên kệ. Chúng rất sạch.|They are;There are;It is;There is|Six cups là số nhiều đã được nhắc ở câu trước nên câu sau dùng They are để mô tả.
+C||___ any water in your bottle?|Có nước trong chai của bạn không?|Is there;Are there;There is;Have|Water là danh từ không đếm được nên câu hỏi dùng Is there.
+C||Are there many shops near the station? – Yes, ___.|Có nhiều cửa hàng gần nhà ga không? – Có.|there are;there is;they are;there aren't|Câu hỏi dùng Are there nên trả lời ngắn khẳng định là Yes, there are.
+C||Is there a library in your school? – No, ___.|Trường bạn có thư viện không? – Không.|there isn't;there aren't;it isn't;there is|Câu hỏi dùng Is there nên trả lời ngắn phủ định là No, there isn't.
+C||___ a lot of bread on the counter.|Có rất nhiều bánh mì trên quầy bếp.|There is;There are;There aren't;Are there|Bread là danh từ không đếm được nên dù đi với a lot of vẫn dùng There is.
+C||___ many cars on this quiet road.|Không có nhiều ô tô trên con đường yên tĩnh này.|There aren't;There isn't;There is;Isn't there|Cars là danh từ số nhiều nên câu phủ định dùng There aren't.
+C||How many bedrooms ___ in your apartment?|Có bao nhiêu phòng ngủ trong căn hộ của bạn?|are there;is there;there are;there is|Sau How many là danh từ số nhiều bedrooms và đây là câu hỏi nên đảo thành are there.
+C||How much juice ___ in the carton?|Có bao nhiêu nước ép trong hộp?|is there;are there;there is;there are|Juice là danh từ không đếm được và đây là câu hỏi nên đảo thành is there.
+C||___ an orange and three pears in the bowl.|Có một quả cam và ba quả lê trong bát.|There is;There are;There aren't;Are there|Danh từ đứng đầu tiên là an orange (số ít) nên dùng There is.
+C|Chọn câu đúng.||Trong công viên có một cái hồ nhỏ. Nó rất đẹp.|There is a small lake in the park. It is very beautiful.;There is a small lake in the park. There is very beautiful.;In the park has a small lake. It is very beautiful.;There are a small lake in the park. It is very beautiful.|Câu đầu giới thiệu sự tồn tại dùng There is, câu sau mô tả lại cái hồ đó dùng It is.
+C|Chọn câu đúng.||Trên bàn có một chiếc cốc và ba cái đĩa.|There is a cup and three plates on the table.;There are a cup and three plates on the table.;On the table has a cup and three plates.;It is a cup and three plates on the table.|Danh từ đầu tiên là a cup (số ít) nên dùng There is, không dùng On the table has.
+F|Điền There is hoặc There are.|___ some cold tea in the pot.|Có một ít trà lạnh trong ấm.|There is;There's|Tea là danh từ không đếm được nên dùng There is hoặc There's.
+F|Điền There is hoặc There are.|___ a lamp and two pillows on the bed.|Có một chiếc đèn và hai cái gối trên giường.|There is;There's|Danh từ đầu tiên là a lamp (số ít) nên chia là There is.
+F|Điền There is hoặc There are.|___ three posters and a map on the wall.|Có ba tấm áp phích và một bản đồ trên tường.|There are|Danh từ đầu tiên là three posters (số nhiều) nên dùng There are.
+F|Điền There isn't hoặc There aren't.|___ any rice in the cooker.|Không có cơm trong nồi.|There isn't;There is not|Rice là danh từ không đếm được nên phủ định dùng There isn't.
+F|Điền There isn't hoặc There aren't.|___ any empty seats on the bus.|Không còn ghế trống nào trên xe buýt.|There aren't;There are not|Empty seats là danh từ số nhiều nên phủ định dùng There aren't.
+F|Điền Is there hoặc Are there.|___ a post office next to the market?|Có bưu điện nào cạnh chợ không?|Is there|A post office là danh từ số ít nên câu hỏi dùng Is there.
+F|Điền Is there hoặc Are there.|___ many birds in those tall trees?|Có nhiều chim trên những cái cây cao kia không?|Are there|Birds là danh từ số nhiều nên câu hỏi dùng Are there.
+F|Điền câu trả lời ngắn (2 từ).|Is there a bookstore across the street? – Yes, ___.|Có hiệu sách nào bên kia đường không? – Có.|there is|Câu hỏi bắt đầu bằng Is there nên trả lời khẳng định là Yes, there is.
+F|Điền câu trả lời ngắn (2 từ).|Is there any coffee left? – No, ___.|Còn chút cà phê nào không? – Không.|there isn't|Câu hỏi bắt đầu bằng Is there nên trả lời phủ định là No, there isn't.
+F|Điền câu trả lời ngắn (2 từ).|Are there any clouds in the sky? – No, ___.|Trên trời có đám mây nào không? – Không.|there aren't|Câu hỏi dùng Are there nên trả lời phủ định là No, there aren't.
+F|Điền câu trả lời ngắn (2 từ).|Are there ten boys in the team? – Yes, ___.|Có mười bạn nam trong đội không? – Có.|there are|Câu hỏi dùng Are there nên trả lời khẳng định là Yes, there are.
+F|Điền It is hoặc There is.|There is a new café near my house. ___ always busy.|Có một quán cà phê mới gần nhà tôi. Nó luôn đông khách.|It is;It's|Quán cà phê đã được nhắc đến ở câu trước nên dùng It is để miêu tả.
+F|Điền They are hoặc There are.|There are four apples in the fridge. ___ very sweet.|Có bốn quả táo trong tủ lạnh. Chúng rất ngọt.|They are;They're|Bốn quả táo đã được nhắc ở câu trước nên dùng They are để mô tả chúng.
+F|Điền is there hoặc are there.|How many days ___ in a week?|Có bao nhiêu ngày trong một tuần?|are there|Days là danh từ số nhiều nên trong câu hỏi dùng are there.
+F|Điền is there hoặc are there.|How much butter ___ on the plate?|Có bao nhiêu bơ trên đĩa?|is there|Butter là danh từ không đếm được nên trong câu hỏi dùng is there.
+F|Điền There isn't hoặc There aren't.|___ a swimming pool at this hotel.|Khách sạn này không có bể bơi.|There isn't;There is not|A swimming pool là danh từ số ít nên phủ định dùng There isn't.
+
+[hard]
+C||___ a supermarket near here, and it is open late.|Có một siêu thị gần đây và nó mở cửa muộn.|There is;It is;There are;Has|Mệnh đề đầu giới thiệu sự tồn tại của một siêu thị nên dùng There is, còn vế sau mới dùng it is.
+C||Look at that bridge! ___ very old and long.|Nhìn cây cầu kia kìa! Nó rất cũ và dài.|It is;There is;There are;They are|Cây cầu đã được xác định rõ ở câu trước nên dùng It is để miêu tả, không dùng There is.
+C||___ some cheese and two tomatoes in the fridge.|Có một ít phô mai và hai quả cà chua trong tủ lạnh.|There is;There are;They are;Have|Danh từ đầu tiên là cheese (không đếm được) nên chia số ít là There is.
+C||___ two armchairs and a sofa in the living room.|Có hai chiếc ghế bành và một cái ghế sô pha trong phòng khách.|There are;There is;There's;Have|Danh từ đầu tiên là two armchairs (số nhiều) nên dùng There are.
+C||___ any homework for us tonight.|Tối nay không có bài tập về nhà cho chúng ta.|There isn't;There aren't;It isn't;There not|Homework là danh từ không đếm được nên phủ định dùng There isn't.
+C||___ a lot of traffic on this street in the morning.|Buổi sáng có rất nhiều xe cộ trên con phố này.|There is;There are;It is;Has|Traffic là danh từ không đếm được nên luôn đi với There is.
+C||___ some children playing in the yard.|Có vài đứa trẻ đang chơi ngoài sân.|There are;There is;They are;Have|Children là danh từ số nhiều bất quy tắc của child nên dùng There are.
+C||___ no salt in this soup.|Không có muối trong món súp này.|There is;There are;There isn't;It is|Salt không đếm được và câu đã có từ phủ định no nên dùng khẳng định There is.
+C|Chọn câu đúng.||Trong phòng ngủ của tôi có một chiếc giường và hai cái ghế.|There is a bed and two chairs in my bedroom.;In my bedroom has a bed and two chairs.;There are a bed and two chairs in my bedroom.;My bedroom there is a bed and two chairs.|Ta dùng There is vì danh từ đầu tiên là a bed (số ít), tránh lỗi ghép giới từ In my bedroom với has.
+C|Tìm câu SAI.||Tìm câu có lỗi sai về cấu trúc There is và There are.|On the wall has a big picture.;There is a big picture on the wall.;The big picture is on the wall.;There are two pictures on the wall.|Cụm giới từ chỉ nơi chốn On the wall không thể làm chủ ngữ cho động từ has mà phải dùng There is.
+F|Điền There is hoặc It is.|___ a tall building next to the station.|Có một tòa nhà cao cạnh nhà ga.|There is;There's|Giới thiệu sự tồn tại của một tòa nhà lần đầu tiên nên dùng There is.
+F|Điền There is hoặc It is.|Look at that red bus! ___ very full today.|Nhìn chiếc xe buýt đỏ kia kìa! Hôm nay nó rất đông.|It is;It's|Chiếc xe buýt đã được chỉ rõ ở câu trước nên dùng It is để mô tả tình trạng của nó.
+F|Điền There are hoặc They are.|___ many flowers in Grandma's garden.|Có nhiều hoa trong vườn của bà.|There are|Giới thiệu sự tồn tại của nhiều bông hoa nên dùng There are.
+F|Điền There are hoặc They are.|Look at those puppies! ___ so cute and friendly.|Nhìn mấy chú cún con kia kìa! Chúng thật dễ thương và thân thiện.|They are;They're|Những chú cún đã được nhắc rõ ở câu trước nên dùng They are để mô tả chúng.
+F|Điền There is hoặc There are.|___ a teacher and fifteen students in the lab.|Có một giáo viên và mười lăm học sinh trong phòng thực hành.|There is;There's|Danh từ đứng đầu tiên trong chuỗi liệt kê là a teacher (số ít) nên dùng There is.
+F|Điền There is hoặc There are.|___ ten books and a small notebook on the shelf.|Có mười quyển sách và một cuốn sổ nhỏ trên kệ.|There are|Danh từ đứng đầu tiên là ten books (số nhiều) nên dùng There are.
+F|Điền There is hoặc There are.|___ good news on the radio today.|Hôm nay có tin tốt trên đài phát thanh.|There is;There's|News tuy có đuôi s nhưng là danh từ không đếm được nên dùng There is.
+F|Điền There is hoặc There are.|___ a pair of shoes behind the door.|Có một đôi giày sau cánh cửa.|There is;There's|Danh từ chính là a pair (một đôi, số ít) nên dùng There is.
+F|Điền There is hoặc There are.|___ two people waiting at the bus stop.|Có hai người đang đợi ở trạm xe buýt.|There are|People là danh từ số nhiều nên phải dùng There are.
+F|Điền There is hoặc There are.|___ some money in my jacket pocket.|Có một ít tiền trong túi áo khoác của tôi.|There is;There's|Money là danh từ không đếm được nên dùng There is.
+F|Điền There isn't hoặc There aren't.|___ any furniture in the empty room.|Không có đồ nội thất nào trong căn phòng trống.|There isn't;There is not|Furniture là danh từ không đếm được nên phủ định dùng There isn't.
+F|Điền There isn't hoặc There aren't.|___ any men in the waiting room.|Không có người đàn ông nào trong phòng chờ.|There aren't;There are not|Men là dạng số nhiều bất quy tắc của man nên phủ định dùng There aren't.
+F|Điền Is there hoặc Are there.|___ any fresh fruit in the kitchen?|Có trái cây tươi nào trong bếp không?|Is there|Fruit khi nói chung về trái cây là danh từ không đếm được nên dùng Is there.
+F|Điền Is there hoặc Are there.|___ any children in the playground?|Có đứa trẻ nào ngoài sân chơi không?|Are there|Children là danh từ số nhiều nên câu hỏi dùng Are there.
+F|Điền is there hoặc are there.|How many people ___ at the party?|Có bao nhiêu người ở bữa tiệc?|are there|People là danh từ số nhiều nên trong câu hỏi dùng are there.
+F|Điền is there hoặc are there.|How much time ___ before the train leaves?|Còn bao nhiêu thời gian trước khi tàu chạy?|is there|Time mang nghĩa thời gian là danh từ không đếm được nên dùng is there.
+F|Điền There is, There are hoặc has.|My house ___ three bedrooms.|Nhà tôi có ba phòng ngủ.|has|Câu đã có chủ ngữ My house nên dùng động từ sở hữu has, không dùng There is.
+F|Điền There is, There are hoặc has.|___ a small garden behind my house.|Có một khu vườn nhỏ sau nhà tôi.|There is;There's|Câu mở đầu bằng cấu trúc chỉ sự tồn tại với danh từ số ít a small garden nên dùng There is.
+F|Điền It is hoặc There is.|___ a cold wind today, and it is raining.|Hôm nay có gió lạnh và trời đang mưa.|There is;There's|Đi với danh từ a cold wind để báo sự xuất hiện của gió lạnh nên dùng There is.
+F|Điền câu trả lời ngắn (2 từ).|Are there any milk bottles in the fridge? – Yes, ___.|Có chai sữa nào trong tủ lạnh không? – Có.|there are|Milk bottles là danh từ số nhiều và câu hỏi bắt đầu bằng Are there nên trả lời là Yes, there are.
