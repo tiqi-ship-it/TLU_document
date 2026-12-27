@@ -2,6 +2,8 @@
 
 ### 👉 [Bấm vào đây để mở trang web](https://raw.githack.com/tiqi-ship-it/TLU_document/web_hoc_csdl/index.html)
 
+Nếu hiện trang "One more step", bấm **Open the page** để vào.
+
 Trang tự học môn Cơ sở dữ liệu bằng tiếng Việt, dành cho người mới bắt đầu. Trang có 28 bài theo 6 chương bài giảng, 24 mô hình bấm thử, phòng chạy SQL ngay trong trình duyệt và bài tập có lời giải. Không cần cài đặt hay đăng nhập.
 
 ## Nội dung bài học
