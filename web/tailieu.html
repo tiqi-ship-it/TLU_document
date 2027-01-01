@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mạng máy tính | Học liệu số</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- KaTeX for Math Formulas -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    ></script>
+  <link rel="stylesheet" href="assets/css/netlab.css"></head>
+  <body data-nav="folder"><div id="netnav"></div><script src="assets/js/netlab-nav.js"></script>
+    <!-- Top Reading Progress Indicator -->
+    <div id="reading-progress"></div>
+
+    <!-- Sticky Glass Topbar (Modeled after cse122-k67) -->
+    <header class="topbar librarybar">
+      <div class="topbar-inner">
+        <a class="brand" onclick="navigateTo('home')">
+          <div class="brand-icon">MMT</div>
+          <div class="brand-text">
+            <span class="title">Mạng máy tính</span>
+            <span class="subtitle">HỌC LIỆU SỐ · 5 CHƯƠNG</span>
+          </div>
+        </a>
+        <nav class="nav-pills" aria-label="Điều hướng chính">
+          <button class="nav-pill active" data-view="home" onclick="navigateTo('home')">
+            Tổng quan
+          </button>
+          <button class="nav-pill" data-view="ebook" onclick="navigateTo('ebook')">
+            Ebook 5 chương
+          </button>
+          <button class="nav-pill" data-view="syllabus" onclick="navigateTo('syllabus')">
+            Đề cương
+          </button>
+          <button class="nav-pill" data-view="slides" onclick="navigateTo('slides')">
+            Sơ đồ và PDF
+          </button>
+          <button class="nav-pill" data-view="lab" onclick="navigateTo('lab')">
+            Phòng lab (<span id="topbar-progress-pct">0%</span>)
+          </button>
+          <button class="nav-pill" data-view="resources" onclick="navigateTo('resources')">
+            Nguồn học liệu
+          </button>
+          </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section (Shown on Home Hub) -->
+    <section class="hero" id="hero-section">
+      <div class="hero-inner">
+        <div class="hero-badges">
+          <span class="hero-badge accent">HỌC LIỆU SỐ · MÔN MẠNG MÁY TÍNH</span>
+          <span class="hero-badge">TÀI LIỆU THEO 5 CHƯƠNG</span>
+        </div>
+        <h1>
+          Học <em>Mạng máy tính</em> qua bài giảng, bài tập và thực hành
+        </h1>
+        <p class="lead">
+          Một không gian học tập gọn gàng để xem nội dung từng chương, mở PDF bài giảng, luyện tập với quiz và khám phá các nguồn học mạng máy tính từ Cisco, NetAcad và Đại học Edinburgh.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <span class="num">05</span>
+            <span class="lbl">Chương bài giảng<br/>mạng máy tính</span>
+          </div>
+          <div class="stat-pill">
+            <span class="num">05</span>
+            <span class="lbl">PDF từng chương<br/>để đọc và tải</span>
+          </div>
+          <div class="stat-pill">
+            <span class="num">03</span>
+            <span class="lbl">Nguồn học liệu<br/>tham khảo bên ngoài</span>
+          </div>
+          <div class="stat-pill">
+            <span class="num">01</span>
+            <span class="lbl">Mô phỏng thực hành<br/>theo từng chương</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Dynamic Content Container -->
+    <main class="container" id="app-main"></main>
+
+    <!-- Lightbox Modal for Zooming Visual Diagrams -->
+    <div class="lightbox" id="lightbox-modal" onclick="if(event.target===this) closeLightbox()">
+      <div class="lightbox-content">
+        <div class="lightbox-toolbar">
+          <div style="display:flex;align-items:center;gap:0.6rem;flex-wrap:wrap;">
+            <span class="badge badge-indigo" id="lightbox-counter">1 / 15</span>
+            <strong id="lightbox-title" style="font-size:1.05rem;color:var(--ink);">Sơ đồ minh họa</strong>
+          </div>
+          <div class="lightbox-controls" style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+            <button class="btn btn-outline btn-sm" onclick="stepLightboxDiagram(-1)" title="Sơ đồ trước (Phím ←)">&larr; Trước</button>
+            <button class="btn btn-outline btn-sm" onclick="stepLightboxDiagram(1)" title="Sơ đồ tiếp (Phím →)">Tiếp &rarr;</button>
+            <span style="width:1px;height:20px;background:var(--line-2);margin:0 0.15rem;"></span>
+            <button class="btn btn-outline btn-sm" onclick="zoomLightbox(-0.2)" title="Thu nhỏ (-)">&minus;</button>
+            <button class="btn btn-outline btn-sm mono" id="lightbox-zoom-reset" onclick="resetLightboxZoom()" title="Đặt lại kích thước 100%">100%</button>
+            <button class="btn btn-outline btn-sm" onclick="zoomLightbox(0.2)" title="Phóng to (+)">&plus;</button>
+            <span style="width:1px;height:20px;background:var(--line-2);margin:0 0.15rem;"></span>
+            <button class="btn btn-primary btn-sm" id="lightbox-pdf-btn" onclick="jumpToLightboxPdf()">📄 Xem PDF trang gốc</button>
+            <button class="btn btn-outline btn-sm" onclick="closeLightbox()">✕ Đóng (Esc)</button>
+          </div>
+        </div>
+        <div id="lightbox-body"></div>
+      </div>
+    </div>
+
+    <!-- Floating Back to Top Button -->
+    <button
+      id="back-to-top"
+      title="Lên đầu trang"
+      onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+    >
+      &uarr;
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <div>
+          <strong style="color:#fff;">Học liệu số · Mạng máy tính</strong>
+          <div style="margin-top:0.25rem;">
+            Bao gồm bài giảng theo chương, nội dung thực hành và liên kết đến các nguồn tham khảo.
+          </div>
+        </div>
+        <div class="mono" style="font-size:0.78rem;color:#cbd5e1;">
+          Tiến độ lưu tự động trên trình duyệt (localStorage)
+        </div>
+      </div>
+    </footer>
+
+    <!-- Data & Application Scripts -->
+    <script src="assets/js/diagrams.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

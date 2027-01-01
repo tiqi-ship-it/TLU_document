@@ -1,0 +1,10 @@
+# OS & Temp files
+.DS_Store
+Thumbs.db
+~$*
+
+# Tài liệu thô ngoài trang web (giữ lại 5 file slide MMT-Chuong*.pdf cho trình xem PDF trên web)
+*.docx
+mmt-tong-hop-tong-hop.pdf
+on-cau-hoi-ngan-cs252.pdf
+đề-1 (đã sửa)).pdf

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYN và SYN–ACK · NetLab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeebf7;color:#242138;font-family:"Segoe UI",Arial,sans-serif}main{width:1200px;min-height:675px;margin:24px auto;padding:30px 46px;background:white;border-radius:16px}header small{color:#6743df;font-weight:700;letter-spacing:2px}h1{font-size:34px;margin:8px 0}header p{font-size:19px;color:#655d78;margin:0}.hosts{display:flex;justify-content:space-between;margin:22px 0 0;padding:0 14px;font-size:21px;font-weight:700}.hosts small{display:block;font-size:14px;font-weight:500;color:#786e8a;margin-top:4px}.sequence{position:relative;margin:10px 55px 0;padding:0 45px;border-inline:3px dashed #d9d0ee}.step{position:relative;padding:10px 30px 18px;margin:0 0 5px;text-align:center}.step h2{font-size:21px;color:#6743df;margin:0 0 4px}.step p{font-size:19px;margin:0 0 4px}.step small{font-size:15px;color:#635c74}.arrow{height:3px;background:#7852dc;position:absolute;bottom:5px;left:0;right:0}.arrow:after{content:"";position:absolute;right:-2px;top:-6px;border-left:14px solid #7852dc;border-top:8px solid transparent;border-bottom:8px solid transparent}.back h2{color:#137969}.back .arrow{background:#137969}.back .arrow:after{right:auto;left:-2px;border-left:0;border-right:14px solid #137969}.ready{text-align:center;background:#edf9f3;color:#126f54;font-weight:650;font-size:17px;padding:9px;margin:12px 55px;border-radius:8px}.notes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}.notes p{font-size:16px;line-height:1.45;margin:0;padding:13px 17px;background:#f6f3ff;border-radius:10px}footer{font-size:14px;color:#756d83;margin-top:12px;text-align:center}@media(max-width:1200px){main{margin:0;width:100%;border-radius:0;padding:24px}.sequence{margin-inline:15px;padding-inline:10px}.step{padding-inline:0}.notes{grid-template-columns:1fr}.ready{margin-inline:15px}}@media print{@page{size:1200px 675px;margin:0}body{background:white}main{margin:0;border-radius:0}}
+</style>
+</head>
+<body><main>
+<header><small>NETLAB · TẦNG GIAO VẬN</small><h1>SYN mở kết nối, SYN–ACK trả lời những gì?</h1><p>TCP bắt tay ba bước để hai bên biết số thứ tự khởi đầu của nhau.</p></header>
+<div class="hosts"><div>Máy của bạn<small>Chọn số thứ tự ban đầu 100</small></div><div>Máy chủ<small>Chọn số thứ tự ban đầu 500</small></div></div>
+<section class="sequence" aria-label="Ba bước theo thứ tự từ trên xuống">
+<div class="step"><h2>1 · SYN →</h2><p>“Tôi muốn mở kết nối. Tôi bắt đầu từ số 100.”</p><small>Seq = 100 · SYN đề nghị đồng bộ số thứ tự</small><div class="arrow"></div></div>
+<div class="step back"><h2>2 · ← SYN + ACK</h2><p>“Đã nhận SYN 100 của bạn. Phía tôi bắt đầu từ 500.”</p><small>Seq = 500 · ACK = 101 · Một thông điệp mang cả hai cờ SYN và ACK</small><div class="arrow"></div></div>
+<div class="step"><h2>3 · ACK →</h2><p>“Tôi đã nhận SYN 500 của bạn.”</p><small>Seq = 101 · ACK = 501 · Máy chủ nhận xác nhận này để hoàn tất bắt tay</small><div class="arrow"></div></div>
+</section>
+<div class="ready">Hai bên đã thiết lập kết nối TCP và có thể trao đổi dữ liệu.</div>
+<div class="notes"><p><strong>Vì sao cộng thêm 1?</strong><br>SYN chiếm một số thứ tự dù chưa mang dữ liệu. Vì vậy nhận SYN 100 thì báo ACK 101, tức số tiếp theo đang chờ.</p><p><strong>Khi đã gửi dữ liệu</strong><br>TCP dùng số thứ tự, ACK và thời gian chờ để theo dõi dữ liệu và truyền lại khi cần. SYN dùng lúc thiết lập kết nối.</p></div>
+<footer>Ví dụ giả sử ba thông điệp bắt tay đều không mang dữ liệu. Seq là số thứ tự. ACK là số xác nhận.</footer>
+</main></body></html>

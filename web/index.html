@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NetLab · Ôn thi Mạng máy tính</title>
+  <link rel="stylesheet" href="assets/css/netlab.css">
+  <script defer src="assets/js/netlab-nav.js"></script>
+  <script defer src="assets/js/lessons.js"></script>
+  <script defer src="assets/js/net-graphics.js"></script>
+  <script defer src="assets/js/netlab.js"></script>
+</head>
+<body class="lab" data-nav="models">
+  <div id="netnav"></div>
+  <div class="layout" id="layout">
+    <aside id="contents">
+      <div class="side-title"><h2>Nội dung học</h2><button class="icon-btn" data-action="collapse" aria-label="Thu gọn mục lục" title="Thu gọn mục lục" data-icon="panel"></button></div>
+      <div class="progress-row" id="progress-info"></div>
+      <div class="progress-track"><div id="progress"></div></div>
+      <nav aria-label="Danh sách mô phỏng" id="chapters"></nav>
+      <a class="more" href="quiz.html?mode=review"><i data-icon="bookmark"></i> Ôn lại câu sai <i data-icon="arrow"></i></a>
+    </aside>
+    <main id="lesson">
+      <div id="lesson-intro"></div>
+      <section class="player" id="player" aria-label="Mô hình tương tác">
+        <div class="scene">
+          <div class="tools"><div id="legend"></div><button id="maximize" class="icon-btn" data-action="expand" title="Mở rộng mô hình" aria-label="Mở rộng mô hình" data-icon="expand"></button></div>
+          <div id="picture"></div>
+        </div>
+        <div class="narration" aria-live="polite" aria-atomic="true" id="explain"></div>
+        <div class="playbar">
+          <button id="auto" class="btn" data-action="auto"></button>
+          <button class="icon-btn" data-action="reset" title="Về bước đầu" aria-label="Về bước đầu" data-icon="reset"></button>
+          <div id="timeline" role="group" aria-label="Chọn bước"></div>
+          <div class="pair">
+            <button id="prev" class="btn" data-action="prev" aria-label="Bước trước" title="Bước trước (←)" data-icon="left"></button>
+            <button id="next" class="btn primary" data-action="next"></button>
+          </div>
+        </div>
+      </section>
+      <div id="practice"></div>
+      <div id="end"></div>
+    </main>
+    <button id="veil" data-action="collapse" aria-label="Đóng danh sách bài học"></button>
+  </div>
+  <noscript>Bật JavaScript để xem mô phỏng hoặc mở tài liệu PDF trong thư mục lớp.</noscript>
+</body>
+</html>

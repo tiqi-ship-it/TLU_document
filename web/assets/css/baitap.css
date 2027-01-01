@@ -1,0 +1,31 @@
+/* Trang bài tập tự luận. Dùng chung thẻ, nút và bảng với bode.css */
+.baitap .bt-filter{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.lab .baitap .bt-filter .btn[aria-pressed=true]{background:var(--nv);border-color:var(--nv);color:#fff}
+.baitap .bt-units{background:#fff;border:1px solid #e0dfea;border-radius:16px;padding:14px 20px;margin-top:18px}
+.baitap .bt-units summary{cursor:pointer;font-weight:650}
+.baitap .bt-sum{font-size:14.5px;color:var(--nf);margin-top:12px}
+.baitap .bt-sum b{color:var(--nt)}
+.baitap .bt-chap{margin:30px 0 14px}
+.baitap .bt-tag{font-size:12.5px;font-weight:650;padding:3px 9px;border-radius:6px;background:var(--nv-light);color:#5b36ce}
+.baitap .bt-tag.exam{background:var(--warn-bg);color:var(--warn)}
+.baitap .bt-tag.y{background:var(--ok-bg);color:var(--ok);margin-left:auto}
+.baitap .bt-tag.n{background:var(--bad-bg);color:var(--bad);margin-left:auto}
+.baitap .bd-card h3{font-size:19px;line-height:1.4;margin:8px 0 10px;letter-spacing:-.2px}
+.baitap .bt-body{font-size:16px;line-height:1.65;overflow-wrap:break-word}
+.baitap .bt-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.baitap .bt-ans{margin-top:18px;border-top:1px solid #edecf2;padding-top:4px}
+.baitap .bt-ans h4{font-size:15px;margin:18px 0 6px;color:var(--nv)}
+.baitap .bt-miss,.baitap .bt-prac{border-radius:12px;padding:12px 16px;margin-top:18px}
+.baitap .bt-miss{background:var(--warn-bg);border:1px solid var(--warn-line)}
+.baitap .bt-prac{background:#f8f7fe;border:1px solid #e3ddfa}
+.baitap :is(.bt-miss,.bt-prac) h4{margin-top:0}
+.baitap .bt-miss h4{color:var(--warn)}
+.baitap .bt-prac details{margin-top:8px}
+.baitap .bt-prac summary{cursor:pointer;font-weight:650;color:var(--nv)}
+.baitap .bd-md li>ul,.baitap .bd-md li>ol{margin-top:3px}
+.baitap .bt-fig{overflow-x:auto;border:1px solid #e0dfea;border-radius:12px;padding:10px;background:#fff}
+.baitap .bt-fig svg{display:block;width:100%;max-width:760px;min-width:600px;height:auto;margin:auto}
+.baitap .bt-fig text{font-family:var(--sans)}
+@media(max-width:640px){.baitap .bd-card{padding:16px 15px 18px}.baitap .bt-filter .btn{padding:6px 11px;min-height:36px}}
+@media print{.baitap .bt-act,.baitap .bt-filter{display:none!important}}
+.baitap .bd-md .bt-fig+*{margin-top:12px}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetLab · Bài giảng Mạng máy tính</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/slides.css" />
+    <link rel="stylesheet" href="assets/css/netlab.css">
+    <link rel="stylesheet" href="assets/css/reader.css">
+    <script defer src="assets/js/netlab-nav.js"></script>
+  </head>
+  <body class="deck-body" data-nav="book">
+    <div id="netnav"></div>
+
+    <!-- Main Deck Application -->
+    <main class="deck-app">
+      <div class="deck-heading">
+        <h1>Bài giảng Mạng máy tính</h1>
+        <div class="study-options" role="group" aria-label="Chế độ đọc">
+          <button class="deck-btn active" id="btn-beginner" type="button" data-read="start" aria-pressed="true">Học từ đầu</button>
+          <button class="deck-btn" id="btn-full-slide" type="button" data-read="full" aria-pressed="false">Slide đầy đủ</button>
+          <button class="deck-btn" id="btn-study-mode" type="button" data-read="quick" aria-pressed="false">Học nhanh</button>
+        </div>
+      </div>
+      <!-- Filter & Control Toolbar -->
+      <section class="deck-toolbar" aria-label="Bộ lọc và điều khiển slide">
+        <div class="deck-chapters" id="chapter-pills">
+          <button class="ch-pill active" data-chapter="all">Tất cả <span class="ch-count" data-count="all">0</span></button>
+          <button class="ch-pill" data-chapter="intro">Tổng quan <span class="ch-count" data-count="intro">0</span></button>
+          <button class="ch-pill" data-chapter="ch1">Ch.1 <span class="ch-count" data-count="ch1">0</span></button>
+          <button class="ch-pill" data-chapter="ch2">Ch.2 <span class="ch-count" data-count="ch2">0</span></button>
+          <button class="ch-pill" data-chapter="ch3">Ch.3 <span class="ch-count" data-count="ch3">0</span></button>
+          <button class="ch-pill" data-chapter="ch4">Ch.4 <span class="ch-count" data-count="ch4">0</span></button>
+          <button class="ch-pill" data-chapter="ch5">Ch.5 <span class="ch-count" data-count="ch5">0</span></button>
+        </div>
+
+        <div class="deck-actions">
+          <div class="deck-search-wrap">
+            <span class="deck-search-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></span>
+            <input
+              type="search"
+              id="slide-search"
+              class="deck-search"
+              placeholder="Tìm bài, ví dụ DNS"
+              aria-label="Tìm kiếm slide"
+              autocomplete="off"
+            />
+          </div>
+          <button class="deck-btn" id="btn-grid" title="Chế độ xem lưới toàn bộ slide (Phím G)">
+            Lưới <kbd>G</kbd>
+          </button>
+          <button class="deck-btn" id="btn-fullscreen" title="Trình chiếu toàn màn hình (Phím F)">
+            Trình chiếu <kbd>F</kbd>
+          </button>
+          <button class="deck-btn deck-btn-primary" id="btn-print" title="In hoặc xuất toàn bộ slide đang lọc ra PDF">
+            In / PDF
+          </button>
+        </div>
+      </section>
+
+      <!-- Main 16:9 Stage -->
+      <section class="stage-wrapper" id="stage-wrapper">
+        <div class="stage-viewport" id="stage-viewport">
+          <button
+            class="stage-arrow stage-arrow-prev"
+            id="stage-prev"
+            aria-label="Slide trước"
+            title="Slide trước (←)"
+          >
+            ‹
+          </button>
+          <div class="stage-scale-box" id="stage-scale-box"></div>
+          <button
+            class="stage-arrow stage-arrow-next"
+            id="stage-next"
+            aria-label="Slide tiếp theo"
+            title="Slide tiếp theo (→ / Space)"
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="read-more" id="lesson-actions" aria-label="Tiếp tục học"></div>
+
+        <!-- Stage Bottom Navigation & Progress Bar -->
+        <div class="stage-controls">
+          <div class="stage-nav-group">
+            <button class="deck-btn" id="btn-prev" title="Slide trước (Phím ←)">&larr; Trước</button>
+            <span class="slide-counter" id="slide-counter">0 / 0</span>
+            <button class="deck-btn" id="btn-next" title="Slide tiếp theo (Phím → / Space)">Tiếp &rarr;</button>
+          </div>
+
+          <div class="stage-progress-wrap">
+            <div class="stage-progress-meta">
+              <span id="stage-chapter-label">Đang tải bộ bài giảng...</span>
+              <strong id="stage-progress-pct">0%</strong>
+            </div>
+            <div class="stage-progress-track">
+              <div class="stage-progress-fill" id="stage-progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div id="study-links"></div>
+        </div>
+      </section>
+
+      <!-- Empty Search Result State -->
+      <section class="deck-empty" id="deck-empty" style="display: none">
+        <h3>Không tìm thấy slide phù hợp</h3>
+        <p>Thử xóa từ khóa tìm kiếm hoặc chọn bộ lọc <strong>Tất cả</strong> để xem toàn bộ bài giảng.</p>
+        <button class="deck-btn deck-btn-primary" id="btn-reset-filter" style="margin-top: 0.75rem">
+          ↺ Hiển thị tất cả slide
+        </button>
+      </section>
+
+      <!-- Grid Overview Container -->
+      <section class="grid-overview" id="grid-overview" aria-label="Tổng quan lưới slide"></section>
+
+      <!-- Bottom Scrollable Filmstrip -->
+      <section class="filmstrip-wrap" id="filmstrip-wrap" aria-label="Thanh chọn nhanh slide">
+        <div class="filmstrip" id="filmstrip"></div>
+      </section>
+    </main>
+
+    <!-- Print / PDF Export Container (Populated dynamically on print) -->
+    <div id="print-deck" aria-hidden="true"></div>
+
+    <!-- Slide Content Data & Viewer Application (Exact Load Order) -->
+    <script src="assets/js/slides_ch12.js"></script>
+    <script src="assets/js/slides_ch3.js"></script>
+    <script src="assets/js/slides_ch45.js"></script>
+    <script src="assets/js/slides_study.js"></script>
+    <script src="assets/js/lessons.js"></script>
+    <script src="assets/js/net-graphics.js"></script>
+    <script src="assets/js/slides_beginner.js"></script>
+    <script src="assets/js/reader.js"></script>
+    <script src="assets/js/slides_app.js"></script>
+  </body>
+</html>
+
